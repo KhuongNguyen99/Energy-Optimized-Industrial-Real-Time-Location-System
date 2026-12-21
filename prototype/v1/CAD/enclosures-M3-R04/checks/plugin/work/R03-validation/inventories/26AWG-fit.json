@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "file": "26AWG-fit.step",
+  "sha256": "51762d0a6903378fe1c77a7fa4f098383a8d592fd4ef890b6b97832f2cba0046",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 1,
+  "solid_count": 1,
+  "bounds_mm": [
+    [
+      -0.0,
+      -28.0,
+      0.0
+    ],
+    [
+      27.0,
+      0.0,
+      6.015
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Open_CASCADE_STEP_translator_7_8_1",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -0.0,
+          -28.0,
+          0.0
+        ],
+        [
+          27.0,
+          0.0,
+          6.015
+        ]
+      ]
+    }
+  ]
+}

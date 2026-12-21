@@ -1,0 +1,68 @@
+from pathlib import Path
+p=Path('README.md')
+old=p.read_text(encoding='utf-8-sig')
+guide=old[old.index('3. Print [Wire-guide'):old.index('4. Use the three-part')]
+notes=old[old.index('## Wire lengths'):old.index('## What was checked')]
+notes=notes.replace('The R03 guide supersedes the earlier mechanical feed-through directions. Use the two dedicated deck slots.', 'Use the two dedicated deck slots shown in the R04 guide.')
+notes=notes.replace('Thread each bare-ended lead under the short bridges, then settle it into the groove.', 'With slack at J1, lay one short section diagonally between each alternating pair. Rotate it into the groove through the open sides. Work from the slot toward J1. Reverse this motion for removal. Do not push straight down on a hook or pry it upward.')
+checks=old[old.index('The J1 positions'):old.index('## Rebuild')]
+p.write_text("""# DWM3001CDK C2 • R04 M3 enclosures
+
+Each deck has three pairs of staggered, side-opening C-clamps. Two pairs follow W4 to J1 positive and one guides W5 to J1 negative. Each pair opens on opposite sides. All six hooks print with the deck. W1 and W2 share a lower clip. W3 sits in an open cradle below the deck. No extra clamp hardware is required.
+
+[Interactive 3D viewer](Preview.html) · [Section drawing](Hook-sections.png) · [Wire guide](Wire-guide.pdf) · [Hardware and materials](Parts.csv)
+
+## First print
+
+1. Measure your 26 AWG wire over the insulation. The model assumes a **1.40 mm outside diameter**. Print [the fit sample](Print/26AWG-fit.stl) in your intended material. It includes standard and compact C-clamps and both sizes of lower clip. The separate [M3 joint sample](Print/M3-joint-sample.stl) checks your hardware.
+2. Let the sample cool. Lay a short section of loose, unpowered wire about 60° across the gap between hooks, following their open sides. Turn the wire parallel and settle it in the groove. Check both rows. Unseat and reseat it several times. Reject whitening, cracking, separating layers, a collapsed tip, shaved insulation or a lead that comes out during ordinary handling. Keep pulling loads off these guides.
+"""+guide+"""4. Open Preview.html locally, select the case, then choose **W4 C-hooks** or **W5 C-hooks**. Toggle the wire or step through the W4 pairs. Use the base, deck and full views to check the route and connector orientations.
+
+## Slicing on a 0.4 mm nozzle
+
+Each plate has three separate parts in millimeters. Use 100% scale. Keep the base and deck flat with the hooks up. Print the lid exterior face down. The layouts fit 180 × 180 mm. Each 3MF stores part positions directly in the mesh to preserve spacing across slicers. Individual STLs are alongside each plate.
+
+| Case | Outside mm, excluding stem | Pack envelope mm | Charger | W5 hooks |
+|---|---|---|---|---|
+| [Tag-300](Print/Tag-300/Tag-300.3mf) | 62.7 × 74.8 × 30.6 | 20 × 26 × 6 | 4410, USB down | Standard |
+| [Anchor-800](Print/Anchor-800/Anchor-800.3mf) | 62.7 × 82.7 × 31.2 | 36.5 × 25 × 8 | 6091, USB right | Compact |
+| [Anchor-2200](Print/Anchor-2200/Anchor-2200.3mf) | 62.7 × 79.2 × 33.0 | 34 × 52 × 10 | V1008, USB down | Standard |
+
+PrusaSlicer 2.9.6 was checked with 0.15 mm layers including the first layer, 0.45 mm nominal extrusion width, Arachne, four perimeters, six top and six bottom layers, 25% infill and supports off. The 3MF files contain geometry only. Choose your machine and filament profile before slicing. Check the hook paths, USB port lintels, screw and nut seats, and lettering. Test one unit before making its duplicate.
+
+## FDM reinforcement
+
+![Sections through the two hooks](Hook-sections.png)
+
+- The hook joins the deck through a curved 0.80 mm radius fillet. At the center of the first 0.15 mm layer above the deck, the hook measures 1.19 mm across its midspan, up from 0.80 mm in the approved concept. Actual interlayer strength depends on the print. See [Prusa’s guidance on orientation, overhangs and extrusion width](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135).
+- Each hook has a sloping underside and rounded nose. The ramp advances 0.20 mm horizontally per 0.15 mm layer. The standard hooks measure 3.0 and 2.5 mm along the wire with a 3.0 mm gap. The 800 mAh W5 pair has two 1.8 mm hooks with a 2.5 mm gap. Grooves are 2.05 mm wide and 0.94 mm deep except for the 1.05 mm deep W5 groove in the 800. A 0.64 mm recess on each open side gives the jacket room to turn.
+- Wider feet and 1.0 to 1.1 mm walls reinforce the lower wire supports. All four M3 bosses in both base and lid have tapered roots. The three board locator posts flare into the deck. The screw seats, outside dimensions, connector locations, board datums and wire lengths are unchanged. The stencil lettering keeps small letter centers attached to the first layer.
+
+"""+notes+"""## Verification
+
+| Check | Criterion | R04 result |
+|---|---|---|
+| [Housing and mounting fit](source/fit-check.json) | No failed interference, seating or gauge checks | 499 passed |
+| [Wire solids](checks/wire-check.json) | At least 0.10 mm to plastic for nominal jackets | Smallest 0.240 mm, all three cases |
+| [Physical Engineering](checks/plugin/verified/README.md) | Valid STEP inventories and minimum W4/W5 gap of 0.10 mm | Seven inventories passed. No intersections. 0.240 mm minimum in every case |
+| [Hook geometry and local entry](checks/hook-check.json) | Alternating roots, clearance and local entry | All 18 verified. 0.325 mm clearance to the board plane. Both test pairs obstruct straight upward removal |
+| [Mesh integrity](source/plate-check.json) | One closed volume per part on the bed, at least 5 mm plate spacing | Nine parts and three 3MF plates passed |
+| [Slicer](checks/slice-check.json) | Separate footprints and continuous hook paths | 13 jobs completed without warnings. All 18 hooks have 12 layers above the deck. Each of the first four layers has at least two extrusion crossings at midspan |
+| [KiCad](checks/connectivity.json) | Existing wire endpoints and ERC | All 15 connections match and all three schematics passed ERC |
+
+The plugin’s unmodified assembly fit worker ran directly on Windows in an isolated environment. Its pinned macOS launcher was unavailable here. The [report](checks/plugin/verified/report.json) includes known gap and interference tests, and the [exchange record](inputs/records/uwb-cases-r04.json) ties source and output files to this revision.
+
+The local entry check covers a 5 mm section of loose wire at the crossover of each sample. Actual routing with long leads, solder, component tolerances and assembly slack requires a bench test. No interlayer shear, pullout, fatigue or impact rating has been established. Use the wired STEP models for review and the Print folder for printing.
+
+"""+checks+"""## Rebuild and repeat the review
+
+Use Python 3.11 with source/requirements.txt in a new copy of the folder. Run source/build.py, source/plate.py, source/guide.py, source/viewer.py, source/verify.py, source/verify_wires.py, source/check_hooks.py and source/verify_print.py. The housing and wire checks take --references to require the external component-review/inputs folder beside this project. Supplier STEP files stay outside the archive. Pass the KiCad CLI path to source/verify_nets.py. The viewer smoke test uses Playwright and Chrome.
+
+Run source/slice_check.py with the PrusaSlicer console executable path, then source/sections.py. Keep temporary review G-code in work/slice off the printer. Follow [the worker setup](checks/plugin/README.md) for independent STEP reinspection. Use a new plugin report directory and a fresh exchange ID after a design change. The supplied source/package.py checks the archived R04 revision against its original record.
+""",encoding='utf-8')
+r=Path('source/requirements.txt')
+r.write_text(r.read_text().rstrip()+'\nmatplotlib==3.11.2\nshapely==2.2.0\n')
+p=Path('checks/plugin/README.md')
+s=p.read_text(encoding='utf-8-sig').split(chr(96)+'work/'+chr(96)+' contains')[0]
+p.write_text(s.replace('R04-worker-check','R04-rerun')+'The final results are in [verified](verified/README.md). The local worker environment and preliminary trials under work/ are excluded from the archive.\n',encoding='utf8')
+

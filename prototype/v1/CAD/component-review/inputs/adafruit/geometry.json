@@ -1,0 +1,144 @@
+{
+  "coordinate_frame": "Component face up, USB-C at top, origin upper-left of bare PCB bounding rectangle, x right and y down; all dimensions mm.",
+  "sources": "See sources.json. Board geometry extracted from Eagle layer 20 outline, mounting-hole package pads, and connector package layer 51 outlines.",
+  "boards": {
+    "6091_bq25185_rev_B_or_B1": {
+      "pcb": [
+        31.75,
+        25.4
+      ],
+      "outer_corner_radius": 2.54,
+      "mount_drill_diameter": 2.5,
+      "mount_pad_diameter": 3.2,
+      "mount_centers": [
+        [
+          2.54,
+          2.54
+        ],
+        [
+          29.21,
+          2.54
+        ],
+        [
+          2.54,
+          22.86
+        ],
+        [
+          29.21,
+          22.86
+        ]
+      ],
+      "mount_pitch": [
+        26.67,
+        20.32
+      ],
+      "usb_c_package_outline": {
+        "center_x": 15.875,
+        "x": [
+          11.405,
+          20.345
+        ],
+        "y": [
+          -1.016,
+          6.334
+        ],
+        "protrusion_past_pcb": 1.016
+      },
+      "jst_ph_package_outlines": {
+        "BATT": {
+          "x": [
+            7.43,
+            15.43
+          ],
+          "y": [
+            17.217,
+            24.717
+          ]
+        },
+        "LOAD": {
+          "x": [
+            16.32,
+            24.32
+          ],
+          "y": [
+            17.217,
+            24.717
+          ]
+        }
+      },
+      "published_assembled_dimensions": [
+        32.0,
+        26.3,
+        7.2
+      ],
+      "revision_note": "Guide identifies Rev B1 as back-silkscreen jumper correction dated 2025-02-05. The B1 Eagle file still contains global REV=B. Both Eagle files have identical board outline, hole, and component placements.",
+      "caution": "USB and JST outlines are package drawings, not verified insertion or cable bend clearances. 7.2 height is product-page assembled overall, not a parsed STEP bounding box."
+    },
+    "4410_usb_c_microlipo_rev_A": {
+      "pcb": [
+        19.05,
+        22.86
+      ],
+      "outer_corner_radius_nominal": 2.54,
+      "corner_note": "Bottom-left in this coordinate frame is a 90 degree arc with unequal 2.54 and 2.413 mm offsets, giving ~2.48 mm arc radius.",
+      "mount_drill_diameter": 2.5,
+      "mount_pad_diameter": 3.2,
+      "mount_centers": [
+        [
+          2.54,
+          2.54
+        ],
+        [
+          16.51,
+          2.54
+        ],
+        [
+          2.54,
+          20.32
+        ],
+        [
+          16.51,
+          20.32
+        ]
+      ],
+      "mount_pitch": [
+        13.97,
+        17.78
+      ],
+      "usb_c_package_outline": {
+        "center_x": 9.525,
+        "x": [
+          5.055,
+          13.995
+        ],
+        "y": [
+          -1.143,
+          6.207
+        ],
+        "protrusion_past_pcb": 1.143
+      },
+      "jst_ph_package_outline": {
+        "x": [
+          5.525,
+          13.525
+        ],
+        "y": [
+          14.804,
+          22.304
+        ]
+      },
+      "published_assembled_dimensions": [
+        19.0,
+        24.0,
+        7.2
+      ],
+      "caution": "Product page lists long dimension first (24.0 x 19.0 x 7.2); transformed here to width, length, height. Connector package outlines are not verified mating or cable clearances. JST color can be black or tan per product page."
+    }
+  },
+  "primary_web_sources": {
+    "6091_product": "https://www.adafruit.com/product/6091",
+    "4410_product": "https://www.adafruit.com/product/4410",
+    "6091_download_guide": "https://learn.adafruit.com/adafruit-bq25185-usb-dc-solar-lithium-ion-polymer-charger/downloads",
+    "4410_download_guide": "https://learn.adafruit.com/adafruit-microlipo-and-minilipo-battery-chargers/downloads"
+  }
+}

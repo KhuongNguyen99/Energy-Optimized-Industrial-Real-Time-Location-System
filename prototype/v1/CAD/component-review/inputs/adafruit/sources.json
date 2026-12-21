@@ -1,0 +1,37 @@
+[
+  {
+    "file": "Adafruit bq25185 Breakout.brd",
+    "source": "https://github.com/adafruit/Adafruit-bq25185-Charger-Breakout-PCB/blob/main/Adafruit%20bq25185%20Breakout.brd",
+    "sha256": "05c842ca753d936899a5c3ffa666f1da840ac11f10066f84120cf501ebfe27fc",
+    "bytes": 1136381,
+    "commit_sha": "c988d74feb9c9557195ac9d225bb42d1971a0d66"
+  },
+  {
+    "file": "Adafruit bq25185 Breakout rev B1.brd",
+    "source": "https://github.com/adafruit/Adafruit-bq25185-Charger-Breakout-PCB/blob/main/Adafruit%20bq25185%20Breakout%20rev%20B1.brd",
+    "sha256": "729371459c8cc8c6fe35a9505f8e3490a70c7a4da59999b955e12fe00b3584e7",
+    "bytes": 1131429,
+    "commit_sha": "258247eda18f3cb40cd35997c1df3ebab135335c"
+  },
+  {
+    "file": "Adafruit USB C microlipo charger.brd",
+    "source": "https://github.com/adafruit/Adafruit-MicroLipo-PCB/blob/master/Adafruit%20USB%20C%20microlipo%20charger.brd",
+    "sha256": "b8e763aba83878db3fe9ff061a46e61d8c958ce7d2dfae46ad26c27f44c36639",
+    "bytes": 232722,
+    "commit_sha": "5bdaf6b1958471f238d3f1077c0d312cbbf60e9d"
+  },
+  {
+    "file": "6091 bq25185 USB Charger__6091 bq25185 USB Charger.step",
+    "source": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/main/6091%20bq25185%20USB%20Charger/6091%20bq25185%20USB%20Charger.step",
+    "sha256": "83b5b96c6088e4452de7dd0382b527478b74e2fe9def1779dccf9003c6d3a7c3",
+    "bytes": 1238086,
+    "commit_sha": "aa44c4f4fbca0cb7d92e9ccc3c2c152ebc6aad69"
+  },
+  {
+    "file": "4410 Micro Lipo USBC__4410 Micro Lipo USBC.step",
+    "source": "https://github.com/adafruit/Adafruit_CAD_Parts/blob/main/4410%20Micro%20Lipo%20USBC/4410%20Micro%20Lipo%20USBC.step",
+    "sha256": "e715d1f1d9ecf3fde18da2671f4c0021002265cd2a651f427927914a93e77f56",
+    "bytes": 928261,
+    "commit_sha": "9f50aaaea8442b3f6cc24c70590797da8e1199e1"
+  }
+]

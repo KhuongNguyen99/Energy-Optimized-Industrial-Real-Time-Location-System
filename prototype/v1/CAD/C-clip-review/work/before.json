@@ -1,0 +1,946 @@
+[
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Parts.csv",
+    "SHA256": "B66A1F14F121E53DC4342E14C29A532F6511345DCD77F864144E93AA5FF5A696"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Preview.html",
+    "SHA256": "34D5C4AF3EE3C16499BE5982180C538818C38767183FDA178C0334EE26BFA5DA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\README.md",
+    "SHA256": "6BCDCE4EF439F1560DF6FBF00D151E10110E6EF39077F845A2F0E46F1DD328B3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\UWB-Cases-R03-Wired.zip",
+    "SHA256": "A614B0A99C97F29FC6EB6559C24CC17681AD6FB7F5B613646EC1AF395405C5BE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Wire-guide.pdf",
+    "SHA256": "EC46C1D3FBFA9B4FADC4A7426DDFEF0985426F984F195D4403536202CF832300"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Wire-lengths.csv",
+    "SHA256": "C7BA579B06F32C81E052F086100CCA65B4AAE1598EB21E9487832556DD40DF46"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\26AWG-fit.step",
+    "SHA256": "51762D0A6903378FE1C77A7FA4F098383A8D592FD4EF890B6B97832F2CBA0046"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Anchor-2200-Wired.step",
+    "SHA256": "4065D7970A37ABCD40D791D911AE45086FDF82F5B8F0761059165E212265D147"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Anchor-2200.step",
+    "SHA256": "A0B87D2A90308B9ACD5A7B15AC8E992098FAFD109786E8796EF8850865778511"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Anchor-800-Wired.step",
+    "SHA256": "B3AD874AA0B87E7046B9D388C10EA8C304CF31A4E0027DC395CFBE05F45D5386"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Anchor-800.step",
+    "SHA256": "061108CF672EEBA7274734891F2B934253698C6626EF5766121DB3DA549C3C08"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Tag-300-Wired.step",
+    "SHA256": "9273CAFBB9ABA5ABE49A4A0BF45846731B06728E85736A87027415D6C5F3F7F1"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\CAD\\Tag-300.step",
+    "SHA256": "3A12EE0D9BC7B721C3497CA72D158D34A78684A8E3B462DE3F3C0BF85444A492"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\connectivity.json",
+    "SHA256": "B66685707938914405E53F1EAB2573BE66309241324E71288F82B34E42F4ED25"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\terminal_coordinates.json",
+    "SHA256": "9FF2BFBFE793553F06A6CFD6ABD36774C5E1E84EFF7726AB3E08CDFA99E121DF"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\wire-check.json",
+    "SHA256": "101D87E6E114A5D7744D91D013AA09DBF08E3D411D40BCD1BE4EC98AD6F4B09C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Anchor-2200\\erc.json",
+    "SHA256": "C4A9FDEBAE45BDB29AB9B37A902C78A8F96FBDE8F5C615B82F80E8ED631C1FFB"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Anchor-2200\\netlist.xml",
+    "SHA256": "6C56CAC774FB84949A6B7869892249ED3E344339F668DEF2DBB1A88A1E213D0B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Anchor-800\\erc.json",
+    "SHA256": "580781D6B618D8A32435446E886BC697D92B88FF9D2323CAF168DC81855036D6"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Anchor-800\\netlist.xml",
+    "SHA256": "0FC0992B9B79C65232F0391DCD457C084892361C6F058D597BFE6D273BF9F5B8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Tag-300\\erc.json",
+    "SHA256": "B46129A3066CABB4A7104DB9A7303824026B849296A50489816E4B7F5BB16698"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\checks\\Tag-300\\netlist.xml",
+    "SHA256": "8DCDF4A174B656F8DD04754D93EF24D4FA1877B0C640D9A53AB3C745C987FA0B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\bq25185-250mA.pdf",
+    "SHA256": "60CCC006931CA733C42ECB9FFA0454E206C2A4BAFCF8A8EE8F6822954C3C67D1"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\UWB-Wiring.pdf",
+    "SHA256": "068F5507F50B230F2ABD7FE4C48B089D217A7AAD6A4A4A7A0158290B06A7B845"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\Wires.csv",
+    "SHA256": "550E4733D9616748D3711B4C34FB36AD8110213A2911F95A91D437C4E15A2BAC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\Anchor-2200.kicad_prl",
+    "SHA256": "D51A492F0AD2DE4BFCFD0E84B3F8E40790CD45AB461C9479F73D50FE447F5118"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\Anchor-2200.kicad_pro",
+    "SHA256": "26982BCBE9C7F75579CAEA65146F883BC89285A0A66985C5A99FE351FDFECABD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\Anchor-2200.kicad_sch",
+    "SHA256": "6ECE8B69FA4AB2FE55BD379A7F7A9988645D4C2D93222C0FDEB6C62FABF397A1"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\Field.kicad_sym",
+    "SHA256": "560C44931E1635CCD69F20C02DAA8ABF3DBBFF0414E8FBDAE5774F006EC04D1A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\Field.kicad_wks",
+    "SHA256": "F90466B946B57BA7091CA848B3054B9DE4AC4637CB057BE3677BFCF8378F6232"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-2200\\sym-lib-table",
+    "SHA256": "EDFD6A277DE8FAE8501BA10DC394517AC1E6350B9D13788D23701F7F8C3A5E97"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\Anchor-800.kicad_prl",
+    "SHA256": "30DE61F76C5B3D225873308D66B73C583E16CDBA182B4C91671F6549EDF97B0B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\Anchor-800.kicad_pro",
+    "SHA256": "074915664C19D5265869CC6DAACAC37E1AFDB704B03AC3F73404B2797B620C8A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\Anchor-800.kicad_sch",
+    "SHA256": "A13C5C54649514342644E9D2F58BAAEAC674DAE15F791569A12B2901BCE2113B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\Field.kicad_sym",
+    "SHA256": "BF0CFF9F1E9DB8D2631F688728651828E882CBEA5F31DABF2BF6E55082A07C39"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\Field.kicad_wks",
+    "SHA256": "F90466B946B57BA7091CA848B3054B9DE4AC4637CB057BE3677BFCF8378F6232"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Anchor-800\\sym-lib-table",
+    "SHA256": "EDFD6A277DE8FAE8501BA10DC394517AC1E6350B9D13788D23701F7F8C3A5E97"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\Field.kicad_sym",
+    "SHA256": "633D229538F72CEAC8E1E8B90EDAB2B6385FB331C365626BEEFEEC2544B68E2B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\Field.kicad_wks",
+    "SHA256": "F90466B946B57BA7091CA848B3054B9DE4AC4637CB057BE3677BFCF8378F6232"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\sym-lib-table",
+    "SHA256": "EDFD6A277DE8FAE8501BA10DC394517AC1E6350B9D13788D23701F7F8C3A5E97"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\Tag-300.kicad_prl",
+    "SHA256": "038659C2C8532CBC627414DB63137520D0BA19C96CD32AF33708431F07A64F33"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\Tag-300.kicad_pro",
+    "SHA256": "E0835F241257705A0E167BC9A8E0015AFAF53131D88D03581B7310D2C9A5F197"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Electrical\\KiCad\\Tag-300\\Tag-300.kicad_sch",
+    "SHA256": "D851D659F573F36DCF7DA1DD4A3ECC2B0EF5663D34DF6C52AD205D170C13CDF6"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\inputs\\records\\uwb-cases-r03.json",
+    "SHA256": "7425A4F3626C4630420B34E544824B817B420F7B2932E4BE7B755E01ADFD204D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\26AWG-fit.stl",
+    "SHA256": "73CC119895EC58F49D17C76F87C47758C8D0377E846A9F781BAFAA9F22F4A07F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\M3-joint-sample.stl",
+    "SHA256": "BD144D94B7FAC0D597BB5E34412F189CCAF24EE2BDD87C6A9D3616A4561300FA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-2200\\Anchor-2200.3mf",
+    "SHA256": "A0CE6F9017729E38989FA92BB4EAB3ACAC5E65B9928D8D0C9057B091BD65C253"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-2200\\Base.stl",
+    "SHA256": "E5400C8619F9CB7D1239EC27662C6C4BAAA39C4D0100215532639E940366263D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-2200\\Deck.stl",
+    "SHA256": "9E40D53657C5538D96FE9247323DF5940C8C1ABA9F4C68A366CA70D725117EAE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-2200\\Lid.stl",
+    "SHA256": "1D9832980BEFC98C8F93EB183068E568F524E337FBCE8D6F3BD7B173F31A92F5"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-800\\Anchor-800.3mf",
+    "SHA256": "824224D87853C870631FA3ABD6E01981F3AA24961A0B46A389818D8820D4D64B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-800\\Base.stl",
+    "SHA256": "F71B92E3134077EC7DEAC48BABCC053CDA22601FCD1A9F07962EE76BD9C0D656"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-800\\Deck.stl",
+    "SHA256": "1C77FC73707F118CE74C222537C3F4698ACCEBB7FDE5EFE6AF7A5F7DBBB0780D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Anchor-800\\Lid.stl",
+    "SHA256": "F56A9C61C599C875CFBD1350894DE593DDD24F79480746AB611C221B990B9977"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Tag-300\\Base.stl",
+    "SHA256": "8E71A08A8245BDBE3C8ABEF7DE2E0DFCB641D5157B2AE780A12926493A475A13"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Tag-300\\Deck.stl",
+    "SHA256": "A10FF52D6AAAB18CC20E98162682F42ED915D3F58A8CA338DC5D6586EF03F32D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Tag-300\\Lid.stl",
+    "SHA256": "0FAEBA74909B81AB7ED1E2925F0F92A9B6B1CAA18391CCC7E7F8FDD72ED9C4B8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\Print\\Tag-300\\Tag-300.3mf",
+    "SHA256": "FCF25F6567D4827896C41DC9BECFC6451125C3BD902FB59154DB0491A2EE3E03"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\build.py",
+    "SHA256": "9565FC0192CC8C160BCF66023610594C3CB7DA9CF362256B11BAD89A2BCE5C51"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\fit-check.json",
+    "SHA256": "A6A29E88BAF0C5C720C4DD8A355436CEBF57EA4EC475CD88AADEAB75C46F78E5"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\gauges.py",
+    "SHA256": "3B52F35EEB477AB57F4FE4979F320FA92F68C0BEEAC0BBB261C2FBDA2535DF37"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\guide.py",
+    "SHA256": "9509252793011F6BB8F8659A889091781D1F108334EDFC1460E4E6E9F47CD259"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\original.py",
+    "SHA256": "CFE479EFC6CD8C5926CD72E19B057DB1EFE97D43BB90F129481C71EDC8AA8F40"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\package.py",
+    "SHA256": "591F024BCBB73E7D06848FF90C3FB08BAE9A3470CF515CF97EA56DD2EE0F5313"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\plate-check.json",
+    "SHA256": "0F914F2B39292F94E3B0E60A591148957DE12A9E30FBA4F650407D8461C20913"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\plate.py",
+    "SHA256": "C2830AE557568A9C87DBEBD22E1BB378C355D33A617080612BE95945639AD436"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\requirements.txt",
+    "SHA256": "D49CD7242E7EC2653C1B4FF400EC4E836664416785EBA192E3CADB79F06733C8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\routes.py",
+    "SHA256": "046962060A06BB500ED964751B4092E63223D3935A93EC5A09739E708FC56797"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\schedule.py",
+    "SHA256": "22014EFAB3E48D14596EFDEB67BDFDE2C2A36675D1B4CF74E51D37A79159501B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\verify_nets.py",
+    "SHA256": "A132C18AD928E5D92CFFD14AA564838C3627A122D16B9EE5C8D689DC1AA63C4E"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\verify_print.py",
+    "SHA256": "36C24F3840A9A28E49C768C8EE5512B569A768E882BD91F709D285270D6BCA0F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\verify_wires.py",
+    "SHA256": "F72F82FA0709704F99336B88ED79CDA7AA0737D1110153A88C13AFD00D87391E"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\verify.py",
+    "SHA256": "C7EADBE81CC987F5696690651F63D419FDE03FBD21BCA8696BE886483FCF844D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-three.LICENSE.txt",
+    "SHA256": "852E0E8699169BF9F6FDC6BDA3E682D078DCBC738B5D33E74DF594721BFF271D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-three.min.js",
+    "SHA256": "3B3A1C97DE3CE65EC5B28C28D9F2805A738E9651622691BA771AA95C79D41D51"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer.py",
+    "SHA256": "438C40AD543AF73ED8693FEF4DE4AC6F9ACF33A3B185E6D5FFEB827713BEF730"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Antenna.stl",
+    "SHA256": "7ECA3CD4273459B839C057B24059448E112FC3C5F710B56B2C5EBD342F723CDA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Base.stl",
+    "SHA256": "A5078B694A1FC47B9E1253956D35EDDEDFC6324727C9379A4AEE0F46F77B7E7A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Battery.stl",
+    "SHA256": "F45D2E78E4852E176CD9568CDE346D5AB96BE31C765A24E1760563AC5720F752"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Bolts.stl",
+    "SHA256": "1ED351F928592671B8C930E7D69615B1ADBCA00CC014552425AB92AC9FC04CC3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Charger.stl",
+    "SHA256": "A35EA06D236C0A8B52DBACCCD3A7C06E7A1A1027A05B1A8428B0B4E98F7EB9E4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Deck.stl",
+    "SHA256": "72C005FD540DF8C1D51CF47F02E24B56BB45B92778D27AFAB9943A68C25DAFF4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Details.stl",
+    "SHA256": "3575BCE8DE0DD9F3DA297C7BC18A56933A134B0AF15528437C4CAA624A7B3E75"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\layout.json",
+    "SHA256": "327BDA2AF1FD706F55403B5EC6C072D52D5FB1868F15EA8153C809117BFCAB31"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Lid.stl",
+    "SHA256": "4AAABC324BA00FD0A63902E4CF0A5B9AF0AECCCA23B8C6D4CBFF880C4D4332BC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Metal.stl",
+    "SHA256": "633686944C5CADE5BDF60C5598DF568701704565EF6FBDE71EB59C0C47C535B9"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Nuts.stl",
+    "SHA256": "59E7C62392068C9EA940369C7C30DF3E26620E0ED425D71ED174F7225B27B30C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Plugs.stl",
+    "SHA256": "0428968DAC9EF1A077F3CABDB6381A2CEAEF0AEBCC08B6E2FE6EEE082D47FD40"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Ports.stl",
+    "SHA256": "22790A4205517C72226634FE39BA96E29AF0280F3EA9D33D15148BBA5F1D2750"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Stem.stl",
+    "SHA256": "2534BEDAD210DD97CD48E24978064C8B87E04FCE55C3EF85A8906E0D0C5E6420"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\Switch.stl",
+    "SHA256": "C448B923BC5009259ACEEF075B3AC104B5F85C2AFF287D7C2469BD52DA335D99"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\UWB.stl",
+    "SHA256": "270AE810A73ADC854B252D4C624F92C0D12D8870CC8A7FC631E963AC9A06E79C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\W1.stl",
+    "SHA256": "B5EB5696BF971C8E074CB017FE847033F2E18803C54995BB42036584985B56E8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\W2.stl",
+    "SHA256": "D2FB3A8EAA7416DB43ED4D6E759B45DEE80319933512304692523A2DEA90E169"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\W3.stl",
+    "SHA256": "A42FBD287B2FBD1F00EBBD85AD2A3D11EEC9FC0F9C54A5C9901ED5F5AB91242A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\W4.stl",
+    "SHA256": "0901B34D9FA3CFC08631C1F4358A2C2194B9FD7C1F107D118EBC06E4D21C2B49"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-2200\\W5.stl",
+    "SHA256": "BE2A396FA55589ED5469AF94D9D1AE61FFE4B6AC309F2160DDD7CE8574F16B47"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Antenna.stl",
+    "SHA256": "2AEB9EDAA05C407A473215BDA7469932A619CB2CDA646C90CBF5D3BECD538AE0"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Base.stl",
+    "SHA256": "C12DF7863EA17F34F1B90150D29528382F4C553DF3742FACB321B4DEFC7042A7"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Battery.stl",
+    "SHA256": "4823DECA9345274BBBE999C11EDACBEED0035388BDCB7AABCFEC18F289A9A44C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Bolts.stl",
+    "SHA256": "8437587292264526EE8E13C3F5F66B95079039379B905AA05FE1EC58E8CEFF2A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Charger.stl",
+    "SHA256": "563D3EC872A89C10074983DFA3C9364FBDC510E2E6221B35763526C3F37952BB"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Deck.stl",
+    "SHA256": "428458A1EE6B58F51D68174D90DC7B324DEC1328CB137334F8F32E8424D6F054"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Details.stl",
+    "SHA256": "E667D0E3F511B0EB6879D0B8051DB8587DD991539947AD751A85A6244C0CA03B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\layout.json",
+    "SHA256": "2C2AD63FD254E838ACC561A3C8BB98A4F4BF831C8F32879FADAC43B0BF6CCF2C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Lid.stl",
+    "SHA256": "75FC5887D216A29A3B43EDDE6B62578A018A2591F36DA1501CB022B7938563A3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Metal.stl",
+    "SHA256": "AD62979E93E23BFBA0BE93D9F2A74FFDBF0353AB2ADEE6924BC7F17253C0A19A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Nuts.stl",
+    "SHA256": "72ADF648E0F2D482F37495ED976D4971327A9B9BED5F867C21018021139138FD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Plugs.stl",
+    "SHA256": "8A196DB094853E1B22C0C51D61D303F9DAF52E1DC3EECD084E5699D2638189B8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Ports.stl",
+    "SHA256": "62077032C2FB4402F5A18B9667EDAE2A3BFCDBD2E4C5639005BC4A4B9995DBFD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Stem.stl",
+    "SHA256": "44227D4DA2E0AB4752FBB95990E38C8CF5AD7A2B30C8D32CEF418C1252564557"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\Switch.stl",
+    "SHA256": "E7739580939DB466F02AD13B06C25713C7ECBCE2FDF6E29B70045B72348BF8AC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\UWB.stl",
+    "SHA256": "68C3465FBAF36316FB073BB64D942A88055FB73D01210D51A5E2A9695454FAEA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\W1.stl",
+    "SHA256": "C411C674205E418CFB83A06832B6B7CCDCE4AFEF81B2C2D5E82B003191BBD96D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\W2.stl",
+    "SHA256": "42F99E36F56424690A091A150EAF51E673A21641752288E902F26F69F7F2E459"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\W3.stl",
+    "SHA256": "479FA05768F1856A8A3AED702B9FC2EAAB7B038859116C897572D8EB3B122D0A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\W4.stl",
+    "SHA256": "90BBA929CAF7951FA98DF5BFEFCB623281B42FB712C20A5349848CF3BDFC2BEC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Anchor-800\\W5.stl",
+    "SHA256": "C4DD521B1FB0F73CC770E7AFD74B437B0BFC9379B14A2CE089D366526E1FBA90"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Antenna.stl",
+    "SHA256": "627433602DBA79971EF48181A9F92294511AD27B11115CF0F35A43FAD4815FCE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Base.stl",
+    "SHA256": "9DB16114BF8BE646ACD227098E974FE1EADEBF7628C2C0A22B5313A2C158FF81"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Battery.stl",
+    "SHA256": "F1BCEEF7C68956E27CFA8B76AC3FBFDE3C077BC67025544B12ECD32BDB424EAC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Bolts.stl",
+    "SHA256": "0B289F295B23FB1A3E91C238154DCDC0D7F6021884DAC7565CC0985CB855ECB4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Charger.stl",
+    "SHA256": "9ECE428E2AB2E346625FA6CD8C8664E44347B54DAADA49C165AB2FF86A1BA9E8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Deck.stl",
+    "SHA256": "58A828243339C1877736611DCEEB3E1B4C82C92E72609F648245E46D788FE4B2"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Details.stl",
+    "SHA256": "883760A2286E5C6F3EA4625B9F5DBA41A847DB46F3A337449A77E74F97798CA3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\layout.json",
+    "SHA256": "4FA842DCEA6A614B3B899E33A1CE6B433C6418E6B1524873AC354C698716C196"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Lid.stl",
+    "SHA256": "628AF50C47194CE231ED715B27C533B531F730C33AE53DAD09DFC1D1905A131D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Metal.stl",
+    "SHA256": "964056261CB024271EA76279950FA2A19590551928636FA3C7100AF97C04FFFC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Nuts.stl",
+    "SHA256": "6F5413FE3FAB3B8ECDAA00C66528E593AC0E5DD085D62411D396005D4B9D3483"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Plugs.stl",
+    "SHA256": "66EB2CB73A18DFCA9918791889AE33F662E352909295723DDB780D827E648003"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Ports.stl",
+    "SHA256": "A16ED3120DBD4260FF21D1594C2838CD5EAADC3668D99D958C5A573B0485C357"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Stem.stl",
+    "SHA256": "E8A1D8825335914A2A07E39E7195D7DB6F3D498680AC12AEA424542F80667F58"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\Switch.stl",
+    "SHA256": "9DE03FFBEE290FE52A5D76FBBBD3E67FE5842D2B45D9E77566EB789AC246968B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\UWB.stl",
+    "SHA256": "4500C7F86AE8F7894D9984BE6F6EDE3A1E1F5D3F50D0FE26AEAD5850965C1EEE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\W1.stl",
+    "SHA256": "30413354CFA54E657D17F40B0CD2AC2E7D8E8FEC1EDBFC8001C65E9995660437"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\W2.stl",
+    "SHA256": "C24BD788C8292E561D795B0F11ECFF211E0B67A55EA97383011B79BABD22B495"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\W3.stl",
+    "SHA256": "F7A5BB5776EA619D58E81695271A40C1342C0D90AB85C561586863A126CFD4C9"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\W4.stl",
+    "SHA256": "1301E863BBC0B32E9CA1AB079344BB1EBF736FB514C1608AB5AD5B24436D228F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\scene\\Tag-300\\W5.stl",
+    "SHA256": "4D5E6273F13AB5A65A3E4A3D129DF14971CC5D18FA91678A88A763A1DB7457EC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\base-detail.png",
+    "SHA256": "717D10C862B01257BC63138D69E89B356BAAB53C482387ECA780299049C8FE1F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\deck-detail.png",
+    "SHA256": "727CFB73180B759AC2D28A55155A1BA92F37D72AE0F8967D3E17A4AD79178159"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\desktop.png",
+    "SHA256": "D9110C46D0C39B52063B0A1DFF24E42A945DE908D98895F6E0AA158BCA9BF5FD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\make_fixture.py",
+    "SHA256": "DC3E564963AD3A81B0E6D03BF5099A0034188CCBABA8CAEBE9229EAEC7529723"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\mobile.png",
+    "SHA256": "EC3EA5CC384DC3F56E4F7B78A6A94C54A99B3E4AB07E7A9BE6FEC326BD1F9D6A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\test_viewer.py",
+    "SHA256": "7815C016A25207551FF2D1A049BF0DF749504D4BEA084DE7618A17560734EA56"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\layouts\\Anchor-2200.json",
+    "SHA256": "F88FBC3F4EA979AC078D46EF29018E18CBE74ABEEA2002BE48F93D6EDEFCE15D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\layouts\\Anchor-800.json",
+    "SHA256": "22208E96E95CA0E9025E5F8618ADAD187754CE1385D9F3A72D999D08B6F7A42D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\layouts\\Tag-300.json",
+    "SHA256": "22208E96E95CA0E9025E5F8618ADAD187754CE1385D9F3A72D999D08B6F7A42D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Antenna.stl",
+    "SHA256": "7ECA3CD4273459B839C057B24059448E112FC3C5F710B56B2C5EBD342F723CDA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Base.stl",
+    "SHA256": "F87052D866B7E052A6ABCF16EE9B9A02072CD6FFF458080B049C49C794C23340"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Battery.stl",
+    "SHA256": "F45D2E78E4852E176CD9568CDE346D5AB96BE31C765A24E1760563AC5720F752"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Bolts.stl",
+    "SHA256": "1ED351F928592671B8C930E7D69615B1ADBCA00CC014552425AB92AC9FC04CC3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Charger.stl",
+    "SHA256": "A35EA06D236C0A8B52DBACCCD3A7C06E7A1A1027A05B1A8428B0B4E98F7EB9E4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Deck.stl",
+    "SHA256": "339932C2334F4CC227BC9778D9AF736B2C375F66F510D88D4F49A0EF159E5260"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Details.stl",
+    "SHA256": "3575BCE8DE0DD9F3DA297C7BC18A56933A134B0AF15528437C4CAA624A7B3E75"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Lid.stl",
+    "SHA256": "4AAABC324BA00FD0A63902E4CF0A5B9AF0AECCCA23B8C6D4CBFF880C4D4332BC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Metal.stl",
+    "SHA256": "633686944C5CADE5BDF60C5598DF568701704565EF6FBDE71EB59C0C47C535B9"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Nuts.stl",
+    "SHA256": "59E7C62392068C9EA940369C7C30DF3E26620E0ED425D71ED174F7225B27B30C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Ports.stl",
+    "SHA256": "22790A4205517C72226634FE39BA96E29AF0280F3EA9D33D15148BBA5F1D2750"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Stem.stl",
+    "SHA256": "2534BEDAD210DD97CD48E24978064C8B87E04FCE55C3EF85A8906E0D0C5E6420"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\Switch.stl",
+    "SHA256": "C448B923BC5009259ACEEF075B3AC104B5F85C2AFF287D7C2469BD52DA335D99"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\UWB.stl",
+    "SHA256": "270AE810A73ADC854B252D4C624F92C0D12D8870CC8A7FC631E963AC9A06E79C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\W1.stl",
+    "SHA256": "8F6AC06CBD54E15D20F6DD355A14C47CBF267E6BA0CD40CE9B6827943D0D2494"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\W2.stl",
+    "SHA256": "980A0689FBF6FF37FD4840F9D9FF0EB0912E077D889D5148CDCFEB87D18F113D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\W3.stl",
+    "SHA256": "799C4050732314E626B4C77EA7DD899E4270BEC27F0CF662059CA9E178F05647"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\W4.stl",
+    "SHA256": "52C6CE1C591D2938EF767458A407EFEC41748AF39BB21F06CA1D4E505D2E5BF6"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-2200\\W5.stl",
+    "SHA256": "B1884DB335D738C4EAAFA61DA851487B165CA1CFD082B4949361B8328614C699"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Antenna.stl",
+    "SHA256": "2AEB9EDAA05C407A473215BDA7469932A619CB2CDA646C90CBF5D3BECD538AE0"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Base.stl",
+    "SHA256": "EC205EFECB921B2F2C179E15D828CFD684339BBD8F2E26A1DF6002B7CB7DA6EB"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Battery.stl",
+    "SHA256": "4823DECA9345274BBBE999C11EDACBEED0035388BDCB7AABCFEC18F289A9A44C"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Bolts.stl",
+    "SHA256": "8437587292264526EE8E13C3F5F66B95079039379B905AA05FE1EC58E8CEFF2A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Charger.stl",
+    "SHA256": "563D3EC872A89C10074983DFA3C9364FBDC510E2E6221B35763526C3F37952BB"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Deck.stl",
+    "SHA256": "E9677CA8BA5917F2014665FCE5EC5E82BC6A6CD0FFEF4DB4B622A219FA3F7A28"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Details.stl",
+    "SHA256": "E667D0E3F511B0EB6879D0B8051DB8587DD991539947AD751A85A6244C0CA03B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Lid.stl",
+    "SHA256": "75FC5887D216A29A3B43EDDE6B62578A018A2591F36DA1501CB022B7938563A3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Metal.stl",
+    "SHA256": "AD62979E93E23BFBA0BE93D9F2A74FFDBF0353AB2ADEE6924BC7F17253C0A19A"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Nuts.stl",
+    "SHA256": "72ADF648E0F2D482F37495ED976D4971327A9B9BED5F867C21018021139138FD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Ports.stl",
+    "SHA256": "62077032C2FB4402F5A18B9667EDAE2A3BFCDBD2E4C5639005BC4A4B9995DBFD"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Stem.stl",
+    "SHA256": "44227D4DA2E0AB4752FBB95990E38C8CF5AD7A2B30C8D32CEF418C1252564557"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\Switch.stl",
+    "SHA256": "E7739580939DB466F02AD13B06C25713C7ECBCE2FDF6E29B70045B72348BF8AC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\UWB.stl",
+    "SHA256": "68C3465FBAF36316FB073BB64D942A88055FB73D01210D51A5E2A9695454FAEA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\W1.stl",
+    "SHA256": "8F6AC06CBD54E15D20F6DD355A14C47CBF267E6BA0CD40CE9B6827943D0D2494"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\W2.stl",
+    "SHA256": "980A0689FBF6FF37FD4840F9D9FF0EB0912E077D889D5148CDCFEB87D18F113D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\W3.stl",
+    "SHA256": "799C4050732314E626B4C77EA7DD899E4270BEC27F0CF662059CA9E178F05647"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\W4.stl",
+    "SHA256": "52C6CE1C591D2938EF767458A407EFEC41748AF39BB21F06CA1D4E505D2E5BF6"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Anchor-800\\W5.stl",
+    "SHA256": "B1884DB335D738C4EAAFA61DA851487B165CA1CFD082B4949361B8328614C699"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Antenna.stl",
+    "SHA256": "627433602DBA79971EF48181A9F92294511AD27B11115CF0F35A43FAD4815FCE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Base.stl",
+    "SHA256": "6826FCC102AB59F5B0580806ED00F8703884DFB9E5399ADC03B4D0F88BA918E8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Battery.stl",
+    "SHA256": "F1BCEEF7C68956E27CFA8B76AC3FBFDE3C077BC67025544B12ECD32BDB424EAC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Bolts.stl",
+    "SHA256": "0B289F295B23FB1A3E91C238154DCDC0D7F6021884DAC7565CC0985CB855ECB4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Charger.stl",
+    "SHA256": "9ECE428E2AB2E346625FA6CD8C8664E44347B54DAADA49C165AB2FF86A1BA9E8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Deck.stl",
+    "SHA256": "8B4A1A0488720546D89DF3A73747AF49487CA2CE726605038A2B9672979655C8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Details.stl",
+    "SHA256": "883760A2286E5C6F3EA4625B9F5DBA41A847DB46F3A337449A77E74F97798CA3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Lid.stl",
+    "SHA256": "628AF50C47194CE231ED715B27C533B531F730C33AE53DAD09DFC1D1905A131D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Metal.stl",
+    "SHA256": "964056261CB024271EA76279950FA2A19590551928636FA3C7100AF97C04FFFC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Nuts.stl",
+    "SHA256": "6F5413FE3FAB3B8ECDAA00C66528E593AC0E5DD085D62411D396005D4B9D3483"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Ports.stl",
+    "SHA256": "A16ED3120DBD4260FF21D1594C2838CD5EAADC3668D99D958C5A573B0485C357"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Stem.stl",
+    "SHA256": "E8A1D8825335914A2A07E39E7195D7DB6F3D498680AC12AEA424542F80667F58"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\Switch.stl",
+    "SHA256": "9DE03FFBEE290FE52A5D76FBBBD3E67FE5842D2B45D9E77566EB789AC246968B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\UWB.stl",
+    "SHA256": "4500C7F86AE8F7894D9984BE6F6EDE3A1E1F5D3F50D0FE26AEAD5850965C1EEE"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\W1.stl",
+    "SHA256": "8F6AC06CBD54E15D20F6DD355A14C47CBF267E6BA0CD40CE9B6827943D0D2494"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\W2.stl",
+    "SHA256": "980A0689FBF6FF37FD4840F9D9FF0EB0912E077D889D5148CDCFEB87D18F113D"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\W3.stl",
+    "SHA256": "799C4050732314E626B4C77EA7DD899E4270BEC27F0CF662059CA9E178F05647"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\W4.stl",
+    "SHA256": "52C6CE1C591D2938EF767458A407EFEC41748AF39BB21F06CA1D4E505D2E5BF6"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\viewer-test\\scene\\Tag-300\\W5.stl",
+    "SHA256": "B1884DB335D738C4EAAFA61DA851487B165CA1CFD082B4949361B8328614C699"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\source\\__pycache__\\viewer.cpython-311.pyc",
+    "SHA256": "5BD65FD620454F223C781B4E7F034AD304EF00FADF2FFA121C2D032C68BADFA3"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\finishprint.py",
+    "SHA256": "677552A52D0D7460953B624B52C04C0DC983E85A3C295BAD9A91E173A09567DC"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\lengths-pre.csv",
+    "SHA256": "C7BA579B06F32C81E052F086100CCA65B4AAE1598EB21E9487832556DD40DF46"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\refine_print.py",
+    "SHA256": "D4020FE21286A484C816B2E9F57A8BCBE6E3BAEBE0C714A6CBAC783ABE11A938"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\check.py",
+    "SHA256": "08A34F855FB9A61C1DCAC566DE36FCA7FCC5F383422ECC5EB925000B51ABEC5B"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\demo-1.png",
+    "SHA256": "17F7AFFD06C215BFBA53AD6B630EA986A024594D39D7F7512DBCF8087D056FAB"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\demo-3.png",
+    "SHA256": "C245C2D78EAE0481CBB37F8A24D95AB80AF545610E1EC7F0BCC8CE148CFCAD15"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\demo.pdf",
+    "SHA256": "5E525EB44AC49611143952953B7E3ADF40F8D5120AA4A112011A2084EB1E2A13"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\final-1.png",
+    "SHA256": "90D6AB05163E4EF503ECD08A33A3B1174666158D7820330A64C37517B04785F9"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\final-2.png",
+    "SHA256": "A6042012B792260EAD14AFD3D66B852628FFF38815C1F8C7706E885F8F3A0C3F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\final-3.png",
+    "SHA256": "C013980DA4DA4CCF79B924047BDD66CD93C9C46C6D973ED17C9E371A6DD2F481"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\test-1.png",
+    "SHA256": "9CD4EBF61778F4050964529AE93B932F3D5D1C48715711EBEFF3C89B1E1C4088"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\test-2.png",
+    "SHA256": "737ACBE787CA302F3C6AA4C147DA95AA07AA14396FF71666F360EB2B5F6FFD3F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\test-3.png",
+    "SHA256": "7C9C7050586C5CF62C61109019AAC703132AF3CEA7AA7B11DF6A393355CB95C7"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\guide\\test-4.png",
+    "SHA256": "B86569596DA867BE336785BCDA127289FBF698217DE2DC4770223129347A4EBF"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\codex-clipboard-4c3d8b94-096c-4039-ae47-0e2288ce774e_preview.png",
+    "SHA256": "05E4B27B60F348592FFDE6750FC85D894B5E524AD0FB42F5F3A2B349A5AA8B85"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\codex-clipboard-6eb366c5-898a-4b09-ae46-672f377e77f4_preview.png",
+    "SHA256": "759BECA914B2EE562FE6CCA9DFEA26CBCB6F5BDC9B551C1EBB80C1E6B97EC0E8"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\codex-clipboard-887fb1b8-c688-452f-8a98-3757bdc02348_preview.png",
+    "SHA256": "C55937FDDD74D7F51C26D41B4E3E316E1872B85BFE1BC1027ABD20E03C6A7C78"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\crop.py",
+    "SHA256": "7D720786E16951C3B9160888BDF42F816ADB80A3DFD395CDD0A5C0814CBEE981"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\extract.py",
+    "SHA256": "8E0C1ED26D68F0429E2B737AF975D66401A2EE6A63BC1066ACD846D7E18BCFF2"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\j1_back.png",
+    "SHA256": "4D5F1A99465FF2A129ABB47250DE3BC2A7CEE9D2A71807708216F5B1B706CC06"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\j1_front.png",
+    "SHA256": "64B06E33EC51D1CEFA6F1D47D69B45F75F2534DE96E72629F8996800F50ED2B9"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\j1.py",
+    "SHA256": "3EB4FAC62A1194700811B4C6B491E2EE9A7E42BA81975B744EC53616EBF3569F"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\JST_PH.pdf",
+    "SHA256": "447624F4F2F7D37C58C1EAA7EE314AD757FE7AFF48F6186491EF6F69FBC00B96"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\PH_page2.png",
+    "SHA256": "E40B7E22F06ED4917553797E4E6239A4970DAD5DDED87FA55CEEE258D7DAD8E7"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\PH_page4.png",
+    "SHA256": "E23A44C43C387637B7DF4C9E88D45FCC0B4FDC0558EFBB14ACA733887C572434"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\photos.py",
+    "SHA256": "EBCE5347093CE7F6D391A1AF8D833DFA72A828D0C6A845676ACB04D7E072ABCF"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\pins.py",
+    "SHA256": "85EA35110865EFB4396313AEFFF215E76EAE07075AB803B989A3847F7B346BFA"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\report.py",
+    "SHA256": "32377543F332A4EE8AB3C9F746FCA3E7C347D8A4952D297D2EE42E2E9B4F8BC4"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\terminal_coordinates.json",
+    "SHA256": "9FF2BFBFE793553F06A6CFD6ABD36774C5E1E84EFF7726AB3E08CDFA99E121DF"
+  },
+  {
+    "Path": "D:\\UWB development board\\enclosures-M3-R03\\work\\terminals\\v1008.png",
+    "SHA256": "703CF29AA3EA6B900A22A586FC0FA0A63A2EF98AEEEBFDB212F59E90959A0D2B"
+  }
+]

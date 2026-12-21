@@ -1,0 +1,514 @@
+{
+  "status": "ok",
+  "bed_mm": [
+    180.0,
+    180.0
+  ],
+  "required_gap_mm": 5.0,
+  "variants": {
+    "Tag-300": {
+      "status": "ok",
+      "parts": {
+        "Base": {
+          "vertices": 5404,
+          "triangles": 10824,
+          "volume_mm3": 13098.0869,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              54.2,
+              74.8,
+              12.2
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            74.8,
+            12.2
+          ],
+          "placement": {
+            "slot": [
+              0,
+              0
+            ],
+            "translation_mm": [
+              33.3,
+              12.7,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                33.3,
+                12.7,
+                0.0
+              ],
+              [
+                87.5,
+                87.5,
+                12.2
+              ]
+            ]
+          }
+        },
+        "Deck": {
+          "vertices": 3181,
+          "triangles": 6378,
+          "volume_mm3": 7127.56016,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              54.2,
+              74.8,
+              5.52
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            74.8,
+            5.52
+          ],
+          "placement": {
+            "slot": [
+              0,
+              1
+            ],
+            "translation_mm": [
+              92.5,
+              12.7,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                92.5,
+                12.7,
+                0.0
+              ],
+              [
+                146.7,
+                87.5,
+                5.52
+              ]
+            ]
+          }
+        },
+        "Lid": {
+          "vertices": 5068,
+          "triangles": 10144,
+          "volume_mm3": 14395.76157,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            [
+              54.2,
+              74.8,
+              16.6
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            74.8,
+            16.6
+          ],
+          "placement": {
+            "slot": [
+              1,
+              0
+            ],
+            "translation_mm": [
+              33.3,
+              92.5,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                33.3,
+                92.5,
+                -0.0
+              ],
+              [
+                87.5,
+                167.3,
+                16.6
+              ]
+            ]
+          }
+        }
+      },
+      "layout": {
+        "bed_mm": [
+          180.0,
+          180.0
+        ],
+        "gap_mm": 5.0,
+        "layout_bounds_mm": [
+          [
+            33.3,
+            12.7
+          ],
+          [
+            146.7,
+            167.3
+          ]
+        ]
+      },
+      "round_trip": {
+        "zip_valid": true,
+        "objects": 3,
+        "build_items": 3,
+        "meshes_revalidated": true,
+        "source_geometry_matches": true,
+        "clearance_rechecked": true,
+        "independent_reader": "trimesh scene: three valid named solids and matching plate bounds"
+      },
+      "output": "D:\\UWB development board\\enclosures\\Print\\Tag-300\\Tag-300.3mf",
+      "bytes": 280541
+    },
+    "Anchor-800": {
+      "status": "ok",
+      "parts": {
+        "Base": {
+          "vertices": 4948,
+          "triangles": 9912,
+          "volume_mm3": 14067.14582,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              54.2,
+              79.2,
+              12.8
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            79.2,
+            12.8
+          ],
+          "placement": {
+            "slot": [
+              0,
+              0
+            ],
+            "translation_mm": [
+              33.3,
+              8.3,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                33.3,
+                8.3,
+                0.0
+              ],
+              [
+                87.5,
+                87.5,
+                12.8
+              ]
+            ]
+          }
+        },
+        "Deck": {
+          "vertices": 3181,
+          "triangles": 6378,
+          "volume_mm3": 7556.82367,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              54.2,
+              79.2,
+              5.52
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            79.2,
+            5.52
+          ],
+          "placement": {
+            "slot": [
+              0,
+              1
+            ],
+            "translation_mm": [
+              92.5,
+              8.3,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                92.5,
+                8.3,
+                0.0
+              ],
+              [
+                146.7,
+                87.5,
+                5.52
+              ]
+            ]
+          }
+        },
+        "Lid": {
+          "vertices": 5130,
+          "triangles": 10268,
+          "volume_mm3": 15089.43745,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            [
+              54.2,
+              79.2,
+              16.6
+            ]
+          ],
+          "size_mm": [
+            54.2,
+            79.2,
+            16.6
+          ],
+          "placement": {
+            "slot": [
+              1,
+              0
+            ],
+            "translation_mm": [
+              33.3,
+              92.5,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                33.3,
+                92.5,
+                -0.0
+              ],
+              [
+                87.5,
+                171.7,
+                16.6
+              ]
+            ]
+          }
+        }
+      },
+      "layout": {
+        "bed_mm": [
+          180.0,
+          180.0
+        ],
+        "gap_mm": 5.0,
+        "layout_bounds_mm": [
+          [
+            33.3,
+            8.3
+          ],
+          [
+            146.7,
+            171.7
+          ]
+        ]
+      },
+      "round_trip": {
+        "zip_valid": true,
+        "objects": 3,
+        "build_items": 3,
+        "meshes_revalidated": true,
+        "source_geometry_matches": true,
+        "clearance_rechecked": true,
+        "independent_reader": "trimesh scene: three valid named solids and matching plate bounds"
+      },
+      "output": "D:\\UWB development board\\enclosures\\Print\\Anchor-800\\Anchor-800.3mf",
+      "bytes": 273603
+    },
+    "Anchor-2200": {
+      "status": "ok",
+      "parts": {
+        "Base": {
+          "vertices": 4455,
+          "triangles": 8926,
+          "volume_mm3": 15643.24357,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              58.4,
+              76.8,
+              14.6
+            ]
+          ],
+          "size_mm": [
+            58.4,
+            76.8,
+            14.6
+          ],
+          "placement": {
+            "slot": [
+              0,
+              0
+            ],
+            "translation_mm": [
+              29.1,
+              10.7,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                29.1,
+                10.7,
+                0.0
+              ],
+              [
+                87.5,
+                87.5,
+                14.6
+              ]
+            ]
+          }
+        },
+        "Deck": {
+          "vertices": 3181,
+          "triangles": 6378,
+          "volume_mm3": 7903.28825,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              58.4,
+              76.8,
+              5.52
+            ]
+          ],
+          "size_mm": [
+            58.4,
+            76.8,
+            5.52
+          ],
+          "placement": {
+            "slot": [
+              0,
+              1
+            ],
+            "translation_mm": [
+              92.5,
+              10.7,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                92.5,
+                10.7,
+                0.0
+              ],
+              [
+                150.9,
+                87.5,
+                5.52
+              ]
+            ]
+          }
+        },
+        "Lid": {
+          "vertices": 5208,
+          "triangles": 10424,
+          "volume_mm3": 15562.58045,
+          "bounds_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              58.4,
+              76.8,
+              16.6
+            ]
+          ],
+          "size_mm": [
+            58.4,
+            76.8,
+            16.6
+          ],
+          "placement": {
+            "slot": [
+              1,
+              0
+            ],
+            "translation_mm": [
+              29.1,
+              92.5,
+              0.0
+            ],
+            "bounds_mm": [
+              [
+                29.1,
+                92.5,
+                0.0
+              ],
+              [
+                87.5,
+                169.3,
+                16.6
+              ]
+            ]
+          }
+        }
+      },
+      "layout": {
+        "bed_mm": [
+          180.0,
+          180.0
+        ],
+        "gap_mm": 5.0,
+        "layout_bounds_mm": [
+          [
+            29.1,
+            10.7
+          ],
+          [
+            150.9,
+            169.3
+          ]
+        ]
+      },
+      "round_trip": {
+        "zip_valid": true,
+        "objects": 3,
+        "build_items": 3,
+        "meshes_revalidated": true,
+        "source_geometry_matches": true,
+        "clearance_rechecked": true,
+        "independent_reader": "trimesh scene: three valid named solids and matching plate bounds"
+      },
+      "output": "D:\\UWB development board\\enclosures\\Print\\Anchor-2200\\Anchor-2200.3mf",
+      "bytes": 264140
+    }
+  }
+}

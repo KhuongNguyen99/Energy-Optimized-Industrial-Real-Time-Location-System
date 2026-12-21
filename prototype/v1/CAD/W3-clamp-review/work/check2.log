@@ -1,0 +1,5 @@
+W3-sample.stl [(14, 4), (14, 4)] []
+proposed-base.stl [(14, 4), (14, 4)] []
+Gaps {'W1': 0.26, 'W2': 0.26, 'W3': 0.26, 'W4': 2.0, 'W5': 2.783613, 'Plugs': 3.591291, 'Battery': 0.5, 'Switch': 0.0, 'Stem': 0.88, 'Charger': 0.0, 'Ports': 1.559527, 'Switch insertion': 0.0}
+Deck local 0.375
+Local entry [{'start': (60.0, 3.8), 'end': (60.0, 0.12), 'intervals': 36, 'min_sampled_mm': 0.38, 'bounded_gap_mm': 0.328}, {'start': (60.0, 0.12), 'end': (0.0, 0.12), 'intervals': 52, 'min_sampled_mm': 0.179, 'bounded_gap_mm': 0.142}, {'start': (0.0, 0.12), 'end': (0.0, 0.0), 'intervals': 3, 'min_sampled_mm': 0.179, 'bounded_gap_mm': 0.158}] lift hits 2

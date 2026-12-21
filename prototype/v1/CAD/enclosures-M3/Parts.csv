@@ -1,0 +1,17 @@
+﻿Item,Tag-300 per device,Anchor-800 per device,Anchor-2200 per device,Total for six,Notes
+Printed base,1,1,1,6,Match the variant
+Printed deck,1,1,1,6,Match the variant
+Printed lid,1,1,1,6,Match the variant
+M3 x 20 mm hex socket head cap bolt,4,4,4,24,From kit. Insert from lid. No washers
+Plain M3 hex nut,4,4,4,24,From kit. Seat in back of base
+Removable 0.5 mm pad for pack,1,1,1,6,Test without compressing the pouch
+Double-sided insulating 0.8 mm mounting tape patch,1,1,1,6,On raised charger pad. See README for sizes
+Qorvo DWM3001CDK C2,1,1,1,6,Existing development boards
+Three-terminal slide switch,1,1,1,6,Test in sample first
+Micro-Lipo 4410,1,0,0,2,USB-C at bottom
+bq25185 6091,0,1,0,2,USB-C at right
+V1008,0,0,1,2,USB-C at bottom
+602025 pack,1,0,0,2,300 mAh
+802535 pack,0,1,0,2,800 mAh
+103450PL pack,0,0,1,2,2200 mAh
+Wiring and adapters,1,1,1,6,One custom harness per device to be confirmed separately

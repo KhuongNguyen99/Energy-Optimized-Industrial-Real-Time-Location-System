@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "source/build.py": "e106d73e79ae024c1dea83f3e31bbe21d6475a70296ee3620bbef55a6fce780b",
+    "source/plate.py": "c2830ae557568a9c87dbebd22e1bb378c355d33a617080612be95945639ad436",
+    "source/requirements.txt": "d49cd7242e7ec2653c1b4ff400ec4e836664416785eba192e3cadb79f06733c8",
+    "source/sample.py": "6c6d857c40ab99aeefc6acedc0dbed044a716b65856c33472a4fe9167d195e33",
+    "source/sheet.py": "6583e55f513298b3828e1529cd268bddb28a74e5cbffa11bcccbfede87946e46",
+    "source/verify.py": "c7eadbe81cc987f5696690651f63d419fde03fbd21bca8696be886483fcf844d",
+    "source/viewer-three.LICENSE.txt": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+    "source/viewer-three.min.js": "3b3a1c97de3ce65ec5b28c28d9f2805a738e9651622691ba771aa95c79d41d51",
+    "source/viewer.py": "1050721d736c1572c294cc5f4810b04d1f4b4a695293c25047b9d3351dea506c"
+  },
+  "outputs": {
+    "Assembly.pdf": "18e34bbe1099e38eae712e916cc1cd8312e9d8584371cd55d02647e7a839c7bf",
+    "CAD/Anchor-2200.step": "3c2605125bc522e59fc11cbdcf112ad2c8a492b1e7d4e27b5341f618c992fd97",
+    "CAD/Anchor-800.step": "fd7cdf38e114b05b686e451b2bda2f02fc40b3e717ec1a2fa1fe566a9dd51f94",
+    "CAD/Tag-300.step": "755e8aaac467c5983d63ffe92e7d4d30995e1ea150d9b49cd0101de4dfc55201",
+    "Parts.csv": "056269ae0a9b8679d59f31cb90936ea45cb018844fff3ed9e2fe06a38dff0437",
+    "Preview.html": "7db10437c0bffa63c39ee8e6cbaede58fc241c2cb9eb9b51a3dab3e17007e7dd",
+    "Print/Anchor-2200/Anchor-2200.3mf": "e5a417942cc22480d73f4e89c5acddfb64a7a830555026f33c419a0143f9a16c",
+    "Print/Anchor-2200/Base.stl": "839525f6e9378bafe7e813a4ad121af8acaa59305899d9222357300cf8b16bb2",
+    "Print/Anchor-2200/Deck.stl": "4fff47a7edfc8a648489e1a45a48367b2f6a2b884ca1fbce89257c847f94586e",
+    "Print/Anchor-2200/Lid.stl": "1d9832980befc98c8f93eb183068e568f524e337fbce8d6f3bd7b173f31a92f5",
+    "Print/Anchor-800/Anchor-800.3mf": "7c48df759754722159a163b57b9c4f3aadb2f1a7d2dcfc26f33fd2047800356a",
+    "Print/Anchor-800/Base.stl": "7092320815ca4019b062c7320a0c947f3152a1cf8c3cde897b582e6621d9210f",
+    "Print/Anchor-800/Deck.stl": "a7ced838f3900419e1ec59f44e3d2f796405e5f0c2d6e4ec33457e160d690b5e",
+    "Print/Anchor-800/Lid.stl": "f56a9c61c599c875cfbd1350894de593ddd24f79480746ab611c221b990b9977",
+    "Print/Optional-fit-sample.stl": "bd144d94b7fac0d597bb5e34412f189ccaf24ee2bdd87c6a9d3616a4561300fa",
+    "Print/Tag-300/Base.stl": "797de9926036428df9143ad05cbb4803fed24e5ece7a9287e81dde447c0981e8",
+    "Print/Tag-300/Deck.stl": "cfbc4eb94879a352dbf8a9a5c9fab43ee52c2fbde3f6042a8c103fda2b9110e0",
+    "Print/Tag-300/Lid.stl": "0faeba74909b81ab7ed1e2925f0f92a9b6b1caa18391ccc7e7f8fdd72ed9c4b8",
+    "Print/Tag-300/Tag-300.3mf": "0a721dae657151742729ca3347c30b7e6fce522f64ce48e464a984bba29605bf",
+    "README.md": "bde32e0b249129c09d277b9d86fea6d0d73d4c9db7520a0b76eb328d0cf2f6f1",
+    "source/fit-check.json": "a1c4a48b461b146c1b7fa1e030414584226c59dd5ad9ef1a262021e46fa04924",
+    "source/plate-check.json": "19d8668b804adbe1e3a383a2b820b124119fa949da46af34a7188f6f0a8b905c",
+    "source/sample-check.json": "86610ab9a361faabcb4e2ac43203bab50c40f64f176ae5b5c655a2398776214a",
+    "source/scene/Anchor-2200/layout.json": "d2fbe4fe44831069f92e2fc5e6b57513ae0a9f5820ee4c5c640e7eb670681b76",
+    "source/scene/Anchor-800/layout.json": "02a2eb204ebc6fc7d0b6f9a18c7400eff4664cb63dc8bb7c10b8c11b9db56330",
+    "source/scene/Tag-300/layout.json": "413a436af1bbc8f33a52ab87058e95b824ea4cab73d5269eb1fb7a3548789d5c"
+  },
+  "schema": 1,
+  "source": "R02 M3 x 20. CadQuery 2.6.1. Rigid assembly clearance checks, hardware seats, 3MF print plates, two-part M3 sample, preview and PDF. Rebuild per README.md."
+}

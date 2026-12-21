@@ -1,0 +1,714 @@
+{
+  "scope": "Tag-300 W3 design review only. Local CAD and slicer checks, no printed prototype. Nominal 1.40 mm insulation, 0.4 mm nozzle, 0.15 mm layer, 4 perimeters, 0.45 mm nominal width, supports off.",
+  "previous": [
+    {
+      "wire": "W3",
+      "x": 40.6,
+      "v": 27.5,
+      "angle": 90,
+      "length": 3.0,
+      "kind": "base",
+      "width": 5.75,
+      "z": 9.799999999999999,
+      "pair": 0.0,
+      "root": 1,
+      "pivot": 30.5,
+      "station": 27.5,
+      "gap": 3.0,
+      "compact": false,
+      "wall_mm": 1.4,
+      "foot_mm": 1.85,
+      "height_mm": 2.025
+    },
+    {
+      "wire": "W3",
+      "x": 40.6,
+      "v": 33.25,
+      "angle": 90,
+      "length": 2.5,
+      "kind": "base",
+      "width": 5.75,
+      "z": 9.799999999999999,
+      "pair": 0.0,
+      "root": -1,
+      "pivot": 30.5,
+      "station": 33.25,
+      "gap": 3.0,
+      "compact": false,
+      "wall_mm": 1.4,
+      "foot_mm": 1.85,
+      "height_mm": 2.025
+    }
+  ],
+  "proposal": [
+    {
+      "wire": "W3",
+      "x": 40.6,
+      "v": 27.375,
+      "angle": 90,
+      "length": 2.75,
+      "kind": "base",
+      "width": 5.75,
+      "z": 9.799999999999999,
+      "pair": 0.0,
+      "root": 1,
+      "pivot": 30.25,
+      "station": 27.375,
+      "gap": 3.0,
+      "compact": false,
+      "wall_mm": 1.85,
+      "foot_mm": 1.85,
+      "height_mm": 2.025
+    },
+    {
+      "wire": "W3",
+      "x": 40.6,
+      "v": 33.125,
+      "angle": 90,
+      "length": 2.75,
+      "kind": "base",
+      "width": 5.75,
+      "z": 9.799999999999999,
+      "pair": 0.0,
+      "root": -1,
+      "pivot": 30.25,
+      "station": 33.125,
+      "gap": 3.0,
+      "compact": false,
+      "wall_mm": 1.85,
+      "foot_mm": 1.85,
+      "height_mm": 2.025
+    }
+  ],
+  "sample_step_sha256": "8586801cc8bdd2834373e379453a86cc37a1affa22b84d222c17a431829f66d7",
+  "source": "2aef73ec9af8b34f0b90417e286e47d04147f07a8dce8161774cd1d4a7c4153b",
+  "print": {
+    "W3-sample.stl": {
+      "sha256": "611057db0d4ea19d4712e5d82bbd7588cbb3bf0e5a34094c24d70649a2ec0199",
+      "sections": [
+        {
+          "wire": "W3",
+          "layer_count": 14,
+          "min_lower_crossings": 4,
+          "closest_path_to_open_side_mm": -0.13,
+          "section": [
+            {
+              "layer_z": 9.9,
+              "centers_mm": [
+                1.249,
+                1.704,
+                2.195,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.05,
+              "centers_mm": [
+                1.233,
+                1.692,
+                2.191,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.2,
+              "centers_mm": [
+                1.189,
+                1.659,
+                2.18,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.35,
+              "centers_mm": [
+                1.115,
+                1.603,
+                2.162,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.5,
+              "centers_mm": [
+                1.003,
+                1.42,
+                1.824,
+                2.228,
+                2.645
+              ]
+            },
+            {
+              "layer_z": 10.65,
+              "centers_mm": [
+                0.824,
+                1.235,
+                1.708,
+                2.181,
+                2.599
+              ]
+            },
+            {
+              "layer_z": 10.8,
+              "centers_mm": [
+                0.628,
+                1.036,
+                1.532,
+                2.029,
+                2.447
+              ]
+            },
+            {
+              "layer_z": 10.95,
+              "centers_mm": [
+                0.429,
+                0.843,
+                1.311,
+                1.78,
+                2.198
+              ]
+            },
+            {
+              "layer_z": 11.1,
+              "centers_mm": [
+                0.217,
+                0.635,
+                1.088,
+                1.542,
+                1.96
+              ]
+            },
+            {
+              "layer_z": 11.25,
+              "centers_mm": [
+                0.017,
+                0.435,
+                0.866,
+                1.298,
+                1.716
+              ]
+            },
+            {
+              "layer_z": 11.4,
+              "centers_mm": [
+                -0.101,
+                0.316,
+                0.685,
+                1.054,
+                1.472
+              ]
+            },
+            {
+              "layer_z": 11.55,
+              "centers_mm": [
+                -0.13,
+                0.314,
+                0.785,
+                1.229
+              ]
+            },
+            {
+              "layer_z": 11.7,
+              "centers_mm": [
+                -0.087,
+                0.285,
+                0.609,
+                0.981
+              ]
+            },
+            {
+              "layer_z": 11.85,
+              "centers_mm": [
+                0.116,
+                0.665
+              ]
+            }
+          ]
+        },
+        {
+          "wire": "W3",
+          "layer_count": 14,
+          "min_lower_crossings": 4,
+          "closest_path_to_open_side_mm": -0.13,
+          "section": [
+            {
+              "layer_z": 9.9,
+              "centers_mm": [
+                1.249,
+                1.704,
+                2.195,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.05,
+              "centers_mm": [
+                1.233,
+                1.691,
+                2.191,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.2,
+              "centers_mm": [
+                1.189,
+                1.659,
+                2.18,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.35,
+              "centers_mm": [
+                1.114,
+                1.603,
+                2.162,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.5,
+              "centers_mm": [
+                1.0,
+                1.415,
+                1.822,
+                2.23,
+                2.648
+              ]
+            },
+            {
+              "layer_z": 10.65,
+              "centers_mm": [
+                0.824,
+                1.234,
+                1.708,
+                2.181,
+                2.599
+              ]
+            },
+            {
+              "layer_z": 10.8,
+              "centers_mm": [
+                0.627,
+                1.034,
+                1.532,
+                2.029,
+                2.447
+              ]
+            },
+            {
+              "layer_z": 10.95,
+              "centers_mm": [
+                0.422,
+                0.834,
+                1.31,
+                1.785,
+                2.203
+              ]
+            },
+            {
+              "layer_z": 11.1,
+              "centers_mm": [
+                0.222,
+                0.634,
+                1.088,
+                1.542,
+                1.959
+              ]
+            },
+            {
+              "layer_z": 11.25,
+              "centers_mm": [
+                0.023,
+                0.434,
+                0.866,
+                1.298,
+                1.716
+              ]
+            },
+            {
+              "layer_z": 11.4,
+              "centers_mm": [
+                -0.102,
+                0.316,
+                0.685,
+                1.054,
+                1.472
+              ]
+            },
+            {
+              "layer_z": 11.55,
+              "centers_mm": [
+                -0.13,
+                0.313,
+                0.781,
+                1.223
+              ]
+            },
+            {
+              "layer_z": 11.7,
+              "centers_mm": [
+                -0.087,
+                0.284,
+                0.61,
+                0.981
+              ]
+            },
+            {
+              "layer_z": 11.85,
+              "centers_mm": [
+                0.115,
+                0.665
+              ]
+            }
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "proposed-base.stl": {
+      "sha256": "0f84723c1dca9268203af9766e378b5a49d6372789cf4f91328a6e3aee8eb04e",
+      "sections": [
+        {
+          "wire": "W3",
+          "layer_count": 14,
+          "min_lower_crossings": 4,
+          "closest_path_to_open_side_mm": -0.13,
+          "section": [
+            {
+              "layer_z": 9.9,
+              "centers_mm": [
+                1.257,
+                1.709,
+                2.194,
+                2.646
+              ]
+            },
+            {
+              "layer_z": 10.05,
+              "centers_mm": [
+                1.233,
+                1.691,
+                2.191,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.2,
+              "centers_mm": [
+                1.189,
+                1.659,
+                2.18,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.35,
+              "centers_mm": [
+                1.114,
+                1.603,
+                2.162,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.5,
+              "centers_mm": [
+                0.997,
+                1.415,
+                1.822,
+                2.23,
+                2.648
+              ]
+            },
+            {
+              "layer_z": 10.65,
+              "centers_mm": [
+                0.817,
+                1.234,
+                1.708,
+                2.181,
+                2.598
+              ]
+            },
+            {
+              "layer_z": 10.8,
+              "centers_mm": [
+                0.617,
+                1.035,
+                1.532,
+                2.029,
+                2.447
+              ]
+            },
+            {
+              "layer_z": 10.95,
+              "centers_mm": [
+                0.417,
+                0.835,
+                1.31,
+                1.785,
+                2.203
+              ]
+            },
+            {
+              "layer_z": 11.1,
+              "centers_mm": [
+                0.217,
+                0.635,
+                1.088,
+                1.542,
+                1.96
+              ]
+            },
+            {
+              "layer_z": 11.25,
+              "centers_mm": [
+                0.017,
+                0.435,
+                0.866,
+                1.298,
+                1.716
+              ]
+            },
+            {
+              "layer_z": 11.4,
+              "centers_mm": [
+                -0.096,
+                0.399,
+                0.972,
+                1.465
+              ]
+            },
+            {
+              "layer_z": 11.55,
+              "centers_mm": [
+                -0.13,
+                0.314,
+                0.785,
+                1.229
+              ]
+            },
+            {
+              "layer_z": 11.7,
+              "centers_mm": [
+                -0.087,
+                0.285,
+                0.609,
+                0.981
+              ]
+            },
+            {
+              "layer_z": 11.85,
+              "centers_mm": [
+                0.115,
+                0.665
+              ]
+            }
+          ]
+        },
+        {
+          "wire": "W3",
+          "layer_count": 14,
+          "min_lower_crossings": 4,
+          "closest_path_to_open_side_mm": -0.13,
+          "section": [
+            {
+              "layer_z": 9.9,
+              "centers_mm": [
+                1.249,
+                1.704,
+                2.195,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.05,
+              "centers_mm": [
+                1.233,
+                1.691,
+                2.191,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.2,
+              "centers_mm": [
+                1.189,
+                1.659,
+                2.18,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.35,
+              "centers_mm": [
+                1.114,
+                1.603,
+                2.162,
+                2.65
+              ]
+            },
+            {
+              "layer_z": 10.5,
+              "centers_mm": [
+                1.0,
+                1.415,
+                1.822,
+                2.23,
+                2.648
+              ]
+            },
+            {
+              "layer_z": 10.65,
+              "centers_mm": [
+                0.824,
+                1.234,
+                1.708,
+                2.181,
+                2.599
+              ]
+            },
+            {
+              "layer_z": 10.8,
+              "centers_mm": [
+                0.627,
+                1.034,
+                1.532,
+                2.029,
+                2.447
+              ]
+            },
+            {
+              "layer_z": 10.95,
+              "centers_mm": [
+                0.423,
+                0.834,
+                1.31,
+                1.785,
+                2.203
+              ]
+            },
+            {
+              "layer_z": 11.1,
+              "centers_mm": [
+                0.223,
+                0.634,
+                1.088,
+                1.542,
+                1.96
+              ]
+            },
+            {
+              "layer_z": 11.25,
+              "centers_mm": [
+                0.023,
+                0.434,
+                0.866,
+                1.298,
+                1.716
+              ]
+            },
+            {
+              "layer_z": 11.4,
+              "centers_mm": [
+                -0.102,
+                0.316,
+                0.685,
+                1.054,
+                1.472
+              ]
+            },
+            {
+              "layer_z": 11.55,
+              "centers_mm": [
+                -0.13,
+                0.313,
+                0.781,
+                1.223
+              ]
+            },
+            {
+              "layer_z": 11.7,
+              "centers_mm": [
+                -0.087,
+                0.284,
+                0.61,
+                0.981
+              ]
+            },
+            {
+              "layer_z": 11.85,
+              "centers_mm": [
+                0.115,
+                0.665
+              ]
+            }
+          ]
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "fit": {
+    "base_to_component_mm": {
+      "W1": 0.26,
+      "W2": 0.26,
+      "W3": 0.26,
+      "W4": 2.0,
+      "W5": 2.783613,
+      "Plugs": 3.591291,
+      "Battery": 0.5,
+      "Switch": 0.0,
+      "Stem": 0.88,
+      "Charger": 0.0,
+      "Ports": 1.559527,
+      "Switch insertion": 0.0
+    },
+    "surroundings_to_deck_mm": 0.1,
+    "hook_to_deck_mm": 0.375,
+    "insert_7mm_local_probe": [
+      {
+        "start": [
+          60.0,
+          3.8
+        ],
+        "end": [
+          60.0,
+          0.12
+        ],
+        "intervals": 36,
+        "min_sampled_mm": 0.38,
+        "bounded_gap_mm": 0.328
+      },
+      {
+        "start": [
+          60.0,
+          0.12
+        ],
+        "end": [
+          0.0,
+          0.12
+        ],
+        "intervals": 52,
+        "min_sampled_mm": 0.179,
+        "bounded_gap_mm": 0.142
+      },
+      {
+        "start": [
+          0.0,
+          0.12
+        ],
+        "end": [
+          0.0,
+          0.0
+        ],
+        "intervals": 3,
+        "min_sampled_mm": 0.179,
+        "bounded_gap_mm": 0.158
+      }
+    ],
+    "lift_intersections": 2
+  }
+}

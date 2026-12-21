@@ -1,0 +1,17 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "2EBFCC8B7F961B7CB71A74050D1DDC3D7EE7329843EE880566F395EB45FC5461",
+    "Path": "D:\\UWB development board\\component-review\\inputs\\qorvo\\unofficial_Qorvo_DWM3001CDK_C2_v1.step"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "32D4D50A0AE72A821F36A90F3DDB80946D38ACD18627EE340567BB16A62E123F",
+    "Path": "D:\\UWB development board\\component-review\\inputs\\qorvo\\forum_dimensioned_board_2023-05-17.png"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "54FC44819E030F0F1A4DF273A9B89E8913969F25EA7F3419A769884D4B2F78BC",
+    "Path": "D:\\UWB development board\\component-review\\inputs\\qorvo\\DWM3001CDK_QSG_RevB_May2022.pdf"
+  }
+]
