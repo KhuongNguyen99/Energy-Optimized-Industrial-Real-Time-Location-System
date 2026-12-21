@@ -1,0 +1,840 @@
+{
+  "draft_sha256": "ed24fc06c00c66cdf774b2e69282e1fca5ee78e978377b5ff85b2551f8124177",
+  "sample_heights_above_deck_mm": [
+    0.075,
+    0.225,
+    0.375
+  ],
+  "draft_width_mm": [
+    0.80121,
+    0.81108,
+    0.83212
+  ],
+  "assemblies": {
+    "Tag-300": {
+      "step_sha256": "4e6d6d2d4194dbae873bd7e1291d00074f7fb5224b85e5b2e8f5474650a678e4",
+      "hooks": [
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            19.5,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            25.25,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            5.65,
+            31.3
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            5.65,
+            37.05
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W5",
+          "root": -1,
+          "midspan_mm": [
+            14.5249,
+            44.3313
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W5",
+          "root": 1,
+          "midspan_mm": [
+            20.155,
+            45.4995
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        }
+      ],
+      "base_hooks": [
+        {
+          "wire": "W1/W2",
+          "root": 1,
+          "midspan_mm": [
+            31.625,
+            19.0
+          ],
+          "sizes_mm": [
+            3.00313,
+            3.02858,
+            3.08185
+          ],
+          "width_at_0_25_below_mm": 3.0,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.9,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W1/W2",
+          "root": -1,
+          "midspan_mm": [
+            31.625,
+            26.75
+          ],
+          "sizes_mm": [
+            3.00313,
+            3.02858,
+            3.08185
+          ],
+          "width_at_0_25_below_mm": 3.0,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.9,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W3",
+          "root": 1,
+          "midspan_mm": [
+            40.6,
+            27.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "width_at_0_25_below_mm": 1.85,
+          "nominal_foot_mm": 1.85,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W3",
+          "root": -1,
+          "midspan_mm": [
+            40.6,
+            33.25
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "width_at_0_25_below_mm": 1.85,
+          "nominal_foot_mm": 1.85,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 3.0
+        }
+      ]
+    },
+    "Anchor-800": {
+      "step_sha256": "574ace4b3c152a717e27bc890cbfc3b0b0ec75743c771a9b44b05c3f7705e9db",
+      "hooks": [
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            19.5,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            25.25,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            5.65,
+            31.3
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            5.65,
+            37.05
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W5",
+          "root": -1,
+          "midspan_mm": [
+            12.8648,
+            45.5526
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 2.5
+        },
+        {
+          "wire": "W5",
+          "root": 1,
+          "midspan_mm": [
+            15.8347,
+            48.6622
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 2.5
+        }
+      ],
+      "base_hooks": [
+        {
+          "wire": "W1/W2",
+          "root": 1,
+          "midspan_mm": [
+            2.08,
+            40.83
+          ],
+          "sizes_mm": [
+            3.00313,
+            3.02858,
+            3.08185
+          ],
+          "width_at_0_25_below_mm": 3.0,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 1.5,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W1/W2",
+          "root": -1,
+          "midspan_mm": [
+            9.83,
+            40.83
+          ],
+          "sizes_mm": [
+            3.00313,
+            3.02858,
+            3.08185
+          ],
+          "width_at_0_25_below_mm": 3.0,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 1.5,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W3",
+          "root": 1,
+          "midspan_mm": [
+            17.55,
+            32.45
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        },
+        {
+          "wire": "W3",
+          "root": -1,
+          "midspan_mm": [
+            21.85,
+            32.45
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        },
+        {
+          "wire": "W3",
+          "root": 1,
+          "midspan_mm": [
+            40.6,
+            23.85
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        },
+        {
+          "wire": "W3",
+          "root": -1,
+          "midspan_mm": [
+            40.6,
+            28.15
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        }
+      ]
+    },
+    "Anchor-2200": {
+      "step_sha256": "dae64a7feddb14d762895b65e38429745f935c228091ceb8bf0e87a886b434a0",
+      "hooks": [
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            19.5,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            25.25,
+            19.5
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": 1,
+          "midspan_mm": [
+            5.65,
+            31.3
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W4",
+          "root": -1,
+          "midspan_mm": [
+            5.65,
+            37.05
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W5",
+          "root": -1,
+          "midspan_mm": [
+            26.5,
+            43.6
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        },
+        {
+          "wire": "W5",
+          "root": 1,
+          "midspan_mm": [
+            32.25,
+            43.6
+          ],
+          "sizes_mm": [
+            1.60438,
+            1.48887,
+            1.48814
+          ],
+          "board_plane_gap": 0.25,
+          "pair_gap_mm": 3.0
+        }
+      ],
+      "base_hooks": [
+        {
+          "wire": "W1/W2",
+          "root": 1,
+          "midspan_mm": [
+            43.02,
+            16.95
+          ],
+          "sizes_mm": [
+            3.00313,
+            3.02858,
+            3.08185
+          ],
+          "width_at_0_25_below_mm": 3.0,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 3.0975,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W1/W2",
+          "root": -1,
+          "midspan_mm": [
+            43.02,
+            24.7
+          ],
+          "sizes_mm": [
+            7.68813,
+            7.71358,
+            7.76685
+          ],
+          "width_at_0_25_below_mm": 7.685,
+          "nominal_foot_mm": 3.0000000000000004,
+          "integral_switch_fence": true,
+          "deck_plane_gap": 3.0975,
+          "pair_gap_mm": 5.0
+        },
+        {
+          "wire": "W3",
+          "root": 1,
+          "midspan_mm": [
+            37.93,
+            39.6
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        },
+        {
+          "wire": "W3",
+          "root": -1,
+          "midspan_mm": [
+            37.93,
+            43.9
+          ],
+          "sizes_mm": [
+            1.44701,
+            1.42858,
+            1.48185
+          ],
+          "width_at_0_25_below_mm": 1.6,
+          "nominal_foot_mm": 1.6,
+          "integral_switch_fence": false,
+          "deck_plane_gap": 0.375,
+          "pair_gap_mm": 2.5
+        }
+      ]
+    }
+  },
+  "scope": "CAD width at hook midspan. Test coupon probes are local straight segments of diameter 1.40, 5 mm on deck and 7 mm on base. The two battery wires move together. The rest of a flexible installed harness, connector motion and material strength remain unverified.",
+  "sample_sha256": "22df9d6f9c5571143c1bcc5196882fa3c2c8dfb45c914a079c6eba5d9a33cc7f",
+  "regular": {
+    "stages": [
+      {
+        "start_angle_z": [
+          60.0,
+          2.85
+        ],
+        "end_angle_z": [
+          60.0,
+          0.18
+        ],
+        "intervals": 28,
+        "minimum_sampled_gap_mm": 0.12,
+        "max_displacement_to_nearest_sample_mm": 0.047679,
+        "lower_bound_gap_mm": 0.072
+      },
+      {
+        "start_angle_z": [
+          60.0,
+          0.18
+        ],
+        "end_angle_z": [
+          0.0,
+          0.18
+        ],
+        "intervals": 40,
+        "minimum_sampled_gap_mm": 0.12,
+        "max_displacement_to_nearest_sample_mm": 0.033983,
+        "lower_bound_gap_mm": 0.085
+      },
+      {
+        "start_angle_z": [
+          0.0,
+          0.18
+        ],
+        "end_angle_z": [
+          0.0,
+          0.0
+        ],
+        "intervals": 5,
+        "minimum_sampled_gap_mm": 0.131,
+        "max_displacement_to_nearest_sample_mm": 0.018,
+        "lower_bound_gap_mm": 0.112
+      }
+    ],
+    "vertical_lift_obstructed_at_both_hooks": true
+  },
+  "compact": {
+    "stages": [
+      {
+        "start_angle_z": [
+          60.0,
+          2.85
+        ],
+        "end_angle_z": [
+          60.0,
+          0.18
+        ],
+        "intervals": 28,
+        "minimum_sampled_gap_mm": 0.12,
+        "max_displacement_to_nearest_sample_mm": 0.047679,
+        "lower_bound_gap_mm": 0.072
+      },
+      {
+        "start_angle_z": [
+          60.0,
+          0.18
+        ],
+        "end_angle_z": [
+          0.0,
+          0.18
+        ],
+        "intervals": 40,
+        "minimum_sampled_gap_mm": 0.12,
+        "max_displacement_to_nearest_sample_mm": 0.033983,
+        "lower_bound_gap_mm": 0.085
+      },
+      {
+        "start_angle_z": [
+          0.0,
+          0.18
+        ],
+        "end_angle_z": [
+          0.0,
+          0.0
+        ],
+        "intervals": 5,
+        "minimum_sampled_gap_mm": 0.131,
+        "max_displacement_to_nearest_sample_mm": 0.018,
+        "lower_bound_gap_mm": 0.112
+      }
+    ],
+    "vertical_lift_obstructed_at_both_hooks": true
+  },
+  "base": [
+    {
+      "pitch_mm": 2.0,
+      "probe_length_mm": 7.0,
+      "stages": [
+        {
+          "start_angle_z": [
+            70,
+            3.8
+          ],
+          "end_angle_z": [
+            70,
+            0.12
+          ],
+          "intervals": 36,
+          "min_gap_mm": 0.38,
+          "conservative_gap_mm": 0.328
+        },
+        {
+          "start_angle_z": [
+            70,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.12
+          ],
+          "intervals": 52,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.133
+        },
+        {
+          "start_angle_z": [
+            0.0,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.0
+          ],
+          "intervals": 3,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.158
+        }
+      ],
+      "upward_lift_obstructions": 2
+    },
+    {
+      "pitch_mm": 2.54,
+      "probe_length_mm": 7.0,
+      "stages": [
+        {
+          "start_angle_z": [
+            70,
+            3.8
+          ],
+          "end_angle_z": [
+            70,
+            0.12
+          ],
+          "intervals": 36,
+          "min_gap_mm": 0.24254,
+          "conservative_gap_mm": 0.191
+        },
+        {
+          "start_angle_z": [
+            70,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.12
+          ],
+          "intervals": 52,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.131
+        },
+        {
+          "start_angle_z": [
+            0.0,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.0
+          ],
+          "intervals": 3,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.158
+        }
+      ],
+      "upward_lift_obstructions": 2
+    },
+    {
+      "pitch_mm": 0.0,
+      "probe_length_mm": 7.0,
+      "stages": [
+        {
+          "start_angle_z": [
+            60,
+            3.8
+          ],
+          "end_angle_z": [
+            60,
+            0.12
+          ],
+          "intervals": 36,
+          "min_gap_mm": 0.38,
+          "conservative_gap_mm": 0.328
+        },
+        {
+          "start_angle_z": [
+            60,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.12
+          ],
+          "intervals": 52,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.142
+        },
+        {
+          "start_angle_z": [
+            0.0,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.0
+          ],
+          "intervals": 3,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.158
+        }
+      ],
+      "upward_lift_obstructions": 2
+    },
+    {
+      "pitch_mm": 0.0,
+      "probe_length_mm": 7.0,
+      "stages": [
+        {
+          "start_angle_z": [
+            60,
+            3.8
+          ],
+          "end_angle_z": [
+            60,
+            0.12
+          ],
+          "intervals": 36,
+          "min_gap_mm": 0.25632,
+          "conservative_gap_mm": 0.205
+        },
+        {
+          "start_angle_z": [
+            60,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.12
+          ],
+          "intervals": 52,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.142
+        },
+        {
+          "start_angle_z": [
+            0.0,
+            0.12
+          ],
+          "end_angle_z": [
+            0.0,
+            0.0
+          ],
+          "intervals": 3,
+          "min_gap_mm": 0.179,
+          "conservative_gap_mm": 0.158
+        }
+      ],
+      "upward_lift_obstructions": 2
+    }
+  ]
+}

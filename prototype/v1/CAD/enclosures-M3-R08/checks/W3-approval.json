@@ -1,0 +1,21 @@
+{
+  "approved_step_sha256": "8586801cc8bdd2834373e379453a86cc37a1affa22b84d222c17a431829f66d7",
+  "reference_mm3": 312.9351662388256,
+  "scope": "W3 support and both hooks in 6.2 x 10.8 mm region above Z=2.0001 mm. Both directional STEP differences must be below 0.00001 mm3. Compare cut template commands after revision label update.",
+  "placements": {
+    "CAD/Tag-300.step": {
+      "sha256": "7016722d588ddf974b234831f63b5c7f14cd1dcff42367bfec5c46ec973448f9",
+      "measured_mm3": 312.93516600051385,
+      "missing_mm3": 0,
+      "added_mm3": 0
+    },
+    "CAD/26AWG-fit.step": {
+      "sha256": "d8564fb5f1f15747195c77c1e99b0615c29be6936e2ca22df1c23a403d244708",
+      "measured_mm3": 312.9351655031113,
+      "missing_mm3": 0,
+      "added_mm3": 0
+    }
+  },
+  "page4_matches_R07_after_relabel": true,
+  "pdf_sha256": "e8b4201c7d389528b34efb75218490a58e86dc35dc46d5d9bb9444e9d349404d"
+}

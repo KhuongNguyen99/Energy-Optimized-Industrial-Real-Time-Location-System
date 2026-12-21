@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "file": "Anchor-2200.step",
+  "sha256": "7c1f806c15631cb871a0064166c8581ca06a20e53379905c67456d9a7bf05d71",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 3,
+  "solid_count": 3,
+  "bounds_mm": [
+    [
+      -9.7000001,
+      -67.2000001,
+      -0.0
+    ],
+    [
+      53.0000001,
+      12.0000001,
+      33.0
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Anchor-2200/Base[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -67.2,
+          -0.0
+        ],
+        [
+          53.0,
+          12.0,
+          14.6
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-2200/Deck[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7000001,
+          -67.2000001,
+          14.6
+        ],
+        [
+          53.0000001,
+          12.0000001,
+          20.12
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-2200/Lid[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -67.2,
+          16.4
+        ],
+        [
+          53.0,
+          12.0,
+          33.0
+        ]
+      ]
+    }
+  ]
+}

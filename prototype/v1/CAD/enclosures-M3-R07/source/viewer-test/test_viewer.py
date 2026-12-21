@@ -1,0 +1,73 @@
+"""Check R07 offline base and deck C-hook close-ups in all variants."""
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "work" / "viewer"
+OUT.mkdir(parents=True, exist_ok=True)
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(headless=True, channel="chrome")
+    page = browser.new_page(viewport={"width": 1440, "height": 900}, device_scale_factor=1)
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto((ROOT / "Preview.html").as_uri())
+    page.locator("canvas").wait_for()
+    assert "M3 R07" in page.title()
+    page.screenshot(path=str(OUT / "desktop.png"))
+
+    assert "32 alternating C-hooks with soft bevels" in page.locator(".brand .sub").inner_text()
+    assert page.evaluate("variantOrder.reduce((n,v)=>n+MODELS[v].retainers.length,0)") == 32
+    for variant, expected_hooks in (("Tag-300", 10), ("Anchor-800", 12), ("Anchor-2200", 10)):
+        page.locator(f'[data-variant="{variant}"]').click()
+        assert page.evaluate("MODELS[variant].retainers.length") == expected_hooks
+        assert page.locator("#wires .wire").count() == 5
+        assert page.evaluate("root.children.filter(m=>WIRE_IDS.includes(m.name)).length === 5")
+        for mode, label, part, wires in (
+            ("hooksW12", "W1/W2 C-hooks", "Base", "W1,W2"),
+            ("hooksW3", "W3 C-hooks", "Base", "W3"),
+            ("hooksW4", "W4 C-hooks", "Deck", "W4"),
+            ("hooksW5", "W5 C-hooks", "Deck", "W5"),
+        ):
+            assert page.evaluate(f"hookPairs(HOOK_VIEWS.{mode}).length >= 1")
+            page.get_by_role("button", name=label).click()
+            assert page.evaluate(f"mode === '{mode}'")
+            assert page.evaluate("root.children.filter(m=>m.visible).map(m=>m.name).join(',')") == part
+            assert page.evaluate(f"root.children.find(m=>m.name==='{part}').material.clippingPlanes.length === 6")
+            assert page.evaluate("target.distanceTo(hookWindow(hookPairs(hookView())[0],hookView()).center) < 0.001")
+            assert page.locator("#hookNote").is_visible()
+            assert f"Actual {part} mesh" in page.locator("#hookNote").inner_text()
+            assert "soft-beveled entries" in page.locator("#hookNote").inner_text()
+            if variant == "Tag-300":
+                page.locator("#viewport").screenshot(path=str(OUT / f"{mode}-uncluttered.png"))
+            page.locator("#wiresToggle").click()
+            visible = page.evaluate("root.children.filter(m=>m.visible).map(m=>m.name).sort().join(',')")
+            assert visible == ",".join(sorted([part, *wires.split(",")]))
+            if variant == "Tag-300":
+                page.locator("#viewport").screenshot(path=str(OUT / f"{mode}-with-wire.png"))
+            pairs = page.evaluate("hookPairs(hookView()).length")
+            if pairs > 1:
+                page.locator("#hookNext").click()
+                assert "PAIR 2/" in page.locator("#badge").inner_text()
+                assert page.evaluate("target.distanceTo(hookWindow(hookPairs(hookView())[1],hookView()).center) < 0.001")
+            else:
+                assert page.locator("#hookNext").is_disabled()
+        page.get_by_role("button", name="Base · W1–3").click()
+        assert page.evaluate("root.children.find(m=>m.name==='Base').material.clippingPlanes === null")
+        assert page.evaluate("root.children.find(m=>m.name==='W1').visible")
+        page.get_by_role("button", name="Deck · W4–5").click()
+        assert page.evaluate("root.children.find(m=>m.name==='W4').visible")
+        page.get_by_role("button", name="Full model").click()
+        assert page.evaluate("root.children.find(m=>m.name==='Lid').visible")
+
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.get_by_role("button", name="W3 C-hooks").click()
+    assert page.locator("#hookControls").is_visible()
+    page.locator("#wiresToggle").click()
+    page.screenshot(path=str(OUT / "mobile-W3-hooks-with-wire.png"), full_page=True)
+    assert not errors, errors
+    browser.close()
+
+print("R07 offline viewer smoke check passed")
