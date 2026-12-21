@@ -1,0 +1,20 @@
+# Replace each null with a measured number in meters. Save to enable tracking.
+# Use one origin and the same axes for all anchors. Z points up.
+# The shared height is the height of the worn tag antennas above your Z origin.
+tag_height_m: null
+
+# xyz_m gives [X, Y, Z] at the center of each UWB antenna.
+# Leave bias_m at zero until you measure a timing bias for that anchor.
+anchors:
+  A1:
+    xyz_m: [null, null, null]
+    bias_m: 0.0
+  A2:
+    xyz_m: [null, null, null]
+    bias_m: 0.0
+  A3:
+    xyz_m: [null, null, null]
+    bias_m: 0.0
+  A4:
+    xyz_m: [null, null, null]
+    bias_m: 0.0

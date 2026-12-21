@@ -1,0 +1,12 @@
+# Preserve exact bytes for design archives, checksums and firmware images.
+* -text
+*.3mf binary
+*.xlsx binary
+*.zip binary
+*.pdf binary
+*.stl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.elf binary
+*.bin binary

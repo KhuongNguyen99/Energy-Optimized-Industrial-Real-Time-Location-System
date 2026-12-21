@@ -1,0 +1,1595 @@
+Archive member included to satisfy reference by file (symbol)
+
+../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                              (--whole-archive)
+../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                              (--whole-archive)
+../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+                              (--whole-archive)
+../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+                              (--whole-archive)
+../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+                              (--whole-archive)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+                              ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj) (malloc)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o) (_malloc_r)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+                              /tmp/ccJe57yA.o (memset)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o) (__malloc_lock)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o) (_sbrk_r)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o) (_free_r)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o) (_impure_ptr)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o) (errno)
+/home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                              ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj) (__aeabi_uldivmod)
+/home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                              /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+/home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                              /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+/home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+                              /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o) (_sbrk)
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 /tmp/ccQ52kMc.o
+ .bss           0x0000000000000000        0x0 /tmp/ccQ52kMc.o
+ .text          0x0000000000000000        0x0 /tmp/ccj2fm8O.o
+ .data          0x0000000000000000        0x0 /tmp/ccj2fm8O.o
+ .bss           0x0000000000000000        0x0 /tmp/ccj2fm8O.o
+ .text.nvmc_wait
+                0x0000000000000000       0x10 /tmp/ccj2fm8O.o
+ .text.nvmc_config
+                0x0000000000000000       0x10 /tmp/ccj2fm8O.o
+ .text.SystemCoreClockUpdate
+                0x0000000000000000       0x10 /tmp/ccj2fm8O.o
+ .text          0x0000000000000000        0x0 /tmp/ccbLWTzX.o
+ .data          0x0000000000000000        0x0 /tmp/ccbLWTzX.o
+ .bss           0x0000000000000000        0x0 /tmp/ccbLWTzX.o
+ .text          0x0000000000000000        0x0 /tmp/ccJe57yA.o
+ .data          0x0000000000000000        0x0 /tmp/ccJe57yA.o
+ .bss           0x0000000000000000        0x0 /tmp/ccJe57yA.o
+ .text          0x0000000000000000        0x0 /tmp/cca8Zaqg.o
+ .data          0x0000000000000000        0x0 /tmp/cca8Zaqg.o
+ .bss           0x0000000000000000        0x0 /tmp/cca8Zaqg.o
+ .text          0x0000000000000000        0x0 /tmp/cc4zaNtR.o
+ .data          0x0000000000000000        0x0 /tmp/cc4zaNtR.o
+ .bss           0x0000000000000000        0x0 /tmp/cc4zaNtR.o
+ .text          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+ .data          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+ .bss           0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+ .text          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .data          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .bss           0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_update_dw
+                0x0000000000000000       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_apiversion
+                0x0000000000000000       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_version_string
+                0x0000000000000000       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setlocaldataptr
+                0x0000000000000000        0x6 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_geticrefvolt
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_geticreftemp
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getpartid
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getlotid
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_otprevision
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setfinegraintxseq
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setgpiomode
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setgpiodir
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setgpiovalue
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readgpiovalue
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setdwstate
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_enablegpioclocks
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_restoreconfig
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configurestsmode
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configurestsloadiv
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configmrxlut
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configurestskey
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configurestsiv
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getrxantennadelay
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_gettxantennadelay
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_writetxdata
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_writetxfctrl
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setplenfine
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_starttx
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setreferencetrxtime
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setdelayedtrxtime
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_get_dgcdecision
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readtxtimestamp
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readtxtimestamphi32
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readtxtimestamplo32
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readpdoa
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readtdoa
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestamp
+                0x0000000000000000       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestampunadj
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestamp_ipatov
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestamp_sts
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestamphi32
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxtimestamplo32
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readsystimestamphi32
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readsystime
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setsniffmode
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setdblrxbuffmode
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_signal_rx_buff_free
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setrxtimeout
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setpreambledetecttimeout
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_calibratesleepcnt
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configuresleepcnt
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configuresleep
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_clearaonconfig
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_entersleep
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_entersleepaftertx
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_entersleepafter
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setcallbacks
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_checkirq
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_isr  0x0000000000000000       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setinterrupt
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setpanid
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setaddress16
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_seteui
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_geteui
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_aon_read
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_aon_write
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configureframefilter
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_enablespicrccheck
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_enableautoack
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setrxaftertxdelay
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_softreset
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrxdata
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_write_rx_scratch_data
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_read_rx_scratch_data
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readaccdata
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readclockoffset
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readcarrierintegrator
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configciadiag
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readstsquality
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readstsstatus
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readdiagnostics
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configeventcounters
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readeventcounters
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_otpread
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_otpwriteandverify
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_otpwrite
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setleds
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setxtaltrim
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getxtaltrim
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_stop_repeated_frames
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_repeated_frames
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_repeated_cw
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configcwmode
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configcontinuousframemode
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_disablecontinuousframemode
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readtempvbat
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_convertrawtemperature
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_convertrawvoltage
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readwakeuptemp
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readwakeupvbat
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readpgdelay
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_calcbandwidthadj
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_calcpgcount
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_set_keyreg_128
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_aes
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_mic_size_from_bytes
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_do_aes
+                0x0000000000000000       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_wakeup_ic
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_check_dev_id
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_run_pgfcal
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_pgf_cal
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_pll_cal
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_rf_port
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_le_address
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configuresfdtype
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_read_reg
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_write_reg
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_writetodevice
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readfromdevice
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_writesysstatushi
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readsysstatushi
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_writerdbstatus
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readrdbstatus
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getframelength
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readpdoaoffset
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setpdoaoffset
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_setinterrupt_db
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_softreset_fcmd
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_softreset_no_sema_fcmd
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_sema_request
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_sema_release
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_sema_force
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_sema_status
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_sema_status_hi
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_en_sleep
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_ds_setinterrupt_SPIxavailable
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_enable_disable_eq
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_timers_reset
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_timers_read_and_clear_events
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_timer
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_wificoex_gpio
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_configure_and_set_antenna_selection_gpio
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_set_timer_expiration
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_timer_enable
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_wifi_coex_set
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_reset_system_counter
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_config_ostr_mode
+                0x0000000000000000       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_set_fixedsts
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readctrdbg
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readdgcdbg
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_readCIAversion
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_getcirregaddress
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_get_reg_names
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_set_alternative_pulse_shape
+                0x0000000000000000       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_nlos_alldiag
+                0x0000000000000000       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_nlos_ipdiag
+                0x0000000000000000       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text.dwt_adjust_tx_power
+                0x0000000000000000       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .text          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .data          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .bss           0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .data          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .bss           0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .data          0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .bss           0x0000000000000000        0x0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .text          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .rodata        0x0000000000000000        0x4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .text          0x0000000000000000       0xd8 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .bss           0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .data          0x0000000000000000        0x0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000000027000 0x0000000000059000 xr
+RAM              0x0000000020006000 0x000000000001a000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccQ52kMc.o
+LOAD /tmp/ccj2fm8O.o
+LOAD /tmp/ccbLWTzX.o
+LOAD /tmp/ccJe57yA.o
+LOAD /tmp/cca8Zaqg.o
+LOAD /tmp/cc4zaNtR.o
+START GROUP
+LOAD ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a
+LOAD /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libm.a
+LOAD /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a
+LOAD /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+START GROUP
+LOAD /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libg.a
+LOAD /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a
+END GROUP
+
+.text           0x0000000000027000     0xf83e
+ *(.isr_vector)
+ .isr_vector    0x0000000000027000      0x200 /tmp/ccQ52kMc.o
+                0x0000000000027000                __isr_vector
+                0x0000000000027200                . = ALIGN (0x4)
+                0x0000000000027200                __dw_drivers_start = .
+ *(SORT_BY_NAME(.dw_drivers*))
+ .dw_drivers    0x0000000000027200       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+                0x0000000000027200                dw3000_driver
+ .dw_drivers    0x000000000002721c       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+                0x000000000002721c                dw3700_driver
+ .dw_drivers    0x0000000000027238       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+                0x0000000000027238                dw3720_driver
+                0x0000000000027254                __dw_drivers_end = .
+ *(.text*)
+ .text          0x0000000000027254       0x50 /tmp/ccQ52kMc.o
+                0x0000000000027254                Reset_Handler
+                0x0000000000027290                NMI_Handler
+                0x0000000000027292                HardFault_Handler
+                0x0000000000027294                MemoryManagement_Handler
+                0x0000000000027296                BusFault_Handler
+                0x0000000000027298                UsageFault_Handler
+                0x000000000002729a                SVC_Handler
+                0x000000000002729c                DebugMon_Handler
+                0x000000000002729e                PendSV_Handler
+                0x00000000000272a0                SysTick_Handler
+                0x00000000000272a2                TIMER2_IRQHandler
+                0x00000000000272a2                RTC0_IRQHandler
+                0x00000000000272a2                SWI0_EGU0_IRQHandler
+                0x00000000000272a2                SWI2_EGU2_IRQHandler
+                0x00000000000272a2                GPIOTE_IRQHandler
+                0x00000000000272a2                PWM1_IRQHandler
+                0x00000000000272a2                POWER_CLOCK_IRQHandler
+                0x00000000000272a2                RADIO_IRQHandler
+                0x00000000000272a2                PDM_IRQHandler
+                0x00000000000272a2                TEMP_IRQHandler
+                0x00000000000272a2                QDEC_IRQHandler
+                0x00000000000272a2                TIMER3_IRQHandler
+                0x00000000000272a2                PWM3_IRQHandler
+                0x00000000000272a2                FPU_IRQHandler
+                0x00000000000272a2                USBD_IRQHandler
+                0x00000000000272a2                SPIM0_SPIS0_TWIM0_TWIS0_SPI0_TWI0_IRQHandler
+                0x00000000000272a2                UARTE0_UART0_IRQHandler
+                0x00000000000272a2                TIMER4_IRQHandler
+                0x00000000000272a2                I2S_IRQHandler
+                0x00000000000272a2                SWI4_EGU4_IRQHandler
+                0x00000000000272a2                TIMER0_IRQHandler
+                0x00000000000272a2                UARTE1_IRQHandler
+                0x00000000000272a2                TIMER1_IRQHandler
+                0x00000000000272a2                SPIM3_IRQHandler
+                0x00000000000272a2                PWM2_IRQHandler
+                0x00000000000272a2                ECB_IRQHandler
+                0x00000000000272a2                SPIM1_SPIS1_TWIM1_TWIS1_SPI1_TWI1_IRQHandler
+                0x00000000000272a2                Default_Handler
+                0x00000000000272a2                SAADC_IRQHandler
+                0x00000000000272a2                CCM_AAR_IRQHandler
+                0x00000000000272a2                WDT_IRQHandler
+                0x00000000000272a2                SWI5_EGU5_IRQHandler
+                0x00000000000272a2                RNG_IRQHandler
+                0x00000000000272a2                RTC2_IRQHandler
+                0x00000000000272a2                PWM0_IRQHandler
+                0x00000000000272a2                SWI3_EGU3_IRQHandler
+                0x00000000000272a2                RTC1_IRQHandler
+                0x00000000000272a2                SWI1_EGU1_IRQHandler
+                0x00000000000272a2                SPIM2_SPIS2_SPI2_IRQHandler
+                0x00000000000272a2                NFCT_IRQHandler
+                0x00000000000272a2                MWU_IRQHandler
+                0x00000000000272a2                COMP_LPCOMP_IRQHandler
+ .text.nrf52_errata_36
+                0x00000000000272a4       0x12 /tmp/ccj2fm8O.o
+ *fill*         0x00000000000272b6        0x2 
+ .text.SystemInit
+                0x00000000000272b8      0x128 /tmp/ccj2fm8O.o
+                0x00000000000272b8                SystemInit
+ .text.slow     0x00000000000273e0       0x1c /tmp/ccbLWTzX.o
+ .text.byte_io  0x00000000000273fc       0x20 /tmp/ccbLWTzX.o
+ .text.header   0x000000000002741c       0x20 /tmp/ccbLWTzX.o
+ .text.rd       0x000000000002743c       0x2c /tmp/ccbLWTzX.o
+ .text.wr       0x0000000000027468       0x2c /tmp/ccbLWTzX.o
+ .text.crcwr    0x0000000000027494       0x34 /tmp/ccbLWTzX.o
+ .text.fast     0x00000000000274c8       0x1c /tmp/ccbLWTzX.o
+ .text.deca_usleep
+                0x00000000000274e4       0x20 /tmp/ccbLWTzX.o
+                0x00000000000274e4                deca_usleep
+ .text.wake     0x0000000000027504       0x20 /tmp/ccbLWTzX.o
+ .text.deca_sleep
+                0x0000000000027524        0xa /tmp/ccbLWTzX.o
+                0x0000000000027524                deca_sleep
+ .text.decamutexon
+                0x000000000002752e        0x4 /tmp/ccbLWTzX.o
+                0x000000000002752e                decamutexon
+ .text.decamutexoff
+                0x0000000000027532        0x2 /tmp/ccbLWTzX.o
+                0x0000000000027532                decamutexoff
+ .text.radio_init
+                0x0000000000027534      0x104 /tmp/ccbLWTzX.o
+                0x0000000000027534                radio_init
+ .text.read_frame
+                0x0000000000027638       0x6e /tmp/ccbLWTzX.o
+                0x0000000000027638                read_frame
+ *fill*         0x00000000000276a6        0x2 
+ .text.publish_batch
+                0x00000000000276a8       0x5c /tmp/ccJe57yA.o
+ .text.startup.main
+                0x0000000000027704      0x1f8 /tmp/ccJe57yA.o
+                0x0000000000027704                main
+ .text.sd_ble_gap_adv_set_configure
+                0x00000000000278fc        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gap_adv_start
+                0x0000000000027900        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gap_device_name_set
+                0x0000000000027904        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gap_sec_params_reply
+                0x0000000000027908        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gap_phy_update
+                0x000000000002790c        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gap_data_length_update
+                0x0000000000027910        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gatts_service_add
+                0x0000000000027914        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gatts_characteristic_add
+                0x0000000000027918        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gatts_hvx
+                0x000000000002791c        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gatts_sys_attr_set
+                0x0000000000027920        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_gatts_exchange_mtu_reply
+                0x0000000000027924        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_enable
+                0x0000000000027928        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_cfg_set
+                0x000000000002792c        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_evt_get
+                0x0000000000027930        0x4 /tmp/cca8Zaqg.o
+ .text.sd_ble_uuid_vs_add
+                0x0000000000027934        0x4 /tmp/cca8Zaqg.o
+ .text.sd_evt_get
+                0x0000000000027938        0x4 /tmp/cca8Zaqg.o
+ .text.sd_softdevice_enable
+                0x000000000002793c        0x4 /tmp/cca8Zaqg.o
+ .text.flush_reports
+                0x0000000000027940       0x90 /tmp/cca8Zaqg.o
+ .text.failure  0x00000000000279d0       0x1c /tmp/cca8Zaqg.o
+ .text.advertise
+                0x00000000000279ec       0x54 /tmp/cca8Zaqg.o
+ .text.enqueue  0x0000000000027a40       0x60 /tmp/cca8Zaqg.o
+ .text.publish_blink
+                0x0000000000027aa0       0x40 /tmp/cca8Zaqg.o
+                0x0000000000027aa0                publish_blink
+ .text.ble_init
+                0x0000000000027ae0      0x228 /tmp/cca8Zaqg.o
+                0x0000000000027ae0                ble_init
+ .text.ble_poll
+                0x0000000000027d08      0x124 /tmp/cca8Zaqg.o
+                0x0000000000027d08                ble_poll
+ .text.publish  0x0000000000027e2c       0x34 /tmp/cca8Zaqg.o
+                0x0000000000027e2c                publish
+ .text.uplink_frame_valid
+                0x0000000000027e60       0x3e /tmp/cc4zaNtR.o
+                0x0000000000027e60                uplink_frame_valid
+ .text.uplink_blink
+                0x0000000000027e9e       0xba /tmp/cc4zaNtR.o
+                0x0000000000027e9e                uplink_blink
+ .text.uplink_mark
+                0x0000000000027f58       0xd8 /tmp/cc4zaNtR.o
+                0x0000000000027f58                uplink_mark
+ .text.uplink_lost
+                0x0000000000028030       0x14 /tmp/cc4zaNtR.o
+                0x0000000000028030                uplink_lost
+ .text.uplink_heartbeat
+                0x0000000000028044       0x3c /tmp/cc4zaNtR.o
+                0x0000000000028044                uplink_heartbeat
+ .text.interface_tx_frame
+                0x0000000000028080       0x92 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                0x0000000000028080                interface_tx_frame
+ .text.interface_get_timestamp
+                0x0000000000028112       0x22 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                0x0000000000028112                interface_get_timestamp
+ .text.interface_rx_disable
+                0x0000000000028134       0x12 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                0x0000000000028134                interface_rx_disable
+ *fill*         0x0000000000028146        0x2 
+ .text.interface_rx_enable
+                0x0000000000028148      0x1d8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                0x0000000000028148                interface_rx_enable
+ .text.interface_read_rx_frame
+                0x0000000000028320       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                0x0000000000028320                interface_read_rx_frame
+ .text.dwt_probe
+                0x0000000000028340       0x98 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028340                dwt_probe
+ .text.dwt_readdevid
+                0x00000000000283d8       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000283d8                dwt_readdevid
+ .text.dwt_setlnapamode
+                0x00000000000283fc       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000283fc                dwt_setlnapamode
+ .text.dwt_initialise
+                0x0000000000028418       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028418                dwt_initialise
+ .text.dwt_configure
+                0x0000000000028430       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028430                dwt_configure
+ .text.dwt_configuretxrf
+                0x0000000000028448       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028448                dwt_configuretxrf
+ .text.dwt_setrxantennadelay
+                0x0000000000028460       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028460                dwt_setrxantennadelay
+ .text.dwt_settxantennadelay
+                0x0000000000028484       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028484                dwt_settxantennadelay
+ .text.dwt_forcetrxoff
+                0x00000000000284a8       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000284a8                dwt_forcetrxoff
+ .text.dwt_rxenable
+                0x00000000000284c4       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000284c4                dwt_rxenable
+ .text.dwt_checkidlerc
+                0x00000000000284dc       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000284dc                dwt_checkidlerc
+ .text.dwt_generatecrc8
+                0x0000000000028504       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028504                dwt_generatecrc8
+ .text.dwt_writesysstatuslo
+                0x000000000002852c       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x000000000002852c                dwt_writesysstatuslo
+ .text.dwt_readsysstatuslo
+                0x0000000000028550       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x0000000000028550                dwt_readsysstatuslo
+ .text.dwt_dbg_fn
+                0x0000000000028574       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text._deinit  0x0000000000028584        0x2 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_xfer3xxx
+                0x0000000000028586      0x106 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_readfromdevice
+                0x000000000002868c       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_read32bitoffsetreg
+                0x00000000000286a0       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_read16bitoffsetreg
+                0x00000000000286cc       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_read8bitoffsetreg
+                0x00000000000286f0       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_readdiagnostics
+                0x000000000002870c      0x718 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_readrxtimestamp
+                0x0000000000028e24       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_writetodevice
+                0x0000000000028e68       0x16 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_write8bitoffsetreg
+                0x0000000000028e7e       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000028e96        0x2 
+ .text.ull_getframelength
+                0x0000000000028e98       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configeventcounters
+                0x0000000000028efc       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_write16bitoffsetreg
+                0x0000000000028f22       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000028f42        0x2 
+ .text.ull_clearaonconfig
+                0x0000000000028f44       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_force_clocks
+                0x0000000000028f84       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.__dwt_otp_write_wdata_id_reg
+                0x0000000000028fb0       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000028fd6        0x2 
+ .text._dwt_otpread
+                0x0000000000028fd8       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_aon_read
+                0x000000000002901c       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_aon_write
+                0x000000000002905c       0x50 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configuresleep
+                0x00000000000290ac       0x54 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_signal_rx_buff_free
+                0x0000000000029100       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_write32bitoffsetreg
+                0x0000000000029124       0x2a ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x000000000002914e        0x2 
+ .text.ull_isr  0x0000000000029150      0x2bc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text._dwt_adjust_delaytime
+                0x000000000002940c       0x50 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setrxaftertxdelay
+                0x000000000002945c       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setlnapamode
+                0x0000000000029488       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configurestskey
+                0x00000000000294cc       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configurestsiv
+                0x0000000000029514       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configmrxlut
+                0x000000000002955c      0x104 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_disable_rftx_blocks
+                0x0000000000029660       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_disable_rf_tx
+                0x0000000000029674       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_readrxdata
+                0x00000000000296b0       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_rxenable
+                0x000000000002971c       0xc8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_writetxdata
+                0x00000000000297e4       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_modify32bitoffsetreg
+                0x0000000000029848       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text._dwt_kick_dgc_on_wakeup
+                0x0000000000029890       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_enable_rf_tx
+                0x00000000000298cc       0x68 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_enable_rftx_blocks
+                0x0000000000029934       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text._dwt_otpprogword32
+                0x0000000000029958      0x170 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setgpiomode
+                0x0000000000029ac8       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setinterrupt
+                0x0000000000029b04       0xb2 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000029bb6        0x2 
+ .text.ull_writetxfctrl
+                0x0000000000029bb8       0x4c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.prs_sys_status_and_or
+                0x0000000000029c04       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_modify8bitoffsetreg
+                0x0000000000029c1c       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configciadiag
+                0x0000000000029c44       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_calcbandwidthadj
+                0x0000000000029cb0       0x84 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configuretxrf
+                0x0000000000029d34       0x34 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_repeated_frames
+                0x0000000000029d68       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setdwstate
+                0x0000000000029d98       0xbc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configureframefilter
+                0x0000000000029e54       0x46 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000029e9a        0x2 
+ .text.ull_run_pgfcal
+                0x0000000000029e9c       0xc4 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.prs_ack_enable
+                0x0000000000029f60       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_modify16bitoffsetreg
+                0x0000000000029f80       0x32 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x0000000000029fb2        0x2 
+ .text._dwt_prog_ldo_and_bias_tune
+                0x0000000000029fb4       0x38 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setleds
+                0x0000000000029fec       0x9c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_pgf_cal
+                0x000000000002a088       0x60 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_setgpiovalue
+                0x000000000002a0e8       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_readaccdata
+                0x000000000002a118       0x88 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_repeated_cw
+                0x000000000002a1a0       0x54 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_configure
+                0x000000000002a1f4      0x454 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_ioctl
+                0x000000000002a648     0x1f00 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.ull_initialise
+                0x000000000002c548      0x124 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text._init    0x000000000002c66c      0x1b0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .text.dwt_dbg_fn
+                0x000000000002c81c       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text._deinit  0x000000000002c82c        0x2 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_xfer3xxx
+                0x000000000002c82e       0xfc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_readfromdevice
+                0x000000000002c92a       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_read32bitoffsetreg
+                0x000000000002c93e       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_read16bitoffsetreg
+                0x000000000002c96a       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_read8bitoffsetreg
+                0x000000000002c98e       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_readdiagnostics
+                0x000000000002c9aa      0x768 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002d112        0x2 
+ .text.ull_readrxtimestamp
+                0x000000000002d114       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_writetodevice
+                0x000000000002d158       0x16 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_write16bitoffsetreg
+                0x000000000002d16e       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002d18e        0x2 
+ .text.ull_force_clocks
+                0x000000000002d190       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.__dwt_otp_write_wdata_id_reg
+                0x000000000002d1bc       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002d1e2        0x2 
+ .text._dwt_otpread
+                0x000000000002d1e4       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_write32bitoffsetreg
+                0x000000000002d228       0x2a ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text._dwt_adjust_delaytime
+                0x000000000002d252       0x4c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setrxaftertxdelay
+                0x000000000002d29e       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setlnapamode
+                0x000000000002d2c6       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002d306        0x2 
+ .text.ull_configurestskey
+                0x000000000002d308       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configurestsiv
+                0x000000000002d350       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configmrxlut
+                0x000000000002d398       0xf0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_disable_rftx_blocks
+                0x000000000002d488       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_disable_rf_tx
+                0x000000000002d49c       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_readrxdata
+                0x000000000002d4d8       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_write8bitoffsetreg
+                0x000000000002d544       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_getframelength
+                0x000000000002d55c       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text._dwt_clear_db_events
+                0x000000000002d5c0       0x34 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_clearaonconfig
+                0x000000000002d5f4       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configeventcounters
+                0x000000000002d634       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002d65a        0x2 
+ .text.ull_aon_read
+                0x000000000002d65c       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_aon_write
+                0x000000000002d69c       0x50 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configuresleep
+                0x000000000002d6ec       0x54 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_writetxdata
+                0x000000000002d740       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_signal_rx_buff_free
+                0x000000000002d7a4       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_isr  0x000000000002d7cc      0x300 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_modify32bitoffsetreg
+                0x000000000002dacc       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_enable_rf_tx
+                0x000000000002db14       0x68 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_enable_rftx_blocks
+                0x000000000002db7c       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text._dwt_otpprogword32
+                0x000000000002dba0      0x170 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setgpiomode
+                0x000000000002dd10       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_writetxfctrl
+                0x000000000002dd4c       0x4c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.prs_sys_status_and_or
+                0x000000000002dd98       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_modify8bitoffsetreg
+                0x000000000002ddb0       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configciadiag
+                0x000000000002ddd8       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_calcbandwidthadj
+                0x000000000002de44       0x84 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configuretxrf
+                0x000000000002dec8       0x34 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_repeated_frames
+                0x000000000002defc       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setdwstate
+                0x000000000002df2c       0xb8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configureframefilter
+                0x000000000002dfe4       0x46 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002e02a        0x2 
+ .text.ull_run_pgfcal
+                0x000000000002e02c       0xc4 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setinterrupt
+                0x000000000002e0f0       0xd8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.prs_ack_enable
+                0x000000000002e1c8       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_modify16bitoffsetreg
+                0x000000000002e1e8       0x32 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000002e21a        0x2 
+ .text.ull_setleds
+                0x000000000002e21c       0x9c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_pgf_cal
+                0x000000000002e2b8       0x60 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_setgpiovalue
+                0x000000000002e318       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_readaccdata
+                0x000000000002e348       0x88 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_repeated_cw
+                0x000000000002e3d0       0x54 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_configure
+                0x000000000002e424      0x480 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_initialise
+                0x000000000002e8a4      0x128 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_rxenable
+                0x000000000002e9cc       0xe0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_softreset_no_sema_fcmd
+                0x000000000002eaac       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_softreset_fcmd
+                0x000000000002ead4       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.dwt_ioctl
+                0x000000000002eafc     0x20ec ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text._init    0x0000000000030be8      0x1b0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .text.ull_wakeup_ic
+                0x0000000000030d98        0x8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.get_sts_mnth
+                0x0000000000030da0       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_dbg_fn
+                0x0000000000030dc8       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text._deinit  0x0000000000030dd8        0x2 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_xfer3xxx
+                0x0000000000030dda       0xfc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_readfromdevice
+                0x0000000000030ed6       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_read32bitoffsetreg
+                0x0000000000030eea       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_read16bitoffsetreg
+                0x0000000000030f16       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_getrxantennadelay
+                0x0000000000030f3a        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_gettxantennadelay
+                0x0000000000030f48        0xc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_readclockoffset
+                0x0000000000030f54       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_read8bitoffsetreg
+                0x0000000000030f94       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_readcarrierintegrator
+                0x0000000000030fb0       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_readdiagnostics
+                0x0000000000030ff0      0x786 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000031776        0x2 
+ .text.ull_readrxtimestamp
+                0x0000000000031778       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_writetodevice
+                0x00000000000317bc       0x16 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_write16bitoffsetreg
+                0x00000000000317d2       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setrxantennadelay
+                0x00000000000317f2       0x10 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_settxantennadelay
+                0x0000000000031802        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_force_clocks
+                0x0000000000031810       0x2c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.__dwt_otp_write_wdata_id_reg
+                0x000000000003183c       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000031862        0x2 
+ .text._dwt_otpread
+                0x0000000000031864       0x44 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_write32bitoffsetreg
+                0x00000000000318a8       0x2a ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text._dwt_adjust_delaytime
+                0x00000000000318d2       0x4c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setrxaftertxdelay
+                0x000000000003191e       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000031946        0x2 
+ .text.ull_setfinegraintxseq
+                0x0000000000031948       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setlnapamode
+                0x0000000000031970       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configurestskey
+                0x00000000000319b0       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configurestsiv
+                0x00000000000319f8       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configmrxlut
+                0x0000000000031a40      0x12c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_disable_rftx_blocks
+                0x0000000000031b6c       0x14 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_disable_rf_tx
+                0x0000000000031b80       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_repeated_cw
+                0x0000000000031bbc       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_readrxdata
+                0x0000000000031c04       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_write8bitoffsetreg
+                0x0000000000031c70       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_getframelength
+                0x0000000000031c88       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text._dwt_clear_db_events
+                0x0000000000031cec       0x34 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_clearaonconfig
+                0x0000000000031d20       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configeventcounters
+                0x0000000000031d60       0x26 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000031d86        0x2 
+ .text.ull_aon_read
+                0x0000000000031d88       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_aon_write
+                0x0000000000031dc8       0x50 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configuresleep
+                0x0000000000031e18       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setplenfine
+                0x0000000000031e7c        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000031e8a        0x2 
+ .text.ull_update_nonce_GCM
+                0x0000000000031e8c       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_update_nonce_CCM
+                0x0000000000031ea8       0x7c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_writetxdata
+                0x0000000000031f24       0x64 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_signal_rx_buff_free
+                0x0000000000031f88       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_isr  0x0000000000031fb0      0x304 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_modify32bitoffsetreg
+                0x00000000000322b4       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_enablegpioclocks
+                0x00000000000322fc       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_enable_rf_tx
+                0x000000000003231c       0x68 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_enable_rftx_blocks
+                0x0000000000032384       0x24 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text._dwt_otpprogword32
+                0x00000000000323a8      0x170 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setgpiomode
+                0x0000000000032518       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_writetxfctrl
+                0x0000000000032554       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.prs_sys_status_and_or
+                0x000000000003257c       0x18 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_modify8bitoffsetreg
+                0x0000000000032594       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_enablespicrccheck
+                0x00000000000325bc       0x36 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x00000000000325f2        0x2 
+ .text.ull_configciadiag
+                0x00000000000325f4       0x6c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configurestsloadiv
+                0x0000000000032660       0x1c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_adcoffsetscalibration
+                0x000000000003267c      0x230 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_restoreconfig
+                0x00000000000328ac       0x60 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_calcbandwidthadj
+                0x000000000003290c       0x84 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configuretxrf
+                0x0000000000032990       0x34 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_repeated_frames
+                0x00000000000329c4       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setdwstate
+                0x00000000000329f4       0xbc ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configureframefilter
+                0x0000000000032ab0       0x46 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000032af6        0x2 
+ .text.ull_run_pgfcal
+                0x0000000000032af8       0xc4 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setinterrupt
+                0x0000000000032bbc       0xd8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.prs_ack_enable
+                0x0000000000032c94       0x20 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_modify16bitoffsetreg
+                0x0000000000032cb4       0x32 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000032ce6        0x2 
+ .text.ull_configurestsmode
+                0x0000000000032ce8       0x48 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setleds
+                0x0000000000032d30       0x9c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_pgf_cal
+                0x0000000000032dcc       0x60 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_setgpiovalue
+                0x0000000000032e2c       0x30 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_readaccdata
+                0x0000000000032e5c       0x88 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_configure
+                0x0000000000032ee4      0x49c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_initialise
+                0x0000000000033380      0x13c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_rxenable
+                0x00000000000334bc       0xe0 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_softreset_no_sema_fcmd
+                0x000000000003359c       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.ull_softreset_fcmd
+                0x00000000000335c4       0x28 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text.dwt_ioctl
+                0x00000000000335ec     0x2044 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text._init    0x0000000000035630      0x198 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .text          0x00000000000357c8       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+                0x00000000000357c8                malloc
+                0x00000000000357d8                free
+ .text          0x00000000000357e8      0x554 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+                0x00000000000357e8                _malloc_r
+ .text          0x0000000000035d3c       0xa4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+                0x0000000000035d3c                memset
+ .text          0x0000000000035de0        0x8 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+                0x0000000000035de0                __malloc_lock
+                0x0000000000035de4                __malloc_unlock
+ .text          0x0000000000035de8       0x24 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+                0x0000000000035de8                _sbrk_r
+ .text          0x0000000000035e0c      0x2ac /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+                0x0000000000035e0c                _malloc_trim_r
+                0x0000000000035eac                _free_r
+ .text          0x00000000000360b8       0x30 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                0x00000000000360b8                __aeabi_uldivmod
+ .text          0x00000000000360e8      0x2d0 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x00000000000360e8                __udivmoddi4
+ .text          0x00000000000363b8        0x4 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x00000000000363b8                __aeabi_ldiv0
+                0x00000000000363b8                __aeabi_idiv0
+ .text          0x00000000000363bc       0x1c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+                0x00000000000363bc                _sbrk
+ *(.init)
+ *(.fini)
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+ *(.rodata*)
+ .rodata.CSWTCH.6
+                0x00000000000363d8        0x3 /tmp/ccj2fm8O.o
+ .rodata        0x00000000000363db        0x4 /tmp/cca8Zaqg.o
+ *fill*         0x00000000000363df        0x1 
+ .rodata.crcTable
+                0x00000000000363e0      0x100 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+                0x00000000000363e0                crcTable
+ .rodata.dw3000_mcps_ops
+                0x00000000000364e0       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+                0x00000000000364e0                dw3000_mcps_ops
+ .rodata.dw3000_ops
+                0x000000000003651c       0x38 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+                0x000000000003651c                dw3000_ops
+ .rodata.fine_gain_lut_chan5
+                0x0000000000036554       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .rodata.fine_gain_lut_chan9
+                0x0000000000036594       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .rodata.lut_coarse_gain
+                0x00000000000365d4        0x3 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x00000000000365d7        0x1 
+ .rodata.regNames
+                0x00000000000365d8        0x8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .rodata.str1.4
+                0x00000000000365e0       0x2e ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x000000000003660e        0x2 
+ .rodata.sts_length_factors
+                0x0000000000036610        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ *fill*         0x000000000003661e        0x2 
+ .rodata.dw3700_mcps_ops
+                0x0000000000036620       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+                0x0000000000036620                dw3700_mcps_ops
+ .rodata.dw3700_ops
+                0x000000000003665c       0x38 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+                0x000000000003665c                dw3700_ops
+ .rodata.fine_gain_lut_chan5
+                0x0000000000036694       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .rodata.fine_gain_lut_chan9
+                0x00000000000366d4       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .rodata.lut_coarse_gain
+                0x0000000000036714        0x3 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x0000000000036717        0x1 
+ .rodata.regNames
+                0x0000000000036718        0x8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .rodata.str1.4
+                0x0000000000036720       0x2e ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .rodata.sts_length_factors
+                0x0000000000036720        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ *fill*         0x000000000003672e        0x2 
+ .rodata.dw3720_mcps_ops
+                0x0000000000036730       0x3c ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+                0x0000000000036730                dw3720_mcps_ops
+ .rodata.dw3720_ops
+                0x000000000003676c       0x38 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+                0x000000000003676c                dw3720_ops
+ .rodata.fine_gain_lut_chan5
+                0x00000000000367a4       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .rodata.fine_gain_lut_chan9
+                0x00000000000367e4       0x40 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .rodata.lut_coarse_gain
+                0x0000000000036824        0x3 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *fill*         0x0000000000036827        0x1 
+ .rodata.regNames
+                0x0000000000036828        0x8 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .rodata.str1.4
+                0x0000000000036830       0x2e ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .rodata.sts_length_factors
+                0x0000000000036830        0xe ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ *(.eh_frame*)
+
+.glue_7         0x0000000000036840        0x0
+ .glue_7        0x0000000000036840        0x0 linker stubs
+
+.glue_7t        0x0000000000036840        0x0
+ .glue_7t       0x0000000000036840        0x0 linker stubs
+
+.vfp11_veneer   0x0000000000036840        0x0
+ .vfp11_veneer  0x0000000000036840        0x0 linker stubs
+
+.v4_bx          0x0000000000036840        0x0
+ .v4_bx         0x0000000000036840        0x0 linker stubs
+
+.iplt           0x0000000000036840        0x0
+ .iplt          0x0000000000036840        0x0 /tmp/ccQ52kMc.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x000000000003683e                __exidx_start = .
+
+.ARM.exidx      0x0000000000036840        0x8
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+ .ARM.exidx     0x0000000000036840        0x8 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x0000000000036848                __exidx_end = .
+
+.rel.dyn        0x0000000000036848        0x0
+ .rel.iplt      0x0000000000036848        0x0 /tmp/ccQ52kMc.o
+                0x0000000000036848                . = ALIGN (0x4)
+                0x0000000000036848                __etext = .
+
+.data           0x0000000020006000      0x8a8 load address 0x0000000000036848
+                0x0000000020006000                __data_start__ = .
+ *(vtable)
+ *(.data*)
+ .data.SystemCoreClock
+                0x0000000020006000        0x4 /tmp/ccj2fm8O.o
+                0x0000000020006000                SystemCoreClock
+ .data.bus      0x0000000020006004       0x14 /tmp/ccbLWTzX.o
+ .data.cfg      0x0000000020006018        0xe /tmp/ccbLWTzX.o
+ .data.power    0x0000000020006026        0x7 /tmp/ccbLWTzX.o
+ *fill*         0x000000002000602d        0x3 
+ .data.probe    0x0000000020006030        0xc /tmp/ccbLWTzX.o
+ .data.adv      0x000000002000603c        0x1 /tmp/cca8Zaqg.o
+ *fill*         0x000000002000603d        0x1 
+ .data.conn     0x000000002000603e        0x2 /tmp/cca8Zaqg.o
+ .data.name     0x0000000020006040        0x7 /tmp/cca8Zaqg.o
+ .data.packet   0x0000000020006047       0x1d /tmp/cca8Zaqg.o
+ .data          0x0000000020006064      0x410 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+                0x0000000020006064                __malloc_av_
+                0x000000002000646c                __malloc_sbrk_base
+                0x0000000020006470                __malloc_trim_threshold
+ *fill*         0x0000000020006474        0x4 
+ .data          0x0000000020006478      0x430 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+                0x0000000020006478                _impure_ptr
+                0x00000000200068a8                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+                0x00000000200068a8                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end = .)
+                0x00000000200068a8                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+ *(.jcr*)
+                0x00000000200068a8                . = ALIGN (0x4)
+                0x00000000200068a8                __data_end__ = .
+
+.igot.plt       0x00000000200068a8        0x0 load address 0x00000000000370f0
+ .igot.plt      0x00000000200068a8        0x0 /tmp/ccQ52kMc.o
+
+.bss            0x00000000200068a8      0x83c load address 0x00000000000370f0
+                0x00000000200068a8                . = ALIGN (0x4)
+                0x00000000200068a8                __bss_start__ = .
+ *(.bss*)
+ .bss.batch     0x00000000200068a8      0x200 /tmp/ccJe57yA.o
+ .bss.diag      0x0000000020006aa8       0x40 /tmp/ccJe57yA.o
+                0x0000000020006aa8                diag
+ .bss.last_batch
+                0x0000000020006ae8        0x4 /tmp/ccJe57yA.o
+ .bss.last_mark
+                0x0000000020006aec        0x4 /tmp/ccJe57yA.o
+ .bss.ready     0x0000000020006af0        0x1 /tmp/ccJe57yA.o
+ *fill*         0x0000000020006af1        0x3 
+ .bss.buf.0     0x0000000020006af4      0x200 /tmp/cca8Zaqg.o
+ .bss.handles   0x0000000020006cf4        0x8 /tmp/cca8Zaqg.o
+ .bss.head      0x0000000020006cfc        0x4 /tmp/cca8Zaqg.o
+ .bss.pending   0x0000000020006d00      0x348 /tmp/cca8Zaqg.o
+ .bss.subscribed
+                0x0000000020007048        0x1 /tmp/cca8Zaqg.o
+ *fill*         0x0000000020007049        0x3 
+ .bss.waiting   0x000000002000704c        0x4 /tmp/cca8Zaqg.o
+ .bss.dw        0x0000000020007050        0x4 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .bss.static_dw
+                0x0000000020007054       0x54 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .bss           0x00000000200070a8       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+                0x00000000200070a8                __malloc_top_pad
+                0x00000000200070ac                __malloc_current_mallinfo
+                0x00000000200070d4                __malloc_max_sbrked_mem
+                0x00000000200070d8                __malloc_max_total_mem
+ .bss           0x00000000200070dc        0x4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+                0x00000000200070dc                errno
+ .bss           0x00000000200070e0        0x4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ *(COMMON)
+                0x00000000200070e4                . = ALIGN (0x4)
+                0x00000000200070e4                __bss_end__ = .
+
+.heap           0x00000000200070e8     0x2000
+                0x00000000200070e8                __HeapBase = .
+                0x00000000200070e8                __end__ = .
+                0x00000000200070e8                PROVIDE (end = .)
+ *(.heap*)
+ .heap          0x00000000200070e8     0x2000 /tmp/ccQ52kMc.o
+                0x00000000200090e8                __HeapLimit = .
+
+.stack_dummy    0x00000000200070e8     0x2000
+ *(.stack*)
+ .stack         0x00000000200070e8     0x2000 /tmp/ccQ52kMc.o
+                0x0000000020020000                __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+                0x000000002001e000                __StackLimit = (__StackTop - SIZEOF (.stack_dummy))
+                [!provide]                        PROVIDE (__stack = __StackTop)
+                0x0000000000000001                ASSERT ((__StackLimit >= __HeapLimit), region RAM overflowed with stack)
+                0x00000000000008a8                DataInitFlashUsed = (__bss_start__ - __data_start__)
+                0x000000000000f848                CodeFlashUsed = (__etext - ORIGIN (FLASH))
+                0x00000000000100f0                TotalFlashUsed = (CodeFlashUsed + DataInitFlashUsed)
+                0x0000000000000001                ASSERT ((TotalFlashUsed <= LENGTH (FLASH)), region FLASH overflowed with .data and user data)
+OUTPUT(build/2.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x0000000000000000       0x30
+ .ARM.attributes
+                0x0000000000000000       0x20 /tmp/ccQ52kMc.o
+ .ARM.attributes
+                0x0000000000000020       0x34 /tmp/ccj2fm8O.o
+ .ARM.attributes
+                0x0000000000000054       0x34 /tmp/ccbLWTzX.o
+ .ARM.attributes
+                0x0000000000000088       0x34 /tmp/ccJe57yA.o
+ .ARM.attributes
+                0x00000000000000bc       0x34 /tmp/cca8Zaqg.o
+ .ARM.attributes
+                0x00000000000000f0       0x34 /tmp/cc4zaNtR.o
+ .ARM.attributes
+                0x0000000000000124       0x39 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+ .ARM.attributes
+                0x000000000000015d       0x39 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .ARM.attributes
+                0x0000000000000196       0x39 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .ARM.attributes
+                0x00000000000001cf       0x39 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .ARM.attributes
+                0x0000000000000208       0x39 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .ARM.attributes
+                0x0000000000000241       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .ARM.attributes
+                0x0000000000000275       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .ARM.attributes
+                0x00000000000002a9       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000000000002dd       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x0000000000000311       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x0000000000000345       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .ARM.attributes
+                0x0000000000000379       0x32 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000000000003ab       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00000000000003df       0x1e /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000000000003fd       0x34 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x0000000000000431       0x1e /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000000000000044f       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.comment        0x0000000000000000       0xb2
+ .comment       0x0000000000000000       0x33 /tmp/ccj2fm8O.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 /tmp/ccbLWTzX.o
+ .comment       0x0000000000000033       0x34 /tmp/ccJe57yA.o
+ .comment       0x0000000000000033       0x34 /tmp/cca8Zaqg.o
+ .comment       0x0000000000000033       0x34 /tmp/cc4zaNtR.o
+ .comment       0x0000000000000033       0x7f ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_interface.c.obj)
+                                         0x80 (size before relaxing)
+ .comment       0x00000000000000b2       0x80 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(deca_compat.c.obj)
+ .comment       0x00000000000000b2       0x80 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3000_device.c.obj)
+ .comment       0x00000000000000b2       0x80 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3700_device.c.obj)
+ .comment       0x00000000000000b2       0x80 ../DWM3001C-starter-firmware/Shared/dwt_uwb_driver/lib/libdwt_uwb_driver-m4-hfp-6.0.7.a(dw3720_device.c.obj)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .comment       0x00000000000000b2       0x34 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_line     0x0000000000000000     0x3fb5
+ .debug_line    0x0000000000000000       0xb1 /tmp/ccQ52kMc.o
+ .debug_line    0x00000000000000b1      0x419 /tmp/ccj2fm8O.o
+ .debug_line    0x00000000000004ca      0x650 /tmp/ccbLWTzX.o
+ .debug_line    0x0000000000000b1a      0x592 /tmp/ccJe57yA.o
+ .debug_line    0x00000000000010ac      0xd3b /tmp/cca8Zaqg.o
+ .debug_line    0x0000000000001de7      0x3e0 /tmp/cc4zaNtR.o
+ .debug_line    0x00000000000021c7      0x15f /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_line    0x0000000000002326      0x8bc /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_line    0x0000000000002be2      0x1bf /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_line    0x0000000000002da1      0x13e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .debug_line    0x0000000000002edf      0x183 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_line    0x0000000000003062      0x4fb /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_line    0x000000000000355d       0xe4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .debug_line    0x0000000000003641      0x28d /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_line    0x00000000000038ce       0x60 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x000000000000392e      0x5ae /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x0000000000003edc       0x60 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x0000000000003f3c       0x79 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_info     0x0000000000000000     0xcd3f
+ .debug_info    0x0000000000000000       0x26 /tmp/ccQ52kMc.o
+ .debug_info    0x0000000000000026     0x1320 /tmp/ccj2fm8O.o
+ .debug_info    0x0000000000001346     0x11e1 /tmp/ccbLWTzX.o
+ .debug_info    0x0000000000002527      0xe43 /tmp/ccJe57yA.o
+ .debug_info    0x000000000000336a     0x3d11 /tmp/cca8Zaqg.o
+ .debug_info    0x000000000000707b      0x67c /tmp/cc4zaNtR.o
+ .debug_info    0x00000000000076f7      0x998 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_info    0x000000000000808f      0xe95 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_info    0x0000000000008f24      0x137 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_info    0x000000000000905b      0x942 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .debug_info    0x000000000000999d      0x98e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_info    0x000000000000a32b      0xd10 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_info    0x000000000000b03b      0x92a /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .debug_info    0x000000000000b965      0xbda /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_info    0x000000000000c53f       0x26 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x000000000000c565      0x717 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x000000000000cc7c       0x26 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x000000000000cca2       0x9d /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_abbrev   0x0000000000000000     0x2376
+ .debug_abbrev  0x0000000000000000       0x14 /tmp/ccQ52kMc.o
+ .debug_abbrev  0x0000000000000014      0x2a9 /tmp/ccj2fm8O.o
+ .debug_abbrev  0x00000000000002bd      0x397 /tmp/ccbLWTzX.o
+ .debug_abbrev  0x0000000000000654      0x37f /tmp/ccJe57yA.o
+ .debug_abbrev  0x00000000000009d3      0x45b /tmp/cca8Zaqg.o
+ .debug_abbrev  0x0000000000000e2e      0x1ca /tmp/cc4zaNtR.o
+ .debug_abbrev  0x0000000000000ff8      0x21d /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_abbrev  0x0000000000001215      0x2f6 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_abbrev  0x000000000000150b       0xb4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_abbrev  0x00000000000015bf      0x1f0 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .debug_abbrev  0x00000000000017af      0x23d /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_abbrev  0x00000000000019ec      0x2b1 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_abbrev  0x0000000000001c9d      0x1b8 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000001e55      0x2f4 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_abbrev  0x0000000000002149       0x14 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x000000000000215d      0x163 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00000000000022c0       0x14 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000000000022d4       0xa2 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_aranges  0x0000000000000000      0x3a8
+ .debug_aranges
+                0x0000000000000000       0x20 /tmp/ccQ52kMc.o
+ .debug_aranges
+                0x0000000000000020       0x40 /tmp/ccj2fm8O.o
+ .debug_aranges
+                0x0000000000000060       0x88 /tmp/ccbLWTzX.o
+ .debug_aranges
+                0x00000000000000e8       0x28 /tmp/ccJe57yA.o
+ .debug_aranges
+                0x0000000000000110       0xe0 /tmp/cca8Zaqg.o
+ .debug_aranges
+                0x00000000000001f0       0x40 /tmp/cc4zaNtR.o
+ .debug_aranges
+                0x0000000000000230       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_aranges
+                0x0000000000000250       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_aranges
+                0x0000000000000270       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_aranges
+                0x0000000000000290       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .debug_aranges
+                0x00000000000002b0       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_aranges
+                0x00000000000002d0       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_aranges
+                0x00000000000002f0       0x18 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000308       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_aranges
+                0x0000000000000328       0x20 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x0000000000000348       0x20 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x0000000000000368       0x20 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x0000000000000388       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_str      0x0000000000000000     0x4f30
+ .debug_str     0x0000000000000000       0x85 /tmp/ccQ52kMc.o
+ .debug_str     0x0000000000000085      0x774 /tmp/ccj2fm8O.o
+                                        0x7fd (size before relaxing)
+ .debug_str     0x00000000000007f9      0x7a1 /tmp/ccbLWTzX.o
+                                        0xa02 (size before relaxing)
+ .debug_str     0x0000000000000f9a      0x53d /tmp/ccJe57yA.o
+                                        0x954 (size before relaxing)
+ .debug_str     0x00000000000014d7     0x29d2 /tmp/cca8Zaqg.o
+                                       0x2ea2 (size before relaxing)
+ .debug_str     0x0000000000003ea9       0x4b /tmp/cc4zaNtR.o
+                                        0x394 (size before relaxing)
+ .debug_str     0x0000000000003ef4      0x4a8 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+                                        0x596 (size before relaxing)
+ .debug_str     0x000000000000439c      0x217 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+                                        0x787 (size before relaxing)
+ .debug_str     0x00000000000045b3       0x9e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+                                        0x1bb (size before relaxing)
+ .debug_str     0x0000000000004651       0x4c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+                                        0x58f (size before relaxing)
+ .debug_str     0x000000000000469d       0xa3 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+                                        0x579 (size before relaxing)
+ .debug_str     0x0000000000004740       0x2e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+                                        0x6d1 (size before relaxing)
+ .debug_str     0x000000000000476e       0x52 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-impure.o)
+                                        0x582 (size before relaxing)
+ .debug_str     0x00000000000047c0       0x5e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+                                        0x5a1 (size before relaxing)
+ .debug_str     0x000000000000481e       0xa6 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x00000000000048c4      0x544 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                                        0x647 (size before relaxing)
+ .debug_str     0x0000000000004e08       0x30 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                                         0xaa (size before relaxing)
+ .debug_str     0x0000000000004e38       0xf8 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+                                        0x111 (size before relaxing)
+
+.debug_loc      0x0000000000000000     0x3d2c
+ .debug_loc     0x0000000000000000       0x64 /tmp/ccj2fm8O.o
+ .debug_loc     0x0000000000000064      0x3fd /tmp/ccbLWTzX.o
+ .debug_loc     0x0000000000000461      0x21a /tmp/ccJe57yA.o
+ .debug_loc     0x000000000000067b      0x92d /tmp/cca8Zaqg.o
+ .debug_loc     0x0000000000000fa8      0x28f /tmp/cc4zaNtR.o
+ .debug_loc     0x0000000000001237       0x64 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_loc     0x000000000000129b      0xea2 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_loc     0x000000000000213d      0x22c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_loc     0x0000000000002369       0x6c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_loc     0x00000000000023d5      0x6cc /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_loc     0x0000000000002aa1      0x23e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_loc     0x0000000000002cdf     0x100f /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_loc     0x0000000000003cee       0x3e /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+
+.debug_ranges   0x0000000000000000      0x6a0
+ .debug_ranges  0x0000000000000000       0x30 /tmp/ccj2fm8O.o
+ .debug_ranges  0x0000000000000030       0xe0 /tmp/ccbLWTzX.o
+ .debug_ranges  0x0000000000000110      0x1a0 /tmp/ccJe57yA.o
+ .debug_ranges  0x00000000000002b0      0x1f8 /tmp/cca8Zaqg.o
+ .debug_ranges  0x00000000000004a8       0xa8 /tmp/cc4zaNtR.o
+ .debug_ranges  0x0000000000000550       0x50 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_ranges  0x00000000000005a0       0x18 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_ranges  0x00000000000005b8       0xe8 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+
+.debug_frame    0x0000000000000000      0x740
+ .debug_frame   0x0000000000000000       0x68 /tmp/ccj2fm8O.o
+ .debug_frame   0x0000000000000068      0x158 /tmp/ccbLWTzX.o
+ .debug_frame   0x00000000000001c0       0x5c /tmp/ccJe57yA.o
+ .debug_frame   0x000000000000021c      0x210 /tmp/cca8Zaqg.o
+ .debug_frame   0x000000000000042c       0xa0 /tmp/cc4zaNtR.o
+ .debug_frame   0x00000000000004cc       0x30 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-malloc.o)
+ .debug_frame   0x00000000000004fc       0x4c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mallocr.o)
+ .debug_frame   0x0000000000000548       0x2c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-memset.o)
+ .debug_frame   0x0000000000000574       0x30 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-mlock.o)
+ .debug_frame   0x00000000000005a4       0x2c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-sbrkr.o)
+ .debug_frame   0x00000000000005d0       0x8c /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-freer.o)
+ .debug_frame   0x000000000000065c       0x64 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libc.a(lib_a-reent.o)
+ .debug_frame   0x00000000000006c0       0x2c /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00000000000006ec       0x34 /home/ubuntu/uwb-tools/usr/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x0000000000000720       0x20 /home/ubuntu/uwb-tools/usr/lib/arm-none-eabi/newlib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)

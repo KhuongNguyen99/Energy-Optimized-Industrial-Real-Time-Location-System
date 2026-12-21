@@ -1,0 +1,36 @@
+# Installed packages and local application state
+/tools/venv/
+/tools/*.log
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+/prototype/v1/CAD/enclosures-M3-R04/checks/plugin/work/runtime/
+*.kicad_prl
+*.kicad_sch.lck
+*.kicad_pcb.lck
+~*.lck
+**/.DS_Store
+Thumbs.db
+
+# Machine-specific settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Keep the firmware sources, packaged images, maps and test fixtures.
+# Board memory dumps and individual programming sessions stay local.
+/prototype/v1/firmware/backups/**/*.bin
+/prototype/v1/firmware/backups/**/*.log
+/prototype/v1/firmware/backups/**/*.jlink
+/prototype/v1/firmware/tdoa/build/*.bin
+/prototype/v1/firmware/tdoa/build/*.log
+/prototype/v1/firmware/tdoa/build/*.jlink
+/prototype/v1/firmware/tdoa/build/*.jsonl
+/prototype/v1/firmware/**/*.elf
+/prototype/v2/hardware/**/design/router.exe

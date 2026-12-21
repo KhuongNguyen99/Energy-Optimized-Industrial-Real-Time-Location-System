@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "Rev-A/KiCad/Anchor-2200/Anchor-2200.kicad_pro": "26982bcbe9c7f75579caea65146f883bc89285a0a66985c5a99fe351fdfecabd",
+    "Rev-A/KiCad/Anchor-2200/Anchor-2200.kicad_sch": "6ece8b69fa4ab2fe55bd379a7f7a9988645d4c2d93222c0fdeb6c62fabf397a1",
+    "Rev-A/KiCad/Anchor-2200/Field.kicad_sym": "560c44931e1635ccd69f20c02daa8abf3dbbff0414e8fbdae5774f006ec04d1a",
+    "Rev-A/KiCad/Anchor-2200/Field.kicad_wks": "f90466b946b57ba7091ca848b3054b9de4ac4637cb057be3677bfcf8378f6232",
+    "Rev-A/KiCad/Anchor-2200/sym-lib-table": "edfd6a277de8fae8501ba10dc394517ac1e6350b9d13788d23701f7f8c3a5e97",
+    "Rev-A/KiCad/Anchor-800/Anchor-800.kicad_pro": "074915664c19d5265869cc6daacac37e1afdb704b03ac3f73404b2797b620c8a",
+    "Rev-A/KiCad/Anchor-800/Anchor-800.kicad_sch": "a13c5c54649514342644e9d2f58baaeac674dae15f791569a12b2901bce2113b",
+    "Rev-A/KiCad/Anchor-800/Field.kicad_sym": "bf0cff9f1e9db8d2631f688728651828e882cbea5f31dabf2bf6e55082a07c39",
+    "Rev-A/KiCad/Anchor-800/Field.kicad_wks": "f90466b946b57ba7091ca848b3054b9de4ac4637cb057be3677bfcf8378f6232",
+    "Rev-A/KiCad/Anchor-800/sym-lib-table": "edfd6a277de8fae8501ba10dc394517ac1e6350b9d13788d23701f7f8c3a5e97",
+    "Rev-A/KiCad/Tag-300/Field.kicad_sym": "633d229538f72ceac8e1e8b90edab2b6385fb331c365626beefeec2544b68e2b",
+    "Rev-A/KiCad/Tag-300/Field.kicad_wks": "f90466b946b57ba7091ca848b3054b9de4ac4637cb057be3677bfcf8378f6232",
+    "Rev-A/KiCad/Tag-300/Tag-300.kicad_pro": "e0835f241257705a0e167bc9a8e0015afaf53131d88d03581b7310d2c9a5f197",
+    "Rev-A/KiCad/Tag-300/Tag-300.kicad_sch": "d851d659f573f36dcf7da1dd4a3ecc2b0ef5663d34df6c52ad205d170c13cdf6",
+    "Rev-A/KiCad/Tag-300/sym-lib-table": "edfd6a277de8fae8501ba10dc394517ac1e6350b9d13788d23701f7f8c3a5e97",
+    "source/bench.py": "b28d4c66358c735d3fe4deda4eb951952c52a336f65c34485c2d83b471596e06",
+    "source/build.py": "d28ad1152f6e8fb595fdcadabf4ecc0fb7f25e30a9d312806ac3f99fddb6e055",
+    "source/release.py": "646b8f7b96e5b32d05d11adf1b0743a66270ccacad75f8963a2377a90bb2efc7",
+    "source/sheet.py": "27d8094aa28c5fc949d02c93eece3002d6ff3e20e9d0545adbe05e8c05b99354",
+    "source/variants.py": "748fa80e6a03393425b81f810e466889142e3fd6877ae2e655f06774e493c926"
+  },
+  "outputs": {
+    "Rev-A/README.md": "13afbb88b3534668c73d1ef7078f0454ecea9b4dc6a83b500007d14791115f76",
+    "Rev-A/UWB-Wiring.pdf": "068f5507f50b230f2abd7fe4c48b089d217a7aad6a4a4a7a0158290b06a7b845",
+    "Rev-A/Wires.csv": "550e4733d9616748d3711b4c34fb36ad8110213a2911f95a91d437c4e15a2bac",
+    "Rev-A/checks/summary.json": "c42c840ca92b376ffd533ec0d9f85bebf0eba433eca96898b44d8fe18ffcbb47",
+    "UWB-Wiring-Rev-A.zip": "1c9287b11ec92a4138528eab868bb96256870e69257a83d882039bf669b3f47b"
+  },
+  "schema": 1,
+  "source": "KiCad 10.0.9, Physical Engineering circuit wire, export, extracted archive ERC and pin-pair audit"
+}

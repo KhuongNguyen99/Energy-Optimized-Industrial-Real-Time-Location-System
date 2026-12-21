@@ -1,0 +1,5 @@
+MEMORY {
+ FLASH (rx) : ORIGIN = 0x27000, LENGTH = 0x59000
+ RAM (rwx) : ORIGIN = 0x20006000, LENGTH = 0x1a000
+}
+INCLUDE build/common.ld

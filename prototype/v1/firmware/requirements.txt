@@ -1,0 +1,3 @@
+-r tdoa/pc/requirements.txt
+intelhex==2.3.0
+pyserial==3.5
