@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\phape\\AppData\\Local\\uv\\uwb-wiring-pe\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3\\scripts\\engineering.py",
+    "inspect-step",
+    "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\v2\\inputs\\Tag-300.step",
+    "--runtime",
+    "C:\\Users\\phape\\AppData\\Local\\uv\\uwb-wiring-pe"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "{\"status\": \"refused\", \"reason\": \"Runtime is missing; run setup --runtime PATH first\"}\n"
+}

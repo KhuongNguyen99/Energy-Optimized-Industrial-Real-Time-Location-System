@@ -1,0 +1,99 @@
+{
+  "status": "ok",
+  "sliced_jobs": 19,
+  "jobs": [
+    "Black-bases-print-twice",
+    "White-lids-print-twice",
+    "Red-deck-keepers-print-once",
+    "Blue-deck-keepers-print-twice"
+  ],
+  "w4_groove_floor_mm": {
+    "Tag-300": 0.41,
+    "Anchor-800": 0.41,
+    "Anchor-2200": 0.41
+  },
+  "w5_groove_floor_mm": {
+    "Tag-300": 0.41,
+    "Anchor-800": 0.3,
+    "Anchor-2200": 0.41
+  },
+  "keeper_switch_pad_z_mm": {
+    "Tag-300": 0.6,
+    "Anchor-800": 0.6,
+    "Anchor-2200": 0.6
+  },
+  "anchor_2200_edge_tip_z_mm": {
+    "x36.685_v52": 9.45,
+    "x36.685_v58.9": 9.45,
+    "x50.13_v52": 9.45,
+    "x50.13_v58.9": 9.45
+  },
+  "bridges_over_sparse_infill": {
+    "Anchor-2200/Base.stl": {
+      "longest_nominal_mm": 14.075,
+      "longest_unbacked_mm": 4.38,
+      "segments_over_8_mm_nominal": 50
+    },
+    "Anchor-800/Base.stl": {
+      "longest_nominal_mm": 19.395,
+      "longest_unbacked_mm": 4.199,
+      "segments_over_8_mm_nominal": 74
+    },
+    "Tag-300/Base.stl": {
+      "longest_nominal_mm": 14.893,
+      "longest_unbacked_mm": 4.597,
+      "segments_over_8_mm_nominal": 23
+    },
+    "Tag-300/Keeper.stl": {
+      "longest_nominal_mm": 24.411,
+      "longest_unbacked_mm": 4.198,
+      "segments_over_8_mm_nominal": 41
+    },
+    "Anchor-2200/Lid.stl": {
+      "longest_nominal_mm": 16.902,
+      "longest_unbacked_mm": 5.902,
+      "segments_over_8_mm_nominal": 106
+    },
+    "Anchor-800/Lid.stl": {
+      "longest_nominal_mm": 16.902,
+      "longest_unbacked_mm": 5.902,
+      "segments_over_8_mm_nominal": 94
+    },
+    "Tag-300/Lid.stl": {
+      "longest_nominal_mm": 16.902,
+      "longest_unbacked_mm": 5.905,
+      "segments_over_8_mm_nominal": 93
+    },
+    "Anchor-2200/Anchor-2200.3mf": {
+      "longest_nominal_mm": 16.902,
+      "longest_unbacked_mm": 5.902,
+      "segments_over_8_mm_nominal": 157
+    },
+    "Anchor-800/Anchor-800.3mf": {
+      "longest_nominal_mm": 19.395,
+      "longest_unbacked_mm": 5.905,
+      "segments_over_8_mm_nominal": 169
+    },
+    "By-color/Black-bases-print-twice.3mf": {
+      "longest_nominal_mm": 19.395,
+      "longest_unbacked_mm": 4.38,
+      "segments_over_8_mm_nominal": 162
+    },
+    "By-color/Red-deck-keepers-print-once.3mf": {
+      "longest_nominal_mm": 24.411,
+      "longest_unbacked_mm": 4.198,
+      "segments_over_8_mm_nominal": 82
+    },
+    "By-color/White-lids-print-twice.3mf": {
+      "longest_nominal_mm": 16.902,
+      "longest_unbacked_mm": 5.905,
+      "segments_over_8_mm_nominal": 294
+    },
+    "Tag-300/Tag-300.3mf": {
+      "longest_nominal_mm": 24.411,
+      "longest_unbacked_mm": 5.905,
+      "segments_over_8_mm_nominal": 159
+    }
+  },
+  "tag_red_8_solid_layers": "sliced cleanly with no bridge infill"
+}

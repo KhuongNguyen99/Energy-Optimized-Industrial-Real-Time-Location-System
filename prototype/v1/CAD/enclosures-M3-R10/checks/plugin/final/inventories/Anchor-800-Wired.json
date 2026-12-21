@@ -1,0 +1,359 @@
+{
+  "status": "pass",
+  "file": "Anchor-800-Wired.step",
+  "sha256": "b27a78975b4001eef2e3478307ef4628dcf3f21cb1903ff191876d6bbf3d5832",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 21,
+  "solid_count": 50,
+  "bounds_mm": [
+    [
+      -9.7000001,
+      -70.7000001,
+      -0.0
+    ],
+    [
+      54.95,
+      12.0000001,
+      31.2
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Anchor-800-Wired/Base[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          -0.0
+        ],
+        [
+          53.0,
+          12.0,
+          12.8
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Keeper[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          5.5999999
+        ],
+        [
+          53.0,
+          12.0,
+          13.2500001
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Deck[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7000001,
+          -70.7000001,
+          13.25
+        ],
+        [
+          53.0000001,
+          12.0000001,
+          18.32
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Lid[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          14.6
+        ],
+        [
+          53.0,
+          12.0,
+          31.2
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/UWB[1]",
+      "solid_count": 2,
+      "bounds_mm": [
+        [
+          0.0,
+          -54.0,
+          16.8
+        ],
+        [
+          43.13,
+          8.91,
+          19.33
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Metal[1]",
+      "solid_count": 3,
+      "bounds_mm": [
+        [
+          -2.49,
+          -45.8,
+          18.48
+        ],
+        [
+          21.92,
+          -1.21,
+          21.63
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Details[1]",
+      "solid_count": 15,
+      "bounds_mm": [
+        [
+          6.65,
+          -54.2,
+          15.48
+        ],
+        [
+          36.1,
+          -0.26,
+          28.8
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Antenna[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          11.55,
+          0.07,
+          19.33
+        ],
+        [
+          22.8,
+          8.46,
+          19.41
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Battery[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          0.95,
+          -28.0,
+          2.5
+        ],
+        [
+          37.45,
+          -3.0,
+          10.5
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Switch[1]",
+      "solid_count": 4,
+      "bounds_mm": [
+        [
+          44.45,
+          -23.9,
+          8.45
+        ],
+        [
+          50.95,
+          -15.1,
+          12.35
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Stem[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          50.95,
+          -19.25,
+          9.65
+        ],
+        [
+          54.95,
+          -17.75,
+          11.15
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Charger[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          25.1,
+          -61.15,
+          3.6
+        ],
+        [
+          50.5,
+          -29.4,
+          5.17
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Ports[1]",
+      "solid_count": 3,
+      "bounds_mm": [
+        [
+          25.58,
+          -53.67,
+          5.17
+        ],
+        [
+          51.49,
+          -36.88,
+          9.97
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Bolts[1]",
+      "solid_count": 4,
+      "bounds_mm": [
+        [
+          -7.95,
+          -68.95,
+          1.0
+        ],
+        [
+          51.25,
+          -4.65,
+          24.0
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Nuts[1]",
+      "solid_count": 4,
+      "bounds_mm": [
+        [
+          -8.3754265,
+          -68.95,
+          2.6
+        ],
+        [
+          51.6754265,
+          -4.65,
+          5.0
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/W1[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -3.1000001,
+          -40.5300001,
+          7.57
+        ],
+        [
+          21.98,
+          -25.3499999,
+          8.9700001
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/W2[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -5.1000001,
+          -42.53,
+          7.57
+        ],
+        [
+          21.98,
+          -23.3499999,
+          8.9700001
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/W3[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          12.3999999,
+          -49.4200001,
+          4.4999999
+        ],
+        [
+          44.45,
+          -21.2999999,
+          11.1000001
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/W4[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          4.9499999,
+          -46.8400001,
+          9.6999999
+        ],
+        [
+          44.45,
+          -18.7999999,
+          16.8
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/W5[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          10.3,
+          -51.4200001,
+          7.5699999
+        ],
+        [
+          21.98,
+          -42.9,
+          16.8
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800-Wired/Plugs[1]",
+      "solid_count": 2,
+      "bounds_mm": [
+        [
+          21.98,
+          -52.72,
+          5.96
+        ],
+        [
+          25.57,
+          -37.83,
+          10.0
+        ]
+      ]
+    }
+  ]
+}

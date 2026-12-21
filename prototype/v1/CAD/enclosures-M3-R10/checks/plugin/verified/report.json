@@ -1,0 +1,235 @@
+{
+  "status": "pass",
+  "generated_utc": "2026-12-18T17:58:15.516973+00:00",
+  "execution": "Direct, unmodified installed Physical Engineering assembly_fit.py functions on Windows",
+  "supported_native_runtime": false,
+  "standard_cli_returncode": 1,
+  "plugin": "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3",
+  "plugin_source_sha256": {
+    "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3\\scripts\\assembly_fit.py": "8bd5feeef2ea106aa6cf8b368216250fe2eef32ce34d8dcea476d1b4da37a650",
+    "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3\\scripts\\engineering.py": "df239095639805ece5c55317502f7182177101503c36c5291fc03ca1eb96a869",
+    "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3\\scripts\\cad_backend.py": "19c15b596552b3673bfb3fd479a8d1d0bf333503f4f9b1fdb2505c4c4ad3634e",
+    "C:\\Users\\phape\\.codex\\plugins\\cache\\community-plugins\\physical-engineering\\0.5.0-preview.3\\scripts\\requirements.txt": "f9aa95391040587587e92052854c6561ecf0cecb0feaa74c21a114a048fc8993"
+  },
+  "wrapper_sha256": "0efe88e0702c6fc5cc2136186c38b4c727d1d785ffee93b5236716992630b63f",
+  "source_cad_directory": "D:\\UWB development board\\enclosures-M3-R10\\CAD",
+  "inputs": [
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Tag-300.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Tag-300.step",
+      "sha256": "dc29219e453863664661027a020f92264406726a5e8e8954051acf28923f63a0"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Tag-300-Wired.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Tag-300-Wired.step",
+      "sha256": "d14082900fb5366b09495c31dfa8f181c8e8f56fc4eb0bfcf25008b9eaa2bf01"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Anchor-800.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Anchor-800.step",
+      "sha256": "31d35a283cd8c93a66d8ecba68cc6c2c2b1945077e56399576c68db820133aa2"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Anchor-800-Wired.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Anchor-800-Wired.step",
+      "sha256": "b27a78975b4001eef2e3478307ef4628dcf3f21cb1903ff191876d6bbf3d5832"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Anchor-2200.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Anchor-2200.step",
+      "sha256": "bebc7407aef305dfbdb0fc60730a8f126c87c594b64df7df764568786556d669"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\Anchor-2200-Wired.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\Anchor-2200-Wired.step",
+      "sha256": "82945b0a659f76971eb05a024b273989962a82ed845daf15a5e5e9e2cac543a0"
+    },
+    {
+      "path": "D:\\UWB development board\\enclosures-M3-R10\\CAD\\26AWG-fit.step",
+      "snapshot": "D:\\UWB development board\\enclosures-M3-R10\\checks\\plugin\\verified\\inputs\\26AWG-fit.step",
+      "sha256": "897905fbd76c38474270ebc44bcbc1b4beac5186b8e0f44a21228af9cee67bd2"
+    }
+  ],
+  "coordinate_frame": "STEP installed positions preserved; millimetres; identity fit transform",
+  "criterion": {
+    "minimum_clearance_mm": 0.1,
+    "basis": "Nominal CAD regression threshold; not a print process qualification",
+    "pair": "Base/Keeper/Deck/Lid against nominal 1.40 mm OD W1, W2, W3, W4 and W5"
+  },
+  "selected_occurrences": {
+    "Tag-300": [
+      "Tag-300-Wired/W1[1]",
+      "Tag-300-Wired/W2[1]",
+      "Tag-300-Wired/W3[1]",
+      "Tag-300-Wired/W4[1]",
+      "Tag-300-Wired/W5[1]"
+    ],
+    "Anchor-800": [
+      "Anchor-800-Wired/W1[1]",
+      "Anchor-800-Wired/W2[1]",
+      "Anchor-800-Wired/W3[1]",
+      "Anchor-800-Wired/W4[1]",
+      "Anchor-800-Wired/W5[1]"
+    ],
+    "Anchor-2200": [
+      "Anchor-2200-Wired/W1[1]",
+      "Anchor-2200-Wired/W2[1]",
+      "Anchor-2200-Wired/W3[1]",
+      "Anchor-2200-Wired/W4[1]",
+      "Anchor-2200-Wired/W5[1]"
+    ]
+  },
+  "selected_wire_solid_counts": {
+    "Tag-300": {
+      "W1": 1,
+      "W2": 1,
+      "W3": 1,
+      "W4": 1,
+      "W5": 1
+    },
+    "Anchor-800": {
+      "W1": 1,
+      "W2": 1,
+      "W3": 1,
+      "W4": 1,
+      "W5": 1
+    },
+    "Anchor-2200": {
+      "W1": 2,
+      "W2": 2,
+      "W3": 1,
+      "W4": 1,
+      "W5": 1
+    }
+  },
+  "measured_solid_pair_counts": {
+    "Tag-300": 20,
+    "Anchor-800": 20,
+    "Anchor-2200": 28
+  },
+  "qualification": [
+    {
+      "id": "gap-pass",
+      "qualification": "pass",
+      "expected": {
+        "status": "pass",
+        "measured_mm": 2.0,
+        "pairwise_overlap_mm3": 0.0
+      },
+      "actual": {
+        "status": "pass",
+        "minimum_mm": 2.0,
+        "measured_mm": 2.0,
+        "overlap_count": 0,
+        "pairwise_overlap_mm3": 0
+      }
+    },
+    {
+      "id": "gap-fail",
+      "qualification": "pass",
+      "expected": {
+        "status": "fail",
+        "measured_mm": 2.0,
+        "pairwise_overlap_mm3": 0.0
+      },
+      "actual": {
+        "status": "fail",
+        "minimum_mm": 2.1,
+        "measured_mm": 2.0,
+        "overlap_count": 0,
+        "pairwise_overlap_mm3": 0
+      }
+    },
+    {
+      "id": "overlap-fail",
+      "qualification": "pass",
+      "expected": {
+        "status": "fail",
+        "measured_mm": 0.0,
+        "pairwise_overlap_mm3": 100.0
+      },
+      "actual": {
+        "status": "fail",
+        "minimum_mm": 0.0,
+        "measured_mm": 0.0,
+        "overlap_count": 1,
+        "pairwise_overlap_mm3": 99.99999999999997
+      }
+    }
+  ],
+  "inventories": {
+    "Tag-300.step": {
+      "status": "pass",
+      "solid_count": 4,
+      "occurrence_count": 4,
+      "issues": []
+    },
+    "Tag-300-Wired.step": {
+      "status": "pass",
+      "solid_count": 48,
+      "occurrence_count": 21,
+      "issues": []
+    },
+    "Anchor-800.step": {
+      "status": "pass",
+      "solid_count": 4,
+      "occurrence_count": 4,
+      "issues": []
+    },
+    "Anchor-800-Wired.step": {
+      "status": "pass",
+      "solid_count": 50,
+      "occurrence_count": 21,
+      "issues": []
+    },
+    "Anchor-2200.step": {
+      "status": "pass",
+      "solid_count": 4,
+      "occurrence_count": 4,
+      "issues": []
+    },
+    "Anchor-2200-Wired.step": {
+      "status": "pass",
+      "solid_count": 51,
+      "occurrence_count": 21,
+      "issues": []
+    },
+    "26AWG-fit.step": {
+      "status": "pass",
+      "solid_count": 1,
+      "occurrence_count": 1,
+      "issues": []
+    }
+  },
+  "fits": {
+    "Tag-300": {
+      "status": "pass",
+      "minimum_mm": 0.1,
+      "measured_mm": 0.21999999999999886,
+      "overlap_count": 0,
+      "pairwise_overlap_mm3": 0
+    },
+    "Anchor-800": {
+      "status": "pass",
+      "minimum_mm": 0.1,
+      "measured_mm": 0.2400000000000002,
+      "overlap_count": 0,
+      "pairwise_overlap_mm3": 0
+    },
+    "Anchor-2200": {
+      "status": "pass",
+      "minimum_mm": 0.1,
+      "measured_mm": 0.23999999999999844,
+      "overlap_count": 0,
+      "pairwise_overlap_mm3": 0
+    }
+  },
+  "limitations": [
+    "Plugin's supported macOS arm64/Python 3.14 pinned Text-to-CAD runtime was not run; its standard CLI rejection is retained.",
+    "Windows build123d/OCP versions differ from plugin pins. Known analytic cases qualify only the geometry APIs exercised here.",
+    "Inventories validate exported solids, not component completeness, manufacturing drawings or the physical device.",
+    "Clearance is the shortest 3D nominal CAD gap, not a directional gap, FDM tolerance stack, insertion study or flexible wire simulation.",
+    "W1-W5 nominal 1.40 mm insulation OD is a design assumption; measure the actual AWG26 wire and print a fit coupon.",
+    "Fits cover W1-W5 against printed parts only; wire-to-wire and other component clearances, fasteners, electrical connections and thermal/structural performance need separate evidence."
+  ]
+}

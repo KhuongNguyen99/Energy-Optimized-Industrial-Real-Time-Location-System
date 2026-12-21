@@ -1,0 +1,87 @@
+{
+  "status": "pass",
+  "file": "Anchor-800.step",
+  "sha256": "31d35a283cd8c93a66d8ecba68cc6c2c2b1945077e56399576c68db820133aa2",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 4,
+  "solid_count": 4,
+  "bounds_mm": [
+    [
+      -9.7000001,
+      -70.7000001,
+      -0.0
+    ],
+    [
+      53.0000001,
+      12.0000001,
+      31.2
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Anchor-800/Base[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          -0.0
+        ],
+        [
+          53.0,
+          12.0,
+          12.8
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800/Keeper[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          5.5999999
+        ],
+        [
+          53.0,
+          12.0,
+          13.2500001
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800/Deck[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7000001,
+          -70.7000001,
+          13.25
+        ],
+        [
+          53.0000001,
+          12.0000001,
+          18.32
+        ]
+      ]
+    },
+    {
+      "name": "Anchor-800/Lid[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -70.7,
+          14.6
+        ],
+        [
+          53.0,
+          12.0,
+          31.2
+        ]
+      ]
+    }
+  ]
+}
