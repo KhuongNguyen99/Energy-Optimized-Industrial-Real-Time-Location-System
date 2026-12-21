@@ -1,0 +1,167 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 1178.0078125,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 1143.656494140625,
+                "Custom": 310.439697265625,
+                "Flush": 68.79999542236328,
+                "Gap infill": 10.805404663085938,
+                "Inner wall": 5840.353515625,
+                "Internal solid infill": 3926.518310546875,
+                "Outer wall": 4494.07470703125,
+                "Overhang wall": 113.26646423339844,
+                "Prime tower": 95.75166320800781,
+                "Top surface": 482.67474365234375,
+                "Travel": 2725.43310546875,
+                "Undefined": 2716.2998046875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 126.55065155029297,
+                    "total_used_g": 126.76185607910156
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.36376631259918213,
+                    "total_used_g": 0.4957927465438843
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 18707.6796875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 74.80000305175781,
+                        "height": 16.600000381469727,
+                        "width": 62.70000076293945,
+                        "x": 70.6500015258789,
+                        "y": 66.5999984741211,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 5,
+                    "name": "Tag-300  1 lid",
+                    "triangle_count": 14150
+                },
+                {
+                    "bbox": {
+                        "depth": 82.69999694824219,
+                        "height": 16.600000381469727,
+                        "width": 62.700008392333984,
+                        "x": 143.64999389648438,
+                        "y": 62.650001525878906,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 9,
+                    "name": "Anchor-800  1 lid",
+                    "triangle_count": 14292
+                },
+                {
+                    "bbox": {
+                        "depth": 79.19999694824219,
+                        "height": 16.600000381469727,
+                        "width": 62.700008392333984,
+                        "x": 216.64999389648438,
+                        "y": 64.4000015258789,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 13,
+                    "name": "Anchor-2200  1 lid",
+                    "triangle_count": 14312
+                },
+                {
+                    "bbox": {
+                        "depth": 74.79999542236328,
+                        "height": 16.600000381469727,
+                        "width": 62.70000076293945,
+                        "x": 70.6500015258789,
+                        "y": 159.60000610351563,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 17,
+                    "name": "Tag-300  2 lid",
+                    "triangle_count": 14150
+                },
+                {
+                    "bbox": {
+                        "depth": 82.70000457763672,
+                        "height": 16.600000381469727,
+                        "width": 62.700008392333984,
+                        "x": 143.64999389648438,
+                        "y": 155.64999389648438,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 21,
+                    "name": "Anchor-800  2 lid",
+                    "triangle_count": 14292
+                },
+                {
+                    "bbox": {
+                        "depth": 79.20000457763672,
+                        "height": 16.600000381469727,
+                        "width": 62.700008392333984,
+                        "x": 216.64999389648438,
+                        "y": 157.39999389648438,
+                        "z": -7.34862837248329e-10
+                    },
+                    "id": 25,
+                    "name": "Anchor-2200  2 lid",
+                    "triangle_count": 14312
+                }
+            ],
+            "times": {
+                "conflict_check_time": 180,
+                "detect_overhangs_time": 40,
+                "export_gcode_time": 5017,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 242,
+                "infill_generate_time": 106,
+                "infill_time": 505,
+                "ironing_time": 0,
+                "make_perimeters_time": 2274,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 3,
+                "prepare_infill_time": 399,
+                "region_split_time": 9,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 506,
+                "sliced_time": 8366,
+                "sliced_time_with_cache": 5017,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 70,
+                "wall_time": 1759,
+                "wipe_tower_time": 33
+            },
+            "total_predication": 19199.5390625,
+            "triangle_count": 85508,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 25.0,
+    "times": {
+        "export_3mf_time": 1838,
+        "export_slicedata_time": 0,
+        "export_time": 1839,
+        "import_time": 166,
+        "load_slicedata_time": 0,
+        "prepare_time": 175
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 4
+}

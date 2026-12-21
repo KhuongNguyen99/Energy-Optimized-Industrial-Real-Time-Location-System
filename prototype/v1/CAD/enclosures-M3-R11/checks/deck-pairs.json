@@ -1,0 +1,23 @@
+{
+  "Tag-300": {
+    "original": "5180bfe2c6da1604bcdbd69d2cff9358f0371d0242b04570c67e338b223fc0ab",
+    "pair": "48d82657012026dd22a831103d4748aa273183ec7f4f0e30291525366a0e4a4e",
+    "checked_solids": 2,
+    "keeper_mm3": 5577.786,
+    "deck_mm3": 6058.107
+  },
+  "Anchor-800": {
+    "original": "f675f60f96915d65c3bdce0edd1fa95f5d14206cb326aa68d6b7512b03fc304c",
+    "pair": "d95f29ababcfac9a158e456913827c1d469117170de018278835e092a9bb558d",
+    "checked_solids": 2,
+    "keeper_mm3": 5336.201,
+    "deck_mm3": 6734.257
+  },
+  "Anchor-2200": {
+    "original": "2a749b9b4fd1eac939469e363eba3dd3752937c2b2da3609ba547b718581b3a8",
+    "pair": "677ce782eabde8722128f4b30bc14e792582afdd888c1b49ecf3f8150b0929d1",
+    "checked_solids": 2,
+    "keeper_mm3": 5577.371,
+    "deck_mm3": 6382.454
+  }
+}

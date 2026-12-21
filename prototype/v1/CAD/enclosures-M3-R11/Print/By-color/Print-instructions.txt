@@ -1,0 +1,49 @@
+R11   |   Anchor C-clamps   |   0.4 mm nozzle   |   All three cases
+
+Upgrading R10 anchors
+Use Anchor-upgrade.txt for the black anchor bases. Seat the red wire W3
+before the battery and deck wiring. Skip the full black plate if using the
+anchor-only plate for the same bases.
+
+Replacing an R09 deck
+Keep the black base, white lid, all four M3 x 20 mm screws and nuts, battery
+pad and charger tape. Replace the old deck with BOTH matching deck pieces.
+The lower piece is named Keeper. The upper piece is named Deck. Do not put
+the new Keeper under an old deck. That would change the height of the stack.
+
+Printing for six units
+Red-deck-keepers-print-once.3mf    1 run    Two complete Tag-300 deck pairs
+Blue-deck-keepers-print-twice.3mf  2 runs   One Anchor-800 and one Anchor-2200
+                                            deck pair per run
+For new cases, use the full black base plate and the white lid plate.
+Run each twice. For one unit, use the STLs in its folder instead.
+
+Use 100% scale. Keep the flat print faces down as supplied. Allow
+the pieces to cool flat. Use 0.15 mm layers including the first layer,
+0.45 mm line width, four walls, 25% infill and no supports. Use six top
+and bottom layers for black, white and blue. Use eight top and bottom layers for red.
+Check the actual spool and settings in your slicer. Test one pair first.
+The Keeper has a thin 0.45 mm outer edge. Avoid bending it during removal.
+
+Assembly
+1. Unplug all USB cables and the battery. Keep the original battery leads
+   intact. Keep the 0.5 mm pad under the battery and the 0.8 mm insulating
+   mounting tape under the charger. Seat the switch and W3 before fitting
+   the battery. Then fit the battery and route the remaining lower wires.
+2. Use the same two routing slots as before. Feed the free ends of W4 and
+   W5 through both pieces. Turn the Keeper over so its stops point DOWN.
+   Lower it straight onto the base. The four guides surround the battery.
+   On the 2200 model, check all four small feet over bare charger edges.
+   Stop if any foot lines up with a chip, solder, a wire or a connector.
+3. Set the upper Deck flat side down against the Keeper, with clamps UP.
+   Align all four holes. Check the outside edges are flush. Ensure the
+   switch slides freely, the charger plug fits and no wire is pinched.
+   Both pieces should lie flat under their own weight. Never force a gap
+   closed with the screws. The battery must remain free of pressure.
+4. Seat W4 and W5 in the upper grooves and fit the UWB board. Install the
+   white lid. Start all four screws by hand and tighten gently in a cross
+   pattern. Recheck the switch and USB ports before connecting power.
+
+This is a CAD-checked prototype. Confirm the actual cell sizes and the
+charger edge clearances in an unpowered fit test before making duplicates.
+

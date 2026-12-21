@@ -1,0 +1,350 @@
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--export-3mf', 'project.3mf', 'input.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.0,
+    "peak_rss_mb": 123.01953125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sparse_infill_density": 0.0,
+    "times": {
+        "export_3mf_time": 102,
+        "export_slicedata_time": 0,
+        "export_time": 215,
+        "import_time": 78,
+        "load_slicedata_time": 0,
+        "prepare_time": 84
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 0
+}
+
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--slice', '1', '--export-3mf', 'sliced.3mf', 'R11-H2D-Three-lids.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 650.359375,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 571.8327026367188,
+                "Custom": 310.3160705566406,
+                "Flush": 68.79999542236328,
+                "Gap infill": 5.402686595916748,
+                "Inner wall": 2919.06201171875,
+                "Internal solid infill": 1963.1998291015625,
+                "Outer wall": 2246.9052734375,
+                "Overhang wall": 56.633331298828125,
+                "Prime tower": 95.75118255615234,
+                "Top surface": 241.32125854492188,
+                "Travel": 1382.8048095703125,
+                "Undefined": 1373.67138671875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 63.275325775146484,
+                    "total_used_g": 63.48652267456055
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.19679591059684753,
+                    "total_used_g": 0.32882237434387207
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 9361.09375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 74.8000
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--export-3mf', 'project.3mf', 'input.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.0,
+    "peak_rss_mb": 135.49609375,
+    "plate_index": 0,
+    "return_code": 0,
+    "sparse_infill_density": 0.0,
+    "times": {
+        "export_3mf_time": 118,
+        "export_slicedata_time": 0,
+        "export_time": 256,
+        "import_time": 120,
+        "load_slicedata_time": 0,
+        "prepare_time": 129
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 0
+}
+
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--slice', '1', '--export-3mf', 'sliced.3mf', 'R11-H2D-Six-lids.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 1178.0078125,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 1143.656494140625,
+                "Custom": 310.439697265625,
+                "Flush": 68.79999542236328,
+                "Gap infill": 10.805404663085938,
+                "Inner wall": 5840.353515625,
+                "Internal solid infill": 3926.518310546875,
+                "Outer wall": 4494.07470703125,
+                "Overhang wall": 113.26646423339844,
+                "Prime tower": 95.75166320800781,
+                "Top surface": 482.67474365234375,
+                "Travel": 2725.43310546875,
+                "Undefined": 2716.2998046875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 126.55065155029297,
+                    "total_used_g": 126.76185607910156
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.36376631259918213,
+                    "total_used_g": 0.4957927465438843
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 18707.6796875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 74.8000
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--export-3mf', 'project.3mf', 'input.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.0,
+    "peak_rss_mb": 113.30078125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sparse_infill_density": 0.0,
+    "times": {
+        "export_3mf_time": 98,
+        "export_slicedata_time": 0,
+        "export_time": 280,
+        "import_time": 52,
+        "load_slicedata_time": 0,
+        "prepare_time": 55
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 0
+}
+
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--slice', '1', '--export-3mf', 'sliced.3mf', 'R11-H2D-Tag-300.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 289.7734375,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 180.2215576171875,
+                "Custom": 310.3531188964844,
+                "Flush": 68.79999542236328,
+                "Gap infill": 1.4701151847839355,
+                "Inner wall": 988.540283203125,
+                "Internal solid infill": 621.7566528320313,
+                "Outer wall": 732.6221313476563,
+                "Overhang wall": 18.876981735229492,
+                "Prime tower": 95.75127410888672,
+                "Top surface": 82.27025604248047,
+                "Travel": 459.3898620605469,
+                "Undefined": 450.2563781738281
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 20.38306999206543,
+                    "total_used_g": 20.594268798828125
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.0805102288722992,
+                    "total_used_g": 0.21253667771816254
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3059.137939453125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth":
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--export-3mf', 'project.3mf', 'input.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.0,
+    "peak_rss_mb": 113.69140625,
+    "plate_index": 0,
+    "return_code": 0,
+    "sparse_infill_density": 0.0,
+    "times": {
+        "export_3mf_time": 101,
+        "export_slicedata_time": 0,
+        "export_time": 201,
+        "import_time": 63,
+        "load_slicedata_time": 0,
+        "prepare_time": 66
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 0
+}
+
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--slice', '1', '--export-3mf', 'sliced.3mf', 'R11-H2D-Anchor-800.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 289.26953125,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 201.33914184570313,
+                "Custom": 310.35296630859375,
+                "Flush": 68.79999542236328,
+                "Gap infill": 2.0935118198394775,
+                "Inner wall": 989.1370849609375,
+                "Internal solid infill": 684.9912109375,
+                "Outer wall": 756.6144409179688,
+                "Overhang wall": 18.880149841308594,
+                "Prime tower": 95.7517318725586,
+                "Top surface": 88.80718231201172,
+                "Travel": 467.09765625,
+                "Undefined": 457.96417236328125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 21.89798927307129,
+                    "total_used_g": 22.109188079833984
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.08484712988138199,
+                    "total_used_g": 0.21687357127666473
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3182.940185546875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 82
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--export-3mf', 'project.3mf', 'input.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.0,
+    "peak_rss_mb": 113.83203125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sparse_infill_density": 0.0,
+    "times": {
+        "export_3mf_time": 103,
+        "export_slicedata_time": 0,
+        "export_time": 207,
+        "import_time": 57,
+        "load_slicedata_time": 0,
+        "prepare_time": 60
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 0
+}
+
+['C:\\Program Files\\Bambu Studio\\bambu-studio.exe', '--arrange', '0', '--slice', '1', '--export-3mf', 'sliced.3mf', 'R11-H2D-Anchor-2200.3mf']
+0 b''
+{
+    "error_string": "Success.",
+    "layer_height": 0.15000000596046448,
+    "peak_rss_mb": 290.79296875,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 190.2718963623047,
+                "Custom": 310.3543701171875,
+                "Flush": 68.79999542236328,
+                "Gap infill": 1.839044451713562,
+                "Inner wall": 941.2236938476563,
+                "Internal solid infill": 656.524658203125,
+                "Outer wall": 757.3253173828125,
+                "Overhang wall": 18.876188278198242,
+                "Prime tower": 95.74835968017578,
+                "Top surface": 80.25791931152344,
+                "Travel": 481.1285400390625,
+                "Undefined": 471.99505615234375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 20.99427032470703,
+                    "total_used_g": 21.20547103881836
+                },
+                {
+                    "filament_id": "GFL99",
+                    "id": 2,
+                    "main_used_g": 0.09108954668045044,
+                    "total_used_g": 0.22311599552631378
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3101.421875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 79.1

@@ -1,0 +1,28 @@
+R11   |   Bambu Lab H2D   |   White lids with black markings
+
+Open a 3MF as a project in Bambu Studio so it keeps the color assignments.
+Pick one job.
+
+Three-lids      One Tag-300, one Anchor-800 and one Anchor-2200   ~2 h 44 min
+Six-lids        Two of each lid on one plate                      ~5 h 20 min
+Individual      One lid of the selected size                      ~1 h
+
+Use these jobs in place of the plain white lid plate. All other R11 parts
+stay the same. Black fills the markings flush with the white surface.
+The A, 8 and 0 have continuous black strokes around white centers.
+
+Before printing
+1. Match filament 1 to white and filament 2 to black on separate nozzles.
+   The supplied project uses two standard 0.4 mm nozzles, Generic PLA in
+   both colors, and a textured PEI plate. Match the presets and plate to
+   your actual setup. Keep the assembled parts together at 100% scale.
+2. Leave the marked side against the bed. To see the labels, rotate the
+   model to look underneath or inspect layer 1 in the sliced preview.
+   The black paths print first on layer 1. Both colors appear on layers
+   1 through 3 and the remaining layers print in white.
+3. Slice the plate, confirm the two spool assignments, and print one lid
+   first to check registration and adhesion. Times are slicer estimates.
+
+The saved projects were sliced in Bambu Studio 02.09.02.65. The preview
+shows the exterior with black paths from the first layer. No physical
+print has been tested. These projects contain no ready-to-run G-code.

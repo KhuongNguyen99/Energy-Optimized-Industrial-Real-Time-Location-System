@@ -1,0 +1,12 @@
+{
+  "Anchor-800": {
+    "assembly": "f675f60f96915d65c3bdce0edd1fa95f5d14206cb326aa68d6b7512b03fc304c",
+    "base": "cc7eb065dfd280da6fa8f48313a25839cd187fab3291133f332f84de6f08060f",
+    "volume_mm3": 18710.459
+  },
+  "Anchor-2200": {
+    "assembly": "2a749b9b4fd1eac939469e363eba3dd3752937c2b2da3609ba547b718581b3a8",
+    "base": "c9068716849de0fce5e51f0b81c789bb8661fa285584e50919f287df120c4c99",
+    "volume_mm3": 18869.4134
+  }
+}

@@ -1,0 +1,91 @@
+
+.top{flex-wrap:wrap;align-items:center}
+.display-choice{display:inline-flex;padding:3px;background:#e5eceb;border:1px solid #d7e2e0;gap:3px;border-radius:11px}
+.display-choice button{display:flex;align-items:center;justify-content:center;gap:6px;background:none;border:0;border-radius:8px;padding:9px 12px;color:#435f62;white-space:nowrap;font-size:12px;font-weight:650}
+.display-choice button:hover{background:#f7fbfa}
+.display-choice [aria-pressed=true],.display-choice [aria-pressed=true]:hover{color:#fff;background:#066e6a;box-shadow:0 1px 3px #073b391f}
+.display-choice svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.toggle-grid{margin-bottom:10px}
+.wire-route{font-size:12px;color:#314f54}.wire-cut{font-size:11px;color:#53676a}
+.wire-panel .intro{color:#53676a;margin-bottom:12px}
+.wire-detail p,.terminal{font-size:12px}.terminal{grid-template-columns:57px 1fr}.terminal span{color:#53676a}
+.wire-panel h2{margin-bottom:5px}.wire-length{font-variant-numeric:tabular-nums}
+.wire-panel .wire{min-width:0}.wire-panel .wire-note{font-size:11px;margin:3px 0 0}
+.circuit-open > :not(#circuitPanel){visibility:hidden;pointer-events:none}
+.circuit-open{background:#fafcfc}
+#circuitPanel[hidden],#modelLegend[hidden],.toggle-grid:has(#wiresToggle[hidden]){display:none}
+#circuitPanel{position:absolute;inset:0;display:flex;flex-direction:column;overflow:auto;background:white;container-type:inline-size}
+.diagram-heading,.diagram-readout{padding:19px 23px;display:flex;align-items:center;gap:16px;justify-content:space-between;line-height:1.43}
+.diagram-heading{border-bottom:1px solid #dce6e7;align-items:flex-start}
+.diagram-heading h3,.diagram-readout strong{font-size:15px;letter-spacing:-.02em;margin:0;font-weight:680}
+.diagram-heading p,.diagram-readout p{font-size:13px;color:#415f64;margin:4px 0 0;max-width:70ch}
+.label-switch{font-size:12px;font-weight:600;color:#31565b;display:flex;gap:7px;align-items:center;white-space:nowrap;cursor:pointer;min-height:24px}
+.label-switch input{margin:0;width:16px;height:16px;accent-color:var(--teal);cursor:pointer}
+.diagram-readout{border-top:1px solid var(--line);background:#f4f9f8;min-height:98px}
+#findIn3D{border:1px solid var(--teal);color:#075f5b;background:white;font-size:12px;white-space:nowrap;padding:9px 12px;font-weight:650}
+#findIn3D:hover{background:var(--teal-soft)}
+.drawing{position:relative;flex:1;min-height:min(320px,74cqw);background:radial-gradient(circle,#dce6e8 .85px,transparent 1px) 50% 50%/18px 18px,#f6f9fa}
+#circuitDrawing{width:97%;height:96%;max-width:900px;display:block;position:absolute;inset:0;margin:auto;text-anchor:middle;user-select:none}
+.part-body{fill:white;stroke:#b7c9d0;stroke-width:1.1;filter:drop-shadow(0 3px 2px #354d5910)}
+.part-name{font-weight:700;font-size:18px;letter-spacing:-.45px;fill:#172f3b}
+.small-label,.switch-labels{font-size:14px;font-weight:540;fill:#435e68}
+.switch-labels{text-anchor:start}
+.board-marks{display:none;font-size:12px;font-weight:700;fill:#1a686b}
+.with-labels .board-marks{display:block}
+.board-paint{fill:#1679b6}
+[data-case="Anchor-800"] .board-paint{fill:#283340}
+#circuitDrawing:not([data-case="Tag-300"]) .single-socket,
+#circuitDrawing:not([data-case="Anchor-800"]) .two-sockets,
+#circuitDrawing:not([data-case="Anchor-2200"]) .mini-board,
+[data-case="Anchor-2200"] .plug-board{display:none}
+.circuit-wire{cursor:pointer;outline:none;--lead:#243340;--label:#243340}
+.circuit-wire.red{--lead:#db463d;--label:#b72e28}
+.circuit-wire .trace{fill:none;stroke:var(--lead);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.circuit-wire .pick{stroke:transparent;stroke-width:28;fill:none;pointer-events:stroke}
+.circuit-wire .port{fill:white;stroke:var(--lead);stroke-width:2.6}
+.circuit-wire .polarity{stroke:var(--label);stroke-width:2.4;stroke-linecap:round}
+.circuit-wire .wire-tag{fill:white;stroke:var(--lead);stroke-width:1.6}
+.circuit-wire text{fill:var(--label);font-size:14px;font-weight:760}
+.circuit-wire:is(:hover,:focus-visible,[aria-pressed=true]) .trace{stroke-width:7}
+.circuit-wire:is(:hover,:focus-visible,[aria-pressed=true]) .wire-tag{fill:var(--label);stroke:var(--label)}
+.circuit-wire:is(:hover,:focus-visible,[aria-pressed=true]) text{fill:white}
+.circuit-wire:focus-visible .wire-tag{outline:2px solid #00817d;outline-offset:3px}
+#circuitLines.has-selection .circuit-wire[aria-pressed=false]:not(:hover,:focus-visible) .trace{opacity:.27}
+#circuitLines.has-selection .circuit-wire[aria-pressed=false]:not(:hover,:focus-visible) .wire-tag{stroke:#9aafb8}
+.part.linked .part-body{stroke:#0c8c83;stroke-width:2}
+@container (max-width:550px){
+  .diagram-heading,.diagram-readout{padding:13px 14px;gap:8px;flex-wrap:wrap}
+  .diagram-heading p,.diagram-readout p{font-size:12px}
+  .diagram-heading h3,.diagram-readout strong{font-size:14px}
+  .diagram-readout{min-height:90px}
+  #circuitDrawing{width:100%;height:100%}
+  .part-name{font-size:19.5px}.switch-labels,.small-label,.circuit-wire text{font-size:16px}
+  .board-marks{font-size:13px}
+  #findIn3D{padding:6px 11px}
+}
+@media(min-width:901px) and (max-width:1140px){
+  .app{grid-template-columns:215px minmax(0,1fr) 245px}
+  .brand,.side-body,.wire-panel{padding:16px 13px}.mode{padding:8px 4px}
+  main{padding:16px 14px;gap:12px}
+  .choice .kind{display:none}.top{gap:9px}
+}
+@media(max-width:900px){
+  .viewport.circuit-open{height:auto;flex:none;min-height:0}
+  .viewport.circuit-open>canvas{position:absolute;inset:0}
+  #circuitPanel{position:relative;overflow:visible}
+  .drawing{flex:none;height:min(79cqw,480px);min-height:0}
+  .wire-list{grid-template-columns:repeat(auto-fit,minmax(162px,1fr))}
+  .top{display:flex;gap:10px}
+}
+@media(max-width:530px){
+  .display-choice{width:100%}.display-choice button{flex:1;padding:9px 7px}
+  .wire-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wire-id{font-size:12px}.wire-length{font-size:11px}.wire-route{font-size:11px}
+  .wire-top{flex-wrap:wrap}.wire{padding:9px}.wire.active{padding:8px}
+  .side-body{padding-bottom:0}.display-choice svg{width:15px;height:15px}
+  main{gap:12px;padding:14px 12px}.wire-panel{padding:14px 12px}
+}
+
+#chargerModel{display:none}
+#circuitPanel:has(#boardLabels:checked) #chargerModel{display:inline;color:#356066;font-size:12px;font-weight:560;letter-spacing:0}
+#chargerModel::before{content:" · "}

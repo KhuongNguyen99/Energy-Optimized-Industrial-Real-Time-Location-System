@@ -1,0 +1,241 @@
+{
+  "Tag-300": {
+    "sha256": "5180bfe2c6da1604bcdbd69d2cff9358f0371d0242b04570c67e338b223fc0ab",
+    "nominal_mm": {
+      "battery_guide_gap": 1.0,
+      "battery_headroom": 1.75,
+      "battery_headroom_R09": 3.7,
+      "switch_body_R09": 0.45,
+      "switch_body": 0.3,
+      "charger_board": 0.43,
+      "nearest_keeper_wire": 0.33,
+      "supplier_parts_at_lift": 0.4997
+    },
+    "probes": {
+      "charger": {
+        "lift_mm": 0.43,
+        "contact_count": 4,
+        "patch_centers_x_v": [
+          [
+            37.49,
+            39.054
+          ],
+          [
+            24.64,
+            40.08
+          ],
+          [
+            38.61,
+            57.86
+          ],
+          [
+            25.014,
+            57.86
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.05565,
+          0.093917,
+          0.093917,
+          0.068321
+        ]
+      },
+      "switch body": {
+        "lift_mm": 0.3,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            49.2,
+            19.5
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.25005
+        ]
+      },
+      "battery top": {
+        "lift_mm": 1.75,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            12.0,
+            19.0
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          7.725545
+        ]
+      }
+    },
+    "unchanged_prints": {
+      "Base.stl": "8916fd58149d31bcf5cf7e6738057809ecfa74296d90263a9774c929f750511c",
+      "Lid.stl": "8f501a4cbbe49f22666f9d7e2dbd42dbebd1830e47cdb8395d6129d6c6a2eaab"
+    },
+    "status": "pass"
+  },
+  "Anchor-800": {
+    "sha256": "31d35a283cd8c93a66d8ecba68cc6c2c2b1945077e56399576c68db820133aa2",
+    "nominal_mm": {
+      "battery_guide_gap": 1.0,
+      "battery_headroom": 1.7,
+      "battery_headroom_R09": 2.3,
+      "switch_body_R09": 0.45,
+      "switch_body": 0.3,
+      "charger_board": 0.43,
+      "nearest_keeper_wire": 0.32,
+      "supplier_parts_at_lift": 0.51
+    },
+    "probes": {
+      "charger": {
+        "lift_mm": 0.43,
+        "contact_count": 4,
+        "patch_centers_x_v": [
+          [
+            47.96,
+            31.94
+          ],
+          [
+            47.96,
+            58.61
+          ],
+          [
+            27.64,
+            58.61
+          ],
+          [
+            27.64,
+            34.92
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.093917,
+          0.093917,
+          0.093917,
+          0.084064
+        ]
+      },
+      "switch body": {
+        "lift_mm": 0.3,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            49.2,
+            19.5
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.25005
+        ]
+      },
+      "battery top": {
+        "lift_mm": 1.7,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            18.972,
+            15.427
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          13.490843
+        ]
+      }
+    },
+    "unchanged_prints": {
+      "Base.stl": "b6993fc705ba227ea41c68e387f2a7312cf110ae1bf865924b7c9e0293f550fc",
+      "Lid.stl": "9e248a4b92144b654822685da008fcd6b924f69e5611f947af5d9bb216d02e72"
+    },
+    "status": "pass"
+  },
+  "Anchor-2200": {
+    "sha256": "bebc7407aef305dfbdb0fc60730a8f126c87c594b64df7df764568786556d669",
+    "nominal_mm": {
+      "battery_guide_gap": 1.0,
+      "battery_headroom": 1.5,
+      "battery_headroom_R09": 2.1,
+      "switch_body_R09": 0.45,
+      "switch_body": 0.3,
+      "charger_board": 0.43,
+      "nearest_keeper_wire": 0.65
+    },
+    "probes": {
+      "charger": {
+        "lift_mm": 0.43,
+        "contact_count": 4,
+        "patch_centers_x_v": [
+          [
+            49.835,
+            58.9
+          ],
+          [
+            49.835,
+            52.0
+          ],
+          [
+            37.065,
+            58.9
+          ],
+          [
+            37.065,
+            52.0
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.014073,
+          0.014073,
+          0.014073,
+          0.014073
+        ]
+      },
+      "switch body": {
+        "lift_mm": 0.3,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            49.2,
+            19.5
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.25005
+        ]
+      },
+      "battery top": {
+        "lift_mm": 1.5,
+        "contact_count": 1,
+        "patch_centers_x_v": [
+          [
+            17.91,
+            29.498
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          24.883406
+        ]
+      },
+      "adapter": {
+        "lift_mm": 0.68,
+        "contact_count": 2,
+        "patch_centers_x_v": [
+          [
+            43.025,
+            36.26
+          ],
+          [
+            43.025,
+            31.76
+          ]
+        ],
+        "volumes_at_0.015_overtravel_mm3": [
+          0.39724,
+          0.400821
+        ]
+      }
+    },
+    "unchanged_prints": {
+      "Base.stl": "09537c3650d09337575254a66211d6ae485470e69658d46a570184fd02b05c27",
+      "Lid.stl": "6e0146c75ffc5ef32c22c370c1bace71ca0b4c0c93f6ae0651282aa08c1164fe"
+    },
+    "status": "pass"
+  }
+}

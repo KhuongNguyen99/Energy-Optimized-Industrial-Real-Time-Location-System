@@ -1,0 +1,634 @@
+[
+  {
+    "project": "R11-H2D-Three-lids.3mf",
+    "sha256": "844b18df8beae24c18de025e0a1d1d5554cb0d3f5cb556c67f55ab63dea0adad",
+    "estimated_minutes": 164.2,
+    "filament_g": [
+      63.487,
+      0.329
+    ],
+    "slice_warning": "",
+    "nozzles_mm": [
+      0.4,
+      0.4
+    ],
+    "filament_map": [
+      1,
+      2
+    ],
+    "white_layers": [
+      1,
+      111
+    ],
+    "black_layers": [
+      1,
+      3
+    ],
+    "parts": [
+      {
+        "name": "Tag-300",
+        "mark": "T 300",
+        "xy_mm": [
+          70.65,
+          110.6
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          74.8,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          21.18149
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 1,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-800",
+        "mark": "A 800",
+        "xy_mm": [
+          143.65,
+          106.65
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          82.7,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          24.77249
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-2200",
+        "mark": "A 2200",
+        "xy_mm": [
+          216.65,
+          108.4
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          79.2,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          30.14548
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 8,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "project": "R11-H2D-Six-lids.3mf",
+    "sha256": "a7ae0422f5ccb7492a7b315688fab13c679d6b179888e68829dffd07b4dc5b1a",
+    "estimated_minutes": 320.0,
+    "filament_g": [
+      126.762,
+      0.496
+    ],
+    "slice_warning": "",
+    "nozzles_mm": [
+      0.4,
+      0.4
+    ],
+    "filament_map": [
+      1,
+      2
+    ],
+    "white_layers": [
+      1,
+      111
+    ],
+    "black_layers": [
+      1,
+      3
+    ],
+    "parts": [
+      {
+        "name": "Tag-300",
+        "mark": "T 300",
+        "xy_mm": [
+          70.65,
+          66.6
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          74.8,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          21.18149
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 1,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-800",
+        "mark": "A 800",
+        "xy_mm": [
+          143.65,
+          62.65
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          82.7,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          24.77249
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-2200",
+        "mark": "A 2200",
+        "xy_mm": [
+          216.65,
+          64.4
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          79.2,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          30.14548
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 8,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Tag-300",
+        "mark": "T 300",
+        "xy_mm": [
+          70.65,
+          159.6
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          74.8,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          21.18149
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 1,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-800",
+        "mark": "A 800",
+        "xy_mm": [
+          143.65,
+          155.65
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          82.7,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          24.77249
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Anchor-2200",
+        "mark": "A 2200",
+        "xy_mm": [
+          216.65,
+          157.4
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          79.2,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          30.14548
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 8,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "project": "Individual\\R11-H2D-Tag-300.3mf",
+    "sha256": "cfa91617ffcfcc193f593fb682bc40fe06ae0dc970a56e84a3e6c8c814340c15",
+    "estimated_minutes": 59.2,
+    "filament_g": [
+      20.594,
+      0.213
+    ],
+    "slice_warning": "",
+    "nozzles_mm": [
+      0.4,
+      0.4
+    ],
+    "filament_map": [
+      1,
+      2
+    ],
+    "white_layers": [
+      1,
+      111
+    ],
+    "black_layers": [
+      1,
+      3
+    ],
+    "parts": [
+      {
+        "name": "Tag-300",
+        "mark": "T 300",
+        "xy_mm": [
+          143.65,
+          110.6
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          74.8,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          21.18149
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 1,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "project": "Individual\\R11-H2D-Anchor-800.3mf",
+    "sha256": "b122e911dca979273640c1c71c01a60d3b8ea725471ef9595a9809113413f974",
+    "estimated_minutes": 61.2,
+    "filament_g": [
+      22.109,
+      0.217
+    ],
+    "slice_warning": "",
+    "nozzles_mm": [
+      0.4,
+      0.4
+    ],
+    "filament_map": [
+      1,
+      2
+    ],
+    "white_layers": [
+      1,
+      111
+    ],
+    "black_layers": [
+      1,
+      3
+    ],
+    "parts": [
+      {
+        "name": "Anchor-800",
+        "mark": "A 800",
+        "xy_mm": [
+          143.65,
+          106.65
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          82.7,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          24.77249
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 9,
+            "closed_loops": 5,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 7,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.7,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "project": "Individual\\R11-H2D-Anchor-2200.3mf",
+    "sha256": "5ba9df8d86c2b894bc34e0c5024e5429bca4960cab8c202cb3a9237009f4ee4d",
+    "estimated_minutes": 59.9,
+    "filament_g": [
+      21.205,
+      0.223
+    ],
+    "slice_warning": "",
+    "nozzles_mm": [
+      0.4,
+      0.4
+    ],
+    "filament_map": [
+      1,
+      2
+    ],
+    "white_layers": [
+      1,
+      111
+    ],
+    "black_layers": [
+      1,
+      3
+    ],
+    "parts": [
+      {
+        "name": "Anchor-2200",
+        "mark": "A 2200",
+        "xy_mm": [
+          143.65,
+          108.4
+        ],
+        "max_vertex_change_mm": 2.07e-06,
+        "size_mm": [
+          62.7,
+          79.2,
+          16.6
+        ],
+        "inlay_mm3": [
+          22.00737,
+          30.14548
+        ],
+        "black_layers": [
+          {
+            "layer": 1,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 2,
+            "distinct_shapes": 10,
+            "closed_loops": 3,
+            "lowest_covered_percent": 97.9,
+            "outside_0_15_mm_margin_mm2": 0.0
+          },
+          {
+            "layer": 3,
+            "distinct_shapes": 8,
+            "closed_loops": 2,
+            "lowest_covered_percent": 97.8,
+            "outside_0_15_mm_margin_mm2": 0.0
+          }
+        ]
+      }
+    ]
+  }
+]
