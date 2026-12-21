@@ -1,0 +1,15 @@
+$ErrorActionPreference='Stop'
+$files=@('inputs/Alternating-hooks-test.step','checks/terminal_coordinates.json','source/viewer-test/test_viewer.py','Electrical/Wires.csv')
+$files += Get-ChildItem -LiteralPath 'source' -File | Where-Object Extension -ne '.json' | ForEach-Object { 'source/'+$_.Name }
+$files += Get-ChildItem -LiteralPath 'Electrical/KiCad' -Recurse -File -Filter '*.kicad_sch' | ForEach-Object { [System.IO.Path]::GetRelativePath((Get-Location).Path,$_.FullName).Replace('\','/') }
+$results=@('README.md','Preview.html','Parts.csv','Wire-guide.pdf','Wire-lengths.csv','Hook-sections.png','Hook-detail.png','Base-sections.png','Root-detail.png','checks/R05-compatible.json','Hook-deck.png','Hook-W3.png','checks/coupon-layout.json','source/plate-check.json','source/fit-check.json','checks/hook-check.json','checks/wire-check.json','checks/slice-check.json','checks/connectivity.json','checks/plugin/verified/report.json')
+foreach($f in 'CAD','Print','source/scene'){
+  $results += Get-ChildItem -LiteralPath $f -File -Recurse | ForEach-Object { [System.IO.Path]::GetRelativePath((Get-Location).Path,$_.FullName).Replace('\','/') }
+}
+$opts=@('record','.','uwb-cases-r06','--source','R06 M3 | 3.00 mm W1/W2 joint | 0.4 mm nozzle | OD 1.40 mm | CadQuery 2.6.1, Physical Engineering assembly_fit on Windows, PrusaSlicer 2.9.6, KiCad, ReportLab and Three.js. See README.md.')
+foreach ($f in $files){ $opts+=@('--input',$f) }
+foreach ($f in $results){ $opts+=@('--output',$f) }
+& $pepy -B "$env:PE_PLUGIN/scripts/exchange.py" @opts
+if ($LASTEXITCODE -ne 0) { throw 'Record failed' }
+& $pepy -B "$env:PE_PLUGIN/scripts/exchange.py" check .
+

@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "file": "Tag-300.step",
+  "sha256": "b434f94af904d264a8f539a9b7bd8531a2c6a13e479d4193bbe52303116f04fb",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 3,
+  "solid_count": 3,
+  "bounds_mm": [
+    [
+      -9.7000001,
+      -62.8000001,
+      -0.0
+    ],
+    [
+      53.0000001,
+      12.0000001,
+      30.6
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Tag-300/Base[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -62.8,
+          -0.0
+        ],
+        [
+          53.0,
+          12.0,
+          12.2000001
+        ]
+      ]
+    },
+    {
+      "name": "Tag-300/Deck[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7000001,
+          -62.8000001,
+          12.2
+        ],
+        [
+          53.0000001,
+          12.0000001,
+          17.72
+        ]
+      ]
+    },
+    {
+      "name": "Tag-300/Lid[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          -9.7,
+          -62.8,
+          13.9999999
+        ],
+        [
+          53.0,
+          12.0,
+          30.6
+        ]
+      ]
+    }
+  ]
+}

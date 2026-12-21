@@ -1,0 +1,13 @@
+{
+  "unchanged_sha256": {
+    "Wire-lengths.csv": "c7ba579b06f32c81e052f086100cca65b4aae1598eb21e9487832556dd40df46",
+    "Print/Anchor-2200/Deck.stl": "39100d34f5e768f3401b2c6a2570c97852e215c8385f6329b0361f9bd07cd6a2",
+    "Print/Anchor-800/Deck.stl": "c83a3322d4841a8bd1b5287ea3259f5cb3c695a38a7d6fc847a894524f400f59",
+    "Print/Tag-300/Deck.stl": "f7de05f74b588afa868aed2b47a1dc8032cf86bfc524d6f88eb1553228d51dd9",
+    "Print/Anchor-2200/Lid.stl": "6e0146c75ffc5ef32c22c370c1bace71ca0b4c0c93f6ae0651282aa08c1164fe",
+    "Print/Anchor-800/Lid.stl": "9e248a4b92144b654822685da008fcd6b924f69e5611f947af5d9bb216d02e72",
+    "Print/Tag-300/Lid.stl": "8f501a4cbbe49f22666f9d7e2dbd42dbebd1830e47cdb8395d6129d6c6a2eaab"
+  },
+  "compared_with": "enclosures-M3-R05",
+  "scope": "Identical deck and lid STL files and wire CSV. All five wires and all W3, W4 and W5 hook definitions identical in each layout."
+}

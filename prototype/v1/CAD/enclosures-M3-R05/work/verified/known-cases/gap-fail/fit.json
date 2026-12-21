@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "status": "fail",
+    "minimum_mm": 2.1,
+    "measured_mm": 2.0,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "settings": {
+    "translate_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 2.1
+  },
+  "pairs": [
+    {
+      "fixed": "fixed",
+      "moving": "moving/COMPOUND[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.0,
+      "closest_mm": [
+        [
+          5.0,
+          -5.0,
+          -5.0
+        ],
+        [
+          7.0,
+          -5.0,
+          -5.0
+        ]
+      ],
+      "intersections": []
+    }
+  ],
+  "inputs": {
+    "fixed": {
+      "file": "D:\\UWB development board\\enclosures-M3-R05\\checks\\plugin\\verified\\known-cases\\ten-mm-cube.step",
+      "sha256": "0bb2cd2b6bd18abf23dc6c7ec7c7f1429df4bf24f8a2dea3b379527277a9068e"
+    },
+    "moving": {
+      "file": "D:\\UWB development board\\enclosures-M3-R05\\checks\\plugin\\verified\\known-cases\\two-mm-gap.step",
+      "sha256": "47421a5deb77693820271fe5df02f32273aee498b7ce9828bfd70051c0ea4658"
+    }
+  }
+}

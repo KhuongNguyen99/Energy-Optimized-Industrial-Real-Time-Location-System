@@ -1,0 +1,12 @@
+Inventory Tag-300.step: pass, 3 solids
+Inventory Tag-300-Wired.step: pass, 47 solids
+Inventory Anchor-800.step: pass, 3 solids
+Inventory Anchor-800-Wired.step: pass, 49 solids
+Inventory Anchor-2200.step: pass, 3 solids
+Inventory Anchor-2200-Wired.step: pass, 50 solids
+Inventory 26AWG-fit.step: pass, 1 solids
+Fit Tag-300: {'status': 'pass', 'minimum_mm': 0.1, 'measured_mm': 0.2400000000000002, 'overlap_count': 0, 'pairwise_overlap_mm3': 0}
+Fit Anchor-800: {'status': 'pass', 'minimum_mm': 0.1, 'measured_mm': 0.2400000000000002, 'overlap_count': 0, 'pairwise_overlap_mm3': 0}
+D:\UWB development board\enclosures-M3-R04\checks\plugin\work\runtime\Lib\site-packages\build123d\exporters3d.py:295: UserWarning: Unknown Compound type, color not set
+  doc = _create_xde(to_export, unit)
+Fit Anchor-2200: {'status': 'pass', 'minimum_mm': 0.1, 'measured_mm': 0.23999999999999844, 'overlap_count': 0, 'pairwise_overlap_mm3': 0}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "report": "D:\\UWB development board\\enclosures-M3-R05\\source\\plate-check.json",
+  "variants": {
+    "Tag-300": {
+      "status": "ok",
+      "output": "D:\\UWB development board\\enclosures-M3-R05\\Print\\Tag-300\\Tag-300.3mf"
+    },
+    "Anchor-800": {
+      "status": "ok",
+      "output": "D:\\UWB development board\\enclosures-M3-R05\\Print\\Anchor-800\\Anchor-800.3mf"
+    },
+    "Anchor-2200": {
+      "status": "ok",
+      "output": "D:\\UWB development board\\enclosures-M3-R05\\Print\\Anchor-2200\\Anchor-2200.3mf"
+    }
+  }
+}
