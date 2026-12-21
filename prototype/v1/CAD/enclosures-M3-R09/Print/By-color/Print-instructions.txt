@@ -1,0 +1,27 @@
+UWB enclosures   /   R09   /   Six devices
+
+Use one spool per plate. Open each 3MF separately and confirm the spool
+in your slicer. Choose your own machine and material profiles. The
+embedded color is a visual reference. No extruder slots are assigned.
+
+File                             Runs    Finished parts
+Black-bases-print-twice.3mf        2     6 black bases
+White-lids-print-twice.3mf         2     6 white lids
+Blue-decks-print-once.3mf          1     4 blue anchor decks
+Red-decks-print-once.3mf           1     2 red tag decks
+
+Keep the plate layout at 100% scale. On the black and white plates,
+the Tag-300 is at lower left, Anchor-800 at lower right, and Anchor-2200
+at upper left when viewed from above with +Y up. On the blue plate the
+lower row is Anchor-800 and the upper row is Anchor-2200. Keep each
+variant together when you remove the parts. The red plate is Tag-300.
+
+Each set needs a white lid and black base for that variant, plus a red
+deck for Tag-300 or a blue deck for Anchor-800 and Anchor-2200. Make two
+of each variant. Filament-plan.png shows the assembled orientation.
+
+Slicing check used a 180 x 180 mm bed, 0.4 mm nozzle, 0.15 mm layers,
+0.45 mm nominal extrusion width, 4 perimeters, 6 top and bottom layers,
+25% infill and supports off. Lids print exterior down. Leave the hooks
+facing up on bases and decks. Check bed margins for any added brim or skirt.
+Test fit after cooling. All dimensions are unchanged from R08.

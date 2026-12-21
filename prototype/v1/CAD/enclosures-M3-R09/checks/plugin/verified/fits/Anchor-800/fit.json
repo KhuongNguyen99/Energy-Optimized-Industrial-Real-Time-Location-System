@@ -1,0 +1,367 @@
+{
+  "summary": {
+    "status": "pass",
+    "minimum_mm": 0.1,
+    "measured_mm": 0.2400000000000002,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "settings": {
+    "translate_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 0.1
+  },
+  "pairs": [
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/W4[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.2400000000000002,
+      "closest_mm": [
+        [
+          9.65,
+          -19.5,
+          13.66
+        ],
+        [
+          9.65,
+          -19.5,
+          13.9
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/W1[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.2600000000000007,
+      "closest_mm": [
+        [
+          11.08,
+          -39.83,
+          7.31
+        ],
+        [
+          11.08,
+          -39.83,
+          7.57
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/W2[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.2600000000000007,
+      "closest_mm": [
+        [
+          11.08,
+          -41.83,
+          7.31
+        ],
+        [
+          11.08,
+          -41.83,
+          7.57
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/W3[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.26000000000000156,
+      "closest_mm": [
+        [
+          40.6,
+          -29.05,
+          9.44
+        ],
+        [
+          40.6,
+          -29.05,
+          9.7
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/W5[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.2665237821749377,
+      "closest_mm": [
+        [
+          12.7466707,
+          -44.593951,
+          15.387247
+        ],
+        [
+          12.612174,
+          -44.6833573,
+          15.1752279
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/W3[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 1.700000000000001,
+      "closest_mm": [
+        [
+          16.3,
+          -32.45,
+          12.8
+        ],
+        [
+          16.3,
+          -32.45,
+          11.1
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/W4[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.75,
+      "closest_mm": [
+        [
+          40.4115277,
+          -22.95,
+          11.6523958
+        ],
+        [
+          40.4115277,
+          -20.2,
+          11.6523958
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/W1[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 3.830000000000002,
+      "closest_mm": [
+        [
+          0.45,
+          -26.05,
+          12.8
+        ],
+        [
+          0.45,
+          -26.05,
+          8.97
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/W2[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 3.830000000000002,
+      "closest_mm": [
+        [
+          0.45,
+          -24.05,
+          12.8
+        ],
+        [
+          0.45,
+          -24.05,
+          8.97
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/W5[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 4.215024203363911,
+      "closest_mm": [
+        [
+          10.9586772,
+          -41.1774414,
+          11.198715
+        ],
+        [
+          11.5209971,
+          -43.8066547,
+          14.4448608
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/W4[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 4.590591463338699,
+      "closest_mm": [
+        [
+          5.2264591,
+          -48.027763,
+          18.98
+        ],
+        [
+          6.7036514,
+          -45.918787,
+          15.1795193
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/W5[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 6.844994918674306,
+      "closest_mm": [
+        [
+          5.6558578,
+          -48.4078788,
+          18.98
+        ],
+        [
+          10.4796046,
+          -44.0681758,
+          16.8
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/W2[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 7.548330176596845,
+      "closest_mm": [
+        [
+          -7.9,
+          -23.15,
+          14.6
+        ],
+        [
+          -3.9141401,
+          -25.8947538,
+          8.8071996
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/W3[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 7.603453162872775,
+      "closest_mm": [
+        [
+          51.2,
+          -22.0,
+          14.6
+        ],
+        [
+          44.45,
+          -22.0,
+          11.1
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/W1[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 8.953399694943764,
+      "closest_mm": [
+        [
+          -7.9,
+          -23.15,
+          14.6
+        ],
+        [
+          -2.332565,
+          -26.9838624,
+          8.7290093
+        ]
+      ],
+      "intersections": []
+    }
+  ],
+  "inputs": {
+    "fixed": {
+      "file": "D:\\UWB development board\\enclosures-M3-R09\\checks\\plugin\\verified\\inputs\\Anchor-800.step",
+      "sha256": "b9481d9909a102e7d2d72fba81b2877f56ea281145f8b745f4ee0ae41d930fcd"
+    },
+    "moving": {
+      "file": "D:\\UWB development board\\enclosures-M3-R09\\checks\\plugin\\verified\\inputs\\Anchor-800-W1-W5.step",
+      "sha256": "525ec9a1debedabbee451562f8e42375335692002717c84b81fcd3ffd607db60"
+    }
+  }
+}
