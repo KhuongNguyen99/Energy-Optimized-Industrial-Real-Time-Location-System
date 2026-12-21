@@ -10,6 +10,8 @@
 | Bench host | [Collector and offline tests](host/README.md) |
 | Capacity | [Assumptions](analysis/README.md) · [Published scenarios](analysis/Results.md) |
 
-From this directory in WSL, run `bash host/test_all.sh`. This exercises the portable C code, radio interface, Python decoder, loopback and capacity tests. It uses the [vendor headers](../../../v1/firmware/DWM3001C-starter-firmware/Shared/dwt_uwb_driver/Inc/) from the v1 checkout.
+On a new clone, follow the [driver setup instructions](../../../v1/firmware/README.md#prepare-a-new-copy) first. Both prototypes use the same [vendor headers](https://github.com/Uberi/DWM3001C-starter-firmware/tree/02c341b4f58dd8410239b5278b40aece675a3650/Shared/dwt_uwb_driver/Inc).
+
+From this directory in WSL, run `bash host/test_all.sh`. This exercises the portable C code, radio interface, Python decoder, loopback and capacity tests.
 
 Use the [hardware verification record](../../hardware/UWB-Anchor-R4/Verification.md) for physical checks. The [full local check script](../../hardware/UWB-Anchor-R4/reports/software/run-local-checks.sh) also regenerates model results and the slot plan and expects the ESP32 cross-toolchain.
