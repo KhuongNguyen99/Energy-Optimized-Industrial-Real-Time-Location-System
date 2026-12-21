@@ -1,0 +1,13 @@
+{
+  "pads_verified": 48,
+  "reference": "Qorvo DWM3001C.IntLib posted 2023-03-09",
+  "coordinate_transform_mm": [
+    -9.565,
+    13.55
+  ],
+  "position_tolerance_mm": 1e-06,
+  "pad_size_rotation": "exact",
+  "rule_areas": 1,
+  "kicad_version": "10.0.9",
+  "fabrication_status": "feasibility; solder stencil and antenna integration require review"
+}

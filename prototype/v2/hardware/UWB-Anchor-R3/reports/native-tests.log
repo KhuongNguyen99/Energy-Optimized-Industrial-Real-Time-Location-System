@@ -1,0 +1,41 @@
+test_C_integration (__main__.System) ... ok
+test_brackets (__main__.System) ... ok
+test_format (__main__.System) ... ok
+test_reject (__main__.System) ... ok
+test_schedule (__main__.System) ... ok
+test_seq (__main__.System) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.083s
+
+OK
+PASS host loopback, 808 valid datagrams, 20208 records, 2.497 s send window, byte-identical capture, 1 invalid datagram rejected
+Synthetic C-to-Python path only. Does not test the radio, ESP32 or physical Ethernet.
+PASS logical 400 blinks/s + 10 references/s, 1000 identities, 4100 records, 200 ms pause
+PASS logical 2000 blinks/s + 10 references/s, 5000 identities, 20100 records, 200 ms pause
+PASS concurrent SPSC 100000 records, 5000 identities, exact ordering
+PASS wire, bench parsing, invalid frames, queue overflow/recovery, sequence wrap and send loss
+Context bytes 41024, record RAM bytes 40, maximum UDP payload 1192
+PASS logical 400 blinks/s + 10 references/s, 1000 identities, 4100 records, 200 ms pause
+PASS logical 2000 blinks/s + 10 references/s, 5000 identities, 20100 records, 200 ms pause
+PASS concurrent SPSC 100000 records, 5000 identities, exact ordering
+PASS wire, bench parsing, invalid frames, queue overflow/recovery, sequence wrap and send loss
+Context bytes 41024, record RAM bytes 40, maximum UDP payload 1192
+QM33120 adapter mock tests passed
+test_against_pairwise_oracle (test_capacity.CapacityTests) ... ok
+test_airtime_independent_sum (test_capacity.CapacityTests) ... ok
+test_coding_block_boundary (test_capacity.CapacityTests) ... ok
+test_coincident_start_is_material (test_capacity.CapacityTests) ... ok
+test_diversity_formula (test_capacity.CapacityTests) ... ok
+test_overlap_nested_and_touching (test_capacity.CapacityTests) ... ok
+test_published_metrics_follow_generated_scenarios (test_capacity.CapacityTests) ... ok
+test_random_phase_matches_aloha_approximation (test_capacity.CapacityTests) ... ok
+test_reproducible_and_bounded (test_capacity.CapacityTests) ... ok
+test_transport_contract_matches_firmware (test_capacity.CapacityTests) ... ok
+test_transport_includes_reference_records (test_capacity.CapacityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.172s
+
+OK
+Passed the portable software and capacity checks

@@ -1,0 +1,326 @@
+{
+  "headers": [
+    "Designators",
+    "Quantity per PCB",
+    "Value",
+    "Package / footprint",
+    "Manufacturer",
+    "Manufacturer part number",
+    "DNP",
+    "Notes"
+  ],
+  "rows": [
+    [
+      "U1",
+      1,
+      "DWM3001C",
+      "Wearable:DWM3001C_Verified",
+      "Qorvo",
+      "DWM3001C",
+      "NO",
+      "DWM3001C; module overhang requires dielectric support and panel/reflow review."
+    ],
+    [
+      "U2",
+      1,
+      "BQ25170DSGR",
+      "Wearable:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias",
+      "Texas Instruments",
+      "BQ25170DSGR",
+      "NO",
+      "BQ25170DSGR; exposed pad plus 2 thermal holes; filled, capped, flat via-in-pad required."
+    ],
+    [
+      "U3",
+      1,
+      "TPS78330DDCR",
+      "Wearable:TI_DDC0005A_TSOT-23-5",
+      "Texas Instruments",
+      "TPS78330DDCR",
+      "NO",
+      "TPS78330DDCR"
+    ],
+    [
+      "U4",
+      1,
+      "LPS22DFTR",
+      "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y",
+      "STMicroelectronics",
+      "LPS22DFTR",
+      "NO",
+      "LPS22DFTR"
+    ],
+    [
+      "U5",
+      1,
+      "ST25DV04KC",
+      "Package_SO:TSSOP-8_4.4x3mm_P0.65mm",
+      "STMicroelectronics",
+      "ST25DV04KC-IE6T3",
+      "NO",
+      "ST25DV04KC-IE6T3"
+    ],
+    [
+      "U6",
+      1,
+      "TPS22919DCKR",
+      "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "Texas Instruments",
+      "TPS22919DCKR",
+      "NO",
+      "TPS22919DCKR"
+    ],
+    [
+      "SW1",
+      1,
+      "B3U-1000P",
+      "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "Omron",
+      "B3U-1000P",
+      "NO",
+      "B3U-1000P"
+    ],
+    [
+      "C1, C7, C8, C10, C12",
+      5,
+      "100n",
+      "Capacitor_SMD:C_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "100nF 10V X7R 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "C2, C6",
+      2,
+      "10u",
+      "Capacitor_SMD:C_0805_2012Metric",
+      "TDK",
+      "C2012X7R1A106K125AC",
+      "NO",
+      "C2012X7R1A106K125AC 10uF 10V X7R 0805 10%"
+    ],
+    [
+      "C3, C4",
+      2,
+      "4.7u",
+      "Capacitor_SMD:C_0603_1608Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "4.7uF 10V X7R 0603; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "C5",
+      1,
+      "1u",
+      "Capacitor_SMD:C_0603_1608Metric",
+      "TDK",
+      "C1608X7R1C105K080AC",
+      "NO",
+      "C1608X7R1C105K080AC 1uF 16V X7R 0603 10%"
+    ],
+    [
+      "C9",
+      1,
+      "1u",
+      "Capacitor_SMD:C_0603_1608Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "1uF 10V X7R 0603; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "C11",
+      1,
+      "100p",
+      "Capacitor_SMD:C_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "100pF C0G 25V 5% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "R1",
+      1,
+      "5.00k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "Vishay",
+      "PNM0402E5001BST1",
+      "NO",
+      "PNM0402E5001BST1 5.00k 0.1% 0402 25ppm/K"
+    ],
+    [
+      "R2",
+      1,
+      "27k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "27k 1% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "R3, R6, R7, R8, R9",
+      5,
+      "10k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "10k 1% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "R4",
+      1,
+      "68k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "68k 0.1% 0402 thin film 25ppm/K or better; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "R5",
+      1,
+      "33k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "33k 0.1% 0402 thin film 25ppm/K or better; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "R10, R11, R15",
+      3,
+      "100k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "100k 1% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "D1",
+      1,
+      "GREEN",
+      "LED_SMD:LED_0603_1608Metric",
+      "Lite-On",
+      "LTST-C190KGKT",
+      "NO",
+      "LTST-C190KGKT"
+    ],
+    [
+      "R12, R13",
+      2,
+      "1.8k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "1.8k 1% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "D2",
+      1,
+      "RED",
+      "LED_SMD:LED_0603_1608Metric",
+      "Lite-On",
+      "LTST-C190KRKT",
+      "NO",
+      "LTST-C190KRKT"
+    ],
+    [
+      "D3",
+      1,
+      "AMBER",
+      "LED_SMD:LED_0603_1608Metric",
+      "Lite-On",
+      "LTST-C190KSKT",
+      "NO",
+      "LTST-C190KSKT"
+    ],
+    [
+      "R14",
+      1,
+      "2.2k",
+      "Resistor_SMD:R_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "2.2k 1% 0402; manufacturer and exact MPN require customer approval before purchase/build."
+    ],
+    [
+      "C13",
+      1,
+      "33p tune",
+      "Capacitor_SMD:C_0402_1005Metric",
+      "TBD",
+      "TBD - supplier proposal",
+      "NO",
+      "33pF C0G 50V 1% 0402 provisional, tune on assembly; manufacturer and exact MPN require customer approval before purchase/build.; fit 33 pF for quotation, final tuning value not released."
+    ],
+    [
+      "U7",
+      1,
+      "TPS22917DBVR",
+      "Package_TO_SOT_SMD:SOT-23-6",
+      "Texas Instruments",
+      "TPS22917DBVR",
+      "NO",
+      "TPS22917DBVR"
+    ]
+  ],
+  "excluded": [
+    [
+      "J5",
+      0,
+      "SWD POGO",
+      "Wearable:Pogo5",
+      "N/A",
+      "N/A",
+      "YES - no fitted part",
+      "Bare PCB lands / pogo targets only. No connector or external wiring included."
+    ],
+    [
+      "J1",
+      0,
+      "QI 5V",
+      "Wearable:WirePair",
+      "N/A",
+      "N/A",
+      "YES - no fitted part",
+      "Bare PCB lands / pogo targets only. No connector or external wiring included."
+    ],
+    [
+      "J2",
+      0,
+      "CELL 1S",
+      "Wearable:WirePair",
+      "N/A",
+      "N/A",
+      "YES - no fitted part",
+      "Bare PCB lands / pogo targets only. No connector or external wiring included."
+    ],
+    [
+      "J3",
+      0,
+      "PACK NTC",
+      "Wearable:WirePair",
+      "N/A",
+      "N/A",
+      "YES - no fitted part",
+      "Bare PCB lands / pogo targets only. No connector or external wiring included."
+    ],
+    [
+      "J4",
+      0,
+      "NFC LOOP",
+      "Wearable:WirePair",
+      "N/A",
+      "N/A",
+      "YES - no fitted part",
+      "Bare PCB lands / pogo targets only. No connector or external wiring included."
+    ]
+  ]
+}

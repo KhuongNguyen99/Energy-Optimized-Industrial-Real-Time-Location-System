@@ -1,0 +1,12 @@
+Line,Quantity per PCB,Reference designators,Manufacturer,Manufacturer part number,Description,Package,Type,Side,Assembly note
+1,3,"R1, R2, R3",Yageo,RC0805FR-0733RL,33R,0805 (2012 metric),Surface mount,Top,
+2,1,R4,Yageo,RC0805FR-0710KL,10k,0805 (2012 metric),Surface mount,Top,
+3,2,"R5, R7",Yageo,RC0805FR-07100KL,100k,0805 (2012 metric),Surface mount,Top,
+4,2,"C1, C3",TDK,C2012X7R1A106K125AC,10uF 10V X7R,0805 (2012 metric),Surface mount,Top,
+5,3,"C2, C4, C5",Yageo,CC0805KRX7R9BB104,100nF 50V X7R,0805 (2012 metric),Surface mount,Top,
+6,1,R6,Yageo,RC0805FR-071KL,1k,0805 (2012 metric),Surface mount,Top,
+7,1,D1,Lite-On,LTST-C170KGKT,GREEN POWER,0805 (2012 metric),Surface mount,Top,D1 cathode = pad 1 = GND
+8,2,"SW1, SW2",Omron,B3F-1000,"Tactile switch, MCU and radio reset",THT 6x6 mm tactile switch,Through hole,Top,
+9,3,"M1_EXT1, M1_EXT2, M2_DIGH",Samtec,SSQ-110-01-G-S,"1x10 female socket, 2.54 mm pitch, 2.64 mm short solder tail","1x10, straight THT",Through hole,Top,Aliases identify subsets of M1/M2 CAD pads; see anchor_map.pdf and anchor_pins.csv. Fit female sockets only.
+10,2,"M2_POWER, M2_DIGLO",Samtec,SSQ-108-01-G-S,"1x8 female socket, 2.54 mm pitch, 2.64 mm short solder tail","1x8, straight THT",Through hole,Top,Aliases identify subsets of M1/M2 CAD pads; see anchor_map.pdf and anchor_pins.csv. Fit female sockets only.
+11,1,M2_ANALOG,Samtec,SSQ-106-01-G-S,"1x6 female socket, 2.54 mm pitch, 2.64 mm short solder tail","1x6, straight THT",Through hole,Top,Aliases identify subsets of M1/M2 CAD pads; see anchor_map.pdf and anchor_pins.csv. Fit female sockets only.

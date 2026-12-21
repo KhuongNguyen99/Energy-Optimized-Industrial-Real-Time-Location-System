@@ -1,0 +1,745 @@
+' Stream Module1
+Attribute VB_Name = "Module1"
+Sub Calculate()
+  'declaration of input variables
+  Dim FW As String
+  Dim RefreshRate As Long
+  Dim RefreshRateSM As Long
+  Dim RF_profile As String
+  Dim Sleep_mode As String
+  Dim ACC As Boolean
+  Dim GYRO As Boolean
+  Dim MAG As Boolean
+  Dim BARO As Boolean
+  Dim Platform As String
+  Dim FW_VER As String
+  Dim CUSTOM_BATT As Boolean
+  Dim Battery_capacity As Integer
+  Dim Custom_batt_capacity As Integer
+  Dim Payload As String
+  'declaration of working variables
+  Dim Current_data As Double
+  Dim Current_pream As Double
+  Dim Current_TX As Double
+  Dim Current_sleep As Double
+  Dim Current_delay As Double
+  Dim Current_Wakeup As Double
+  Dim Duration_TX As Double
+  Dim Duration_delay As Double
+  Dim Duration_Wakeup As Double
+  Dim Avg_current_STD As Double
+  Dim Avg_current_sleep As Double
+  Dim Payload_length As Integer
+  'declaration of output variables
+  Dim BatteryLife As Double
+  Dim BatteryLife_cell As Range
+  Dim Avg_current As Double
+  Dim Avg_current_cell As Range
+  Dim TotalNumberOfBlinks As Long
+  Dim TotalNumberOfBlinks_cell As Range
+  'assign output variables to the output cells
+  Set BatteryLife_cell = Range("F6")
+  Set Avg_current_cell = Range("F17")
+  Set TotalNumberOfBlinks_cell = Range("H6")
+  'assign input variables to the input cells
+  If IsNumeric(Range("D9").Value) Then
+    RefreshRate = CLng(Range("D9").Value)
+  Else
+    MsgBox "Bad Setting (Refresh Rate)"
+    Exit Sub
+  End If
+  If IsNumeric(Range("D11").Value) Then
+    RefreshRateSM = Range("D11").Value
+  Else
+    MsgBox "Bad Setting (Refresh Rate in Sleep Mode)"
+    Exit Sub
+  End If
+  RF_profile = Range("D8").Value
+  Sleep_mode = Range("D10").Value
+  If IsNumeric(Range("D12").Value) Then
+    Mot_nomot_ratio = CDbl(Range("D12").Value)
+  Else
+    MsgBox "Bad Setting (Motion/no motion ratio)"
+    Exit Sub
+  End If
+  FW = Range("D6").Value
+  ACC = Range("D14").Value
+  GYRO = Range("D15").Value
+  MAG = Range("D16").Value
+  BARO = Range("D17").Value
+  Platform = Range("D5").Value
+  FW_VER = Range("D6").Value
+  CUSTOM_BATT = Range("D18").Value
+  Payload = Range("D13").Value
+  If Platform <> "Tag IMU" And Platform <> "Tag Leonardo iMU" Then
+    GYRO = False
+    MAG = False
+    BARO = False
+  End If
+  If Payload = "quaternion" Then
+    Payload_length = 5
+    If BARO Then
+     Payload_length = Payload_length + 4
+    End If
+    ACC = False
+    GYRO = False
+    MAG = False
+    BARO = False
+  ElseIf Payload = "RAW_data" Then
+    Payload_length = 2
+    If ACC Then
+     Payload_length = Payload_length + 6
+    End If
+    If GYRO Then
+     Payload_length = Payload_length + 6
+    End If
+    If MAG Then
+     Payload_length = Payload_length + 6
+    End If
+    If BARO Then
+     Payload_length = Payload_length + 4
+    End If
+  Else
+    Payload_length = 0
+    ACC = False
+    GYRO = False
+    MAG = False
+    BARO = False
+  End If
+  '-------------------------------------------------------------------------------
+  ' Set capacity of battery according to tag type
+  If CUSTOM_BATT Then
+    If IsNumeric(Range("D19").Value) Then
+      Battery_capacity = Range("D19").Value
+    Else
+      MsgBox "Bad setting (Battery capacity)"
+    End If
+  Else
+    Select Case Platform
+      Case "Tag IMU"
+        Battery_capacity = 560
+      Case "Piccolino Tag (CR2450)"
+        Battery_capacity = 600
+      Case "Piccolino Tag (CR2477)"
+        Battery_capacity = 1000
+      Case "Tag Leonardo Asset"
+        Battery_capacity = 1000
+      Case "Tag Leonardo iMU"
+        Battery_capacity = 300
+      Case "Tag Leonardo Personal"
+        Battery_capacity = 300
+      Case Else
+        Current_sleep = 0
+        MsgBox "Select platfotm"
+        Exit Sub
+    End Select
+  End If
+    ' End of Set capacity of battery according to tag type
+    '-------------------------------------------------------------------------------
+    '-------------------------------------------------------------------------------
+    ' calculate Duration of TX
+    If RF_profile = "RF4" Then
+        Duration_data = 0.08 + Payload_length * 0.008
+        Duration_pream = 0.352 'ms
+        Duration_TX = Duration_data + Duration_pream
+    ElseIf RF_profile = "RF5" Then
+        Duration_data = 0.013 + Payload_length * 0.0013
+        Duration_pream = 0.162 'ms
+        Duration_TX = Duration_data + Duration_pream
+    Else
+      MsgBox "Bad setting (RF profile)"
+    End If
+    ' end ofcalculate Duration of TX
+    '-------------------------------------------------------------------------------
+    '-------------------------------------------------------------------------------
+    ' calculate current consumption during TX and Duration of TX
+    If Platform Like "*Leonardo*" Then
+        If RF_profile = "RF4" Then
+          Current_data = 65 'mA
+          Current_pream = 103 'mA
+          Current_TX = ((Duration_data * Current_data) + (Duration_pream * Current_pream)) / Duration_TX
+        ElseIf RF_profile = "RF5" Then
+          Duration_data = 0.086 'ms
+          Duration_pream = 0.086 'ms
+          Duration_TX = Duration_data + Duration_pream
+          Current_data = 65 'mA
+          Current_pream = 110 'mA
+          Current_TX = ((Duration_data * Current_data) + (Duration_pream * Current_pream)) / Duration_TX
+        End If
+    Else
+        If RF_profile = "RF4" Then
+          Current_data = 70 'mA
+          Current_pream = 117 'mA
+          Current_TX = ((Duration_data * Current_data) + (Duration_pream * Current_pream)) / Duration_TX
+        ElseIf RF_profile = "RF5" Then
+          Current_data = 70 'mA
+          Current_pream = 117 'mA
+          Current_TX = ((Duration_data * Current_data) + (Duration_pream * Current_pream)) / Duration_TX
+        End If
+    End If
+    ' end of calculate current consumption during TX and Duration of TX
+    '-------------------------------------------------------------------------------
+  '-------------------------------------------------------------------------------
+  ' set/calculate current consumption during sleep and delay
+  Select Case Platform
+    Case "Tag IMU"
+      Select Case RefreshRate
+        Case 10 To 15
+          Current_sleep = 0.15686
+          Current_delay = 0.15686
+        Case 16 To 31
+          Current_sleep = 0.0867
+          Current_delay = 0.0867
+        Case 32 To 63
+          Current_sleep = 0.0509
+          Current_delay = 0.0509
+        Case 64 To 127
+          Current_sleep = 0.0333
+          Current_delay = 0.0333
+        Case 128 To 60000
+          Current_sleep = 0.0148
+          Current_delay = 0.0148
+        Case Else
+          Current_sleep = 0
+          Current_delay = 0
+          MsgBox "Bad settings (Refresh rate)"
+      End Select
+      If Sleep_mode = "Disabled" Then
+        Current_delay = 0.01415
+      End If
+      If ACC = True Then
+        If GYRO = True Then
+          Current_delay = Current_delay + 3.026
+        Else
+          Current_delay = Current_delay + 0.42
+        End If
+      ElseIf GYRO = True Then
+        Current_delay = Current_delay + 2.818
+      End If
+      If MAG = True Then
+        Current_delay = Current_delay + 0.28
+      End If
+      If BARO = True Then
+        Select Case RefreshRate
+          Case 10 To 250
+            Current_delay = Current_delay + 0.304
+          Case 251 To 500
+            Current_delay = Current_delay + 0.152
+          Case 501 To 1000
+            Current_delay = Current_delay + 0.076
+          Case Else
+            Current_delay = Current_delay + 0.038
+         End Select
+       End If
+    Case "Piccolino Tag (CR2450)", "Piccolino Tag (CR2477)"
+      Select Case RefreshRate
+        Case 50 To 159
+          Current_sleep = 0.01621
+          Current_delay = 0.01621
+        Case 160 To 60000
+          Current_sleep = 0.00719
+          Current_delay = 0.00719
+        Case Else
+          Current_sleep = 0
+          MsgBox "Bad settings (Refresh rate)"
+      End Select
+      If Sleep_mode = "Disabled" Then
+        Current_delay = 0.00311
+      End If
+    Case "Tag Leonardo Asset"
+          Select Case RefreshRate
+        Case 50 To 79
+          Current_sleep = 0.00961
+          Current_delay = 0.00961
+        Case 80 To 60000
+          Current_sleep = 0.00629
+          Current_delay = 0.00629
+        Case Else
+          Current_sleep = 0
+          MsgBox "Bad settings (Refresh rate)"
+      End Select
+      If Sleep_mode = "Disabled" Then
+        Current_delay = 0.00387
+      End If
+    Case "Tag Leonardo iMU"
+      Select Case RefreshRate
+        Case 10 To 20
+          Current_sleep = 0.0531
+          Current_delay = 0.0531
+        Case 21 To 39
+          Current_sleep = 0.0453
+          Current_delay = 0.0453
+        Case 40 To 79
+          Current_sleep = 0.03878
+          Current_delay = 0.03878
+        Case 80 To 60000
+          Current_sleep = 0.03711
+          Current_delay = 0.03711
+        Case Else
+          Current_sleep = 0
+          Current_delay = 0
+          MsgBox "Bad settings (Refresh rate)"
+      End Select
+      If Sleep_mode = "Disabled" Then
+        Current_delay = 0.03242
+      End If
+      If ACC = True Then
+        If GYRO = True Then
+          Current_delay = Current_delay + 3.026
+        Else
+          Current_delay = Current_delay + 0.42
+        End If
+      ElseIf GYRO = True Then
+        Current_delay = Current_delay + 2.818
+      End If
+      If MAG = True Then
+        Current_delay = Current_delay + 0.28
+      End If
+      If BARO = True Then
+        Select Case RefreshRate
+          Case 10 To 250
+            Current_delay = Current_delay + 0.304
+          Case 251 To 500
+            Current_delay = Current_delay + 0.152
+          Case 501 To 1000
+            Current_delay = Current_delay + 0.076
+          Case Else
+            Current_delay = Current_delay + 0.038
+        End Select
+      End If
+    Case "Tag Leonardo Personal"
+      Select Case RefreshRate
+        Case 10 To 20
+          Current_sleep = 0.0431
+          Current_delay = 0.0431
+        Case 21 To 39
+          Current_sleep = 0.0353
+          Current_delay = 0.0353
+        Case 40 To 79
+          Current_sleep = 0.02878
+          Current_delay = 0.02878
+        Case 80 To 60000
+          Current_sleep = 0.02711
+          Current_delay = 0.02711
+        Case Else
+          Current_sleep = 0
+          Current_delay = 0
+          MsgBox "Bad settings (Refresh rate)"
+      End Select
+      If Sleep_mode = "Disabled" Then
+        Current_delay = 0.02242
+      End If
+    Case Else
+      Current_sleep = 0
+      Current_delay = 0
+      MsgBox "Select platfotm"
+      Exit Sub
+    End Select
+    If RefreshRateSM = 0 Then
+      RefreshRateSM = 1000000000
+    End If
+    'end of
+    '-------------------------------------------------------------------------------
+    '-------------------------------------------------------------------------------
+    'set duration and curent consumption of the tag during wakeup of DW1000
+    Current_Wakeup = 13.8 'mA
+    If FW = "3.119 to 3.124" Then
+      Duration_Wakeup = 5.4 'ms
+    Else
+      Duration_Wakeup = 1.6 'ms
+    End If
+    '-------------------------------------------------------------------------------
+    'calculate the duration of the Sleep (no motion) and Delay (waiting between two blinks)
+    Duration_delay = RefreshRate - (Duration_TX + Duration_Wakeup)
+    Duration_sleep = RefreshRateSM - (Duration_TX + Duration_Wakeup)
+    '-------------------------------------------------------------------------------
+    'calculate average current consumption of the tag
+    Avg_current_STD = ((Current_Wakeup * Duration_Wakeup) + (Current_TX * Duration_TX) + (Current_delay * Duration_delay)) / RefreshRate
+    Avg_current_SM = ((Current_Wakeup * Duration_Wakeup) + (Current_TX * Duration_TX) + (Current_sleep * Duration_sleep)) / RefreshRateSM
+    If Sleep_mode = "Disabled" Then
+      Avg_current = Avg_current_STD
+      Avg_RefreshRate = RefreshRate
+    Else
+      Avg_current = (Avg_current_STD * Mot_nomot_ratio) + (Avg_current_SM * (1 - Mot_nomot_ratio))
+      Avg_RefreshRate = (RefreshRate * Mot_nomot_ratio) + (RefreshRateSM * (1 - Mot_nomot_ratio))
+    End If
+    Avg_current_cell.Value = Avg_current
+    '-------------------------------------------------------------------------------
+    'calculate battery life time
+    BatteryLife = Battery_capacity / Avg_current
+    BatteryLife_cell.Value = BatteryLife / 24
+    '-------------------------------------------------------------------------------
+    'calculate total number of blinks that the tag send during battery life time
+    If Sleep_mode = "Disabled" Then
+      TotalNumberOfBlinks = (BatteryLife * 3600 * 1000) / Avg_RefreshRate
+    Else
+      TotalNumberOfBlinks = ((BatteryLife * 3600 * 1000 * Mot_nomot_ratio) / RefreshRate) + ((BatteryLife * 3600 * 1000 * (1 - Mot_nomot_ratio)) / RefreshRateSM)
+    End If
+    TotalNumberOfBlinks_cell.Value = TotalNumberOfBlinks
+End Sub
+' Stream ThisWorkbook
+Attribute VB_Name = "ThisWorkbook"
+Attribute VB_Base = "0{00020819-0000-0000-C000-000000000046}"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = True
+Attribute VB_TemplateDerived = False
+Attribute VB_Customizable = True
+Private Sub Workbook_Open()
+  Battery_life_calc.TagType_combo.Value = "Tag Leonardo Asset"
+  Battery_life_calc.Channel_input_box.Value = 5
+  Battery_life_calc.ComboBox_RF = "RF5"
+  Battery_life_calc.RR_input_box.Value = 1000
+  Battery_life_calc.Sleep_mode_combo.Value = "Immediate sleep"
+  Battery_life_calc.RRSM_input_box.Value = 0
+  Battery_life_calc.Mot_NoMot_Ratio_input_box.Value = 0.5
+  Battery_life_calc.Payload_combo.Value = "none"
+  Battery_life_calc.ACC_check.Value = False
+  Battery_life_calc.GYRO_check.Value = False
+  Battery_life_calc.MAG_check.Value = False
+  Battery_life_calc.BARO_check.Value = False
+  Battery_life_calc.Custom_batt_check.Value = False
+  Module1.Calculate
+End Sub
+' Stream Battery_life_calc
+Attribute VB_Name = "Battery_life_calc"
+Attribute VB_Base = "0{00020820-0000-0000-C000-000000000046}"
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = False
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = True
+Attribute VB_TemplateDerived = False
+Attribute VB_Customizable = True
+Attribute VB_Control = "Batt_cap_input_box, 40, 9, MSForms, TextBox"
+Attribute VB_Control = "ComboBox_RF, 14, 10, MSForms, ComboBox"
+Attribute VB_Control = "Sleep_mode_combo, 16, 11, MSForms, ComboBox"
+Attribute VB_Control = "TagType_combo, 17, 12, MSForms, ComboBox"
+Attribute VB_Control = "Payload_combo, 18, 13, MSForms, ComboBox"
+Attribute VB_Control = "ACC_check, 19, 14, MSForms, CheckBox"
+Attribute VB_Control = "GYRO_check, 21, 15, MSForms, CheckBox"
+Attribute VB_Control = "MAG_check, 22, 16, MSForms, CheckBox"
+Attribute VB_Control = "BARO_check, 23, 17, MSForms, CheckBox"
+Attribute VB_Control = "ComboBox_FW, 24, 18, MSForms, ComboBox"
+Attribute VB_Control = "Custom_batt_check, 25, 19, MSForms, CheckBox"
+Attribute VB_Control = "Mot_NoMot_Ratio_input_box, 36, 20, MSForms, TextBox"
+Attribute VB_Control = "RRSM_input_box, 37, 21, MSForms, TextBox"
+Attribute VB_Control = "RR_input_box, 38, 22, MSForms, TextBox"
+Attribute VB_Control = "Channel_input_box, 39, 23, MSForms, TextBox"
+Private Sub ComboBox_FW_Change()
+End Sub
+Private Sub ComboBox_RF_Change()
+End Sub
+Private Sub RF_profile_combo_Change()
+End Sub
+'set battery capacity and sensors options according to selected platform
+Private Sub TagType_combo_Change()
+  Dim Platform As String
+  Dim Battery_capacity As Integer
+  Dim Battery_capacity_cell As Range
+  Set Battery_capacity_cell = Range("D19")
+  If Custom_batt_check.Value Then
+    Battery_capacity_cell.Value = "enter battery capacity"
+  Else
+    Platform = Range("D5").Value
+    Select Case Platform
+      Case "Li-Ion t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ag"
+        Battery_capacity = 550
+      Case "Tag IMU"
+        Battery_capacity = 560
+      Case "Piccolino Tag (CR2450)"
+        Battery_capacity = 600
+      Case "Piccolino Tag (CR2477)"
+        Battery_capacity = 1000
+      Case "Tag Leonardo Asset"
+        Battery_capacity = 1000
+      Case "Tag Leonardo iMU"
+        Battery_capacity = 300
+      Case "Tag Leonardo Personal"
+        Battery_capacity = 300
+      Case Else
+        Current_sleep = 0
+        MsgBox "Select platfotm"
+      End Select
+    Battery_capacity_cell.Value = Battery_capacity
+  End If
+  If Payload_combo.Value = "none" Then
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    BARO_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    BARO_check.Value = False
+  ElseIf Payload_combo.Value = "quaternion" Then
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    If Platform = "Tag IMU" Or Platform = "Tag Leonardo iMU" Then
+      BARO_check.Enabled = True
+    Else
+      BARO_check.Enabled = False
+    End If
+  ElseIf Payload_combo.Value = "RAW_data" Then
+    If Platform = "Tag IMU" Or Platform = "Tag Leonardo iMU" Then
+      ACC_check.Enabled = True
+      GYRO_check.Enabled = True
+      MAG_check.Enabled = True
+      BARO_check.Enabled = True
+    ElseIf Platform Like "*Piccolino*" Or Platform Like "*Asset" Or Platform Like "*Personal" Then
+      ACC_check.Enabled = True
+      GYRO_check.Enabled = False
+      MAG_check.Enabled = False
+      BARO_check.Enabled = False
+      GYRO_check.Value = False
+      MAG_check.Value = False
+      BARO_check.Value = False
+    End If
+  Else
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    BARO_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    BARO_check.Value = False
+  End If
+End Sub
+' end of set battery capacity and sensors options according to selected platform
+' Refresh rate Text Box
+'Select all text in Refresh rate input box on got focus on it
+Private Sub RR_input_box_GotFocus()
+    With RR_input_box
+        .SelStart = 0
+        .SelLength = Len(.Text)
+    End With
+End Sub
+'check value inserted in Refresh rate input box after Lost Focus
+Private Sub RR_input_box_LostFocus()
+  If IsNumeric(RR_input_box.Value) Then
+    Dim RR_input As Long
+    RR_input = CLng(RR_input_box.Value)
+    If RR_input <= 10 Then
+      RR_input_box.Value = 10
+    ElseIf RR_input > 60000 Then
+      RR_input_box.Value = 60000
+    End If
+  Else
+    MsgBox "enter numeric values"
+    RR_input_box.Activate
+ End If
+End Sub
+'check value inserted in Refresh rate input box
+Private Sub RR_input_box_Change()
+    If IsNumeric(RR_input_box.Value) Then
+     Dim RR_input As Long
+     RR_input = CLng(RR_input_box.Value)
+     If RR_input > 60000 Then
+       RR_input_box.Value = 60000
+     End If
+    ElseIf RR_input_box.Value <> "" Then
+       SendKeys ("{BACKSPACE}")
+    End If
+End Sub
+'check value inserted in Refresh rate in sleep input box
+Private Sub RRSM_input_box_Change()
+ If IsNumeric(RRSM_input_box.Value) Then
+    RRSM_input = CLng(RRSM_input_box.Value)
+    If RRSM_input < 0 Then
+      RRSM_input_box.Value = RR_input_box.Value
+    ElseIf RRSM_input > 129600000 Then
+      RRSM_input_box.Value = 129600000
+    End If
+ Else
+    SendKeys ("{BACKSPACE}")
+ End If
+End Sub
+'Select all text in Refresh rate in sleep input box on got focus on it
+Private Sub RRSM_input_box_GotFocus()
+    With RRSM_input_box
+        .SelStart = 0
+        .SelLength = Len(.Text)
+    End With
+End Sub
+'check value inserted in Refresh rate in sleep input box
+Private Sub RRSM_input_box_LostFocus()
+ If IsNumeric(RRSM_input_box.Value) Then
+    RRSM_input = CLng(RRSM_input_box.Value)
+    If RRSM_input < CLng(RR_input_box.Value) And CLng(RRSM_input) <> 0 Then
+      RRSM_input_box.Value = CLng(RR_input_box.Value)
+    ElseIf RRSM_input > 129600000 Then
+      RRSM_input_box.Value = 129600000
+    End If
+ Else
+    MsgBox "enter numeric values"
+    RRSM_input_box.Activate
+ End If
+End Sub
+'check value inserted in No Motion ratio input box
+Private Sub Mot_NoMot_Ratio_input_box_GotFocus()
+    With Mot_NoMot_Ratio_input_box
+        .SelStart = 0
+        .SelLength = Len(.Text)
+    End With
+End Sub
+'check value inserted in No Motion ratio input box
+Private Sub Mot_NoMot_Ratio_input_box_Change()
+  If IsNumeric(Mot_NoMot_Ratio_input_box.Value) Then
+    If Mot_NoMot_Ratio_input_box.Value > 1 Then
+      Mot_NoMot_Ratio_input_box.Value = 1
+    ElseIf Mot_NoMot_Ratio_input_box.Value < 0 Then
+      Mot_NoMot_Ratio_input_box.Value = 0
+    End If
+  ElseIf Mot_NoMot_Ratio_input_box.Value <> "" Then
+    SendKeys ("{BACKSPACE}")
+  End If
+End Sub
+'check value inserted in No Motion ratio input box
+Private Sub Mot_NoMot_Ratio_input_box_LostFocus()
+  If IsNumeric(Mot_NoMot_Ratio_input_box.Value) Then
+    If Mot_NoMot_Ratio_input_box.Value > 1 Then
+      Mot_NoMot_Ratio_input_box.Value = 1
+    ElseIf Mot_NoMot_Ratio_input_box.Value < 0 Then
+      Mot_NoMot_Ratio_input_box.Value = 0
+    End If
+  Else
+    MsgBox "Enter value"
+    Mot_NoMot_Ratio_input_box.Activate
+  End If
+End Sub
+'check value inserted in Battery capacity input box
+Private Sub Batt_cap_input_box_Change()
+ If IsNumeric(Batt_cap_input_box.Value) Then
+    Dim Batt_cap As Long
+    Batt_cap = CLng(Batt_cap_input_box.Value)
+    If Batt_cap < 0 Then
+      Batt_cap_input_box.Value = 1
+    ElseIf Batt_cap > 32767 Then
+      Batt_cap_input_box.Value = 32767
+    End If
+  ElseIf RR_input_box.Value <> "" Then
+      SendKeys ("{BACKSPACE}")
+  End If
+End Sub
+'check value inserted in Battery capacity input box
+Private Sub Batt_cap_input_box_LostFocus()
+ If IsNumeric(Batt_cap_input_box.Value) Then
+    Dim Batt_cap As Long
+    Batt_cap = CLng(Batt_cap_input_box.Value)
+    If Batt_cap <= 0 Then
+      Batt_cap_input_box.Value = 1
+    ElseIf Batt_cap > 32767 Then
+      Batt_cap_input_box.Value = 32767
+    End If
+  Else
+     MsgBox "enter numeric values"
+     Batt_cap_input_box.Activate
+ End If
+End Sub
+'select all in Battery capacity input box
+Private Sub Batt_cap_input_box_GotFocus()
+    With Batt_cap_input_box
+        .SelStart = 0
+        .SelLength = Len(.Text)
+    End With
+End Sub
+Private Sub Sleep_mode_combo_Change()
+  If Sleep_mode_combo.Value = "Disabled" Then
+    RRSM_input_box.Enabled = False
+    Mot_NoMot_Ratio_input_box.Enabled = False
+  Else
+    RRSM_input_box.Enabled = True
+    Mot_NoMot_Ratio_input_box.Enabled = True
+  End If
+End Sub
+'change value in battery capacity input box according to custom battery check box and according to tag type
+Private Sub Custom_batt_check_Change()
+  Dim Platform As String
+  Dim Battery_capacity As Integer
+  Dim Battery_capacity_cell As Range
+  Set Battery_capacity_cell = Range("D19")
+  If Custom_batt_check.Value Then
+    Batt_cap_input_box.Enabled = True
+    Battery_capacity_cell.Value = "enter battery capacity"
+    Batt_cap_input_box.Value = "enter battery capacity"
+  Else
+    Batt_cap_input_box.Enabled = False
+    Platform = Range("D5").Value
+    Select Case Platform
+      Case "Li-Ion tag"
+        Battery_capacity = 550
+      Case "Tag IMU"
+        Battery_capacity = 560
+      Case "Piccolino Tag (CR2450)"
+        Battery_capacity = 600
+      Case "Piccolino Tag (CR2477)"
+        Battery_capacity = 1000
+      Case "Tag Leonardo Asset"
+        Battery_capacity = 1000
+      Case "Tag Leonardo iMU"
+        Battery_capacity = 300
+      Case "Tag Leonardo Personal"
+        Battery_capacity = 300
+      Case Else
+        Current_sleep = 0
+        MsgBox "Select platfotm"
+      End Select
+    Battery_capacity_cell.Value = Battery_capacity
+  End If
+End Sub
+'change sensors options according to value in payload combo box
+Private Sub Payload_combo_Change()
+  Dim Platform As String
+  Platform = Range("D5").Value
+  If Payload_combo.Value = "none" Then
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    BARO_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    BARO_check.Value = False
+  ElseIf Payload_combo.Value = "quaternion" Then
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    If Platform = "Tag IMU" Or Platform = "Tag Leonardo iMU" Then
+      BARO_check.Enabled = True
+    Else
+      BARO_check.Enabled = False
+    End If
+  ElseIf Payload_combo.Value = "RAW_data" Then
+    If Platform = "Tag IMU" Or Platform = "Tag Leonardo iMU" Then
+      ACC_check.Enabled = True
+      GYRO_check.Enabled = True
+      MAG_check.Enabled = True
+      BARO_check.Enabled = True
+    ElseIf Platform Like "*Piccolino*" Or Platform Like "*Asset" Or Platform Like "*Personal" Then
+      ACC_check.Enabled = True
+      GYRO_check.Enabled = False
+      MAG_check.Enabled = False
+      BARO_check.Enabled = False
+      GYRO_check.Value = False
+      MAG_check.Value = False
+      BARO_check.Value = False
+    End If
+  Else
+    ACC_check.Enabled = False
+    GYRO_check.Enabled = False
+    MAG_check.Enabled = False
+    BARO_check.Enabled = False
+    ACC_check.Value = False
+    GYRO_check.Value = False
+    MAG_check.Value = False
+    BARO_check.Value = False
+  End If
+End Sub

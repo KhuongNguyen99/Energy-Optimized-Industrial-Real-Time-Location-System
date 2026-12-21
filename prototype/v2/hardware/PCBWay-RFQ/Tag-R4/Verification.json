@@ -1,0 +1,28 @@
+{
+  "result": "RFQ export checks passed; production release withheld",
+  "source_revision": "R4",
+  "quantity": 10,
+  "ERC_violations": 0,
+  "DRC_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "source_hashes_verified": 12,
+  "procurement_lines": 26,
+  "component_placements": 39,
+  "plated_drills": 73,
+  "nominal_outline_mm": [
+    22.8,
+    23.5
+  ],
+  "quoted_smt_pads": 156,
+  "BOM_CPL_match": true,
+  "files": {
+    "Tag-Gerber.zip": "97477620674b03ab5d00215c7c9287c6d0f51f8e2176a84f839291cd630f0d50",
+    "Tag-BOM.xlsx": "cb0153452abfc8175e2758724168210f9c83ef93a6c83f738a0aad1ad2c71174",
+    "Tag-CPL.csv": "335cbc90b59ea1362e424573f9cdcc8ece2f787623d5450f5cfc860250350955",
+    "Tag-top.svg": "7d84a59308f24da4a7ab1ebca19323547ee32173439dad2ea1e20bda41730c65",
+    "Tag-bottom.svg": "e17a4ab5a759c380e864468cb19b6b4c7ee03e715bb5366851597713e81af14c",
+    "Tag-RFQ.txt": "42f5e037d4a15f01a1ec0db4bcb8b1280bb581505489341082954197d588da1b",
+    "Tag-Assembly.zip": "9bc2ab3ae18a73b62c318c94501a2655d59e8af1f67fef63d1915568fbc9c550"
+  }
+}

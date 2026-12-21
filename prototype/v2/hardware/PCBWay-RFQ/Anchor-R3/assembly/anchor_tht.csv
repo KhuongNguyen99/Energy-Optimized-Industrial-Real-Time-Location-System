@@ -1,0 +1,9 @@
+Ref,MPN,PosX mm,PosY mm,Rotation deg,Side,CAD mapping
+M1_EXT1,SSQ-110-01-G-S,67.65,-104.710001,0,top,M1 pads 1-10
+M1_EXT2,SSQ-110-01-G-S,67.65,-79.310001,0,top,M1 pads 11-20
+M2_POWER,SSQ-108-01-G-S,82.11,-11.74,180,top,M2 pads 1-8
+M2_ANALOG,SSQ-106-01-G-S,61.79,-11.74,180,top,M2 pads 9-14
+M2_DIGLO,SSQ-108-01-G-S,64.33,-60.0,0,top,M2 pads 15-22
+M2_DIGH,SSQ-110-01-G-S,88.714,-60.0,0,top,M2 pads 23-32
+SW1,B3F-1000,9.25,-20.25,0.0,top,CAD footprint origin is pad 1; this file uses body/pad centroid
+SW2,B3F-1000,9.25,-39.25,0.0,top,CAD footprint origin is pad 1; this file uses body/pad centroid

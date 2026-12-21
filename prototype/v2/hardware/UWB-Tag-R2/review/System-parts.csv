@@ -1,0 +1,7 @@
+Reference,Qty,Manufacturer,Candidate,Connection,Fit and acceptance
+RX1,1,LinkCom,U05QR-6065,J1 regulated 5 V,30.5 x 27 x 2 mm allocation. Verify coil face and wiring. Test low load and charge termination. Keep at least 4.5 mm to metal.
+BAT1,1,LiPol Battery,LP502522 300 mAh with PCM,J2 protected 4.20 V 1S,25.5 x 24 x 5.3 mm body. Request short factory leads. Confirm charge rate and swelling with supplier.
+RT1,1,Semitec,103JT-025 film 10 kOhm B3435,J3 to cell surface,Reserve insulated 25 x 5 x 0.5 mm channel. Verify actual tail routing and TS safe thresholds with tolerance.
+ANT1,1,Molex,1462360151 ferrite-backed 2.10 uH,J4 short leads,15 x 15 x 0.27 mm. Tune C13 on assembled tag. Test both coils and BLE on body.
+FIX1,1,Fixture,1.27 mm pitch 5 pogo contacts,J5 SWD bench use,VTref sense only. Program before adding pack.
+CASE,1,Custom,Nonmetallic enclosure and retention,Edge support,Support antenna end. Include plunger and LED windows plus pressure vent and insulated wire channels. Validate pouch clearance.

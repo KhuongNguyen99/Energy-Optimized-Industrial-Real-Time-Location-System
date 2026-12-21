@@ -1,0 +1,107 @@
+{
+  "thermal": {
+    "initial_sensor_stop_margin_mV_cold_hot": [
+      160.0885,
+      9.705
+    ],
+    "sensor_estimates_C_low_typ_high": {
+      "cold_stop": [
+        2.55,
+        5.41,
+        8.08
+      ],
+      "cold_recover": [
+        5.55,
+        8.52,
+        11.31
+      ],
+      "hot_stop": [
+        36.73,
+        40.06,
+        43.66
+      ],
+      "hot_recover": [
+        33.6,
+        36.59,
+        39.79
+      ]
+    },
+    "recovery_15C_and_30C_margin_mV": [
+      148.506,
+      44.232
+    ],
+    "illustrative_additional_3pct_drift_and_10ohm_series_hot_margin_mV_cold_hot": [
+      122.5858,
+      4.3211
+    ],
+    "deliberate_old_3435K_substitution_margin_mV_approx_should_fail": [
+      -78.95,
+      -17.9052
+    ],
+    "exclusions": "thermal contact, lag, gradients, leakage and actual life drift"
+  },
+  "adc": {
+    "R2": {
+      "Rth_ohm": 2221782.1782178218,
+      "ratio": 0.32673267326732675,
+      "at_4V2_V": 1.3722772277227724,
+      "tau_us": 222178.21782178216,
+      "t99_us": 1023168.5046888393,
+      "step_fraction_at_us": {
+        "20": 9.001377382907549e-05,
+        "80": 0.00036000648335670157,
+        "100": 0.00044998785164360725,
+        "1000": 0.004490777433946539
+      }
+    },
+    "R3": {
+      "Rth_ohm": 22217.821782178216,
+      "ratio": 0.32673267326732675,
+      "at_4V2_V": 1.3722772277227724,
+      "tau_us": 2.2217821782178215,
+      "t99_us": 10.231685046888392,
+      "step_fraction_at_us": {
+        "20": 0.999876809981793,
+        "80": 0.9999999999999998,
+        "100": 1.0,
+        "1000": 1.0
+      }
+    },
+    "R3_plus_0p1pct_R_5pct_C_and_50pF_stray_assumption": {
+      "Rth_ohm": 22240.039603960395,
+      "ratio": 0.3267326732673268,
+      "at_4V2_V": 1.3722772277227726,
+      "tau_us": 3.447206138613861,
+      "t99_us": 15.874970934499686,
+      "step_fraction_at_us": {
+        "20": 0.9969778894473666,
+        "80": 0.9999999999165855,
+        "100": 0.9999999999997479,
+        "1000": 1.0
+      }
+    },
+    "min_pulse_evaluated_us": 100,
+    "sample_interval_us": 20,
+    "acquisition_us": 10,
+    "nominal_enabled_divider_uA": 41.584158415841586,
+    "monitor_only_typ_uA_at_2ms_on_2Hz": 0.2982966336633664,
+    "excluded": "ADC, clocks, start time variation, leakage, conversion accuracy, parasitics and other loads"
+  },
+  "frozen_inputs": {
+    "nominal_charge_mA": 72.81553398058253,
+    "mA_low_high_at_1pct_R1": [
+      64.88512928962798,
+      80.90614886731392
+    ],
+    "rate_C": 0.24271844660194175,
+    "pack_standard_mA": 60,
+    "pack_max_mA": 150,
+    "V3_known_nominal_cap_uF": 21.3,
+    "switched_extra_uF": 0.2,
+    "regulator_max_effective_uF": 22,
+    "regulator_status": "needs actual DC bias, module capacitance, temperature and tolerance",
+    "overvoltage_trip_low_V": 4.2250000000000005,
+    "charger_full_temp_max_V": 4.2336,
+    "runtime_status": "unmeasured"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "board_sha256": "472f79c11fcdcb5f96f01880d109d1e94cb486baa8d42664845725a452c1aeaf",
+  "reference_template_sha256": "f90abf1d052a914e9ec2a8c1f6646bd6fe843d824fbc70ce1276ef15a812e711",
+  "board_size_mm": [
+    126,
+    112
+  ],
+  "layers": 4,
+  "parts": 28,
+  "functional_nets": 15,
+  "host_positions": 20,
+  "shield_positions": 32,
+  "regression_faults_rejected": 2,
+  "tracks": 101,
+  "vias": 20,
+  "step_pins_aligned": 52,
+  "step_solids": 144,
+  "module_model_min_gap_mm": 15.007,
+  "component_to_module_model_min_gap_mm": 1.87,
+  "scope": "Distances are bounding-box separations for approximate models only. No enclosure, cables, fasteners or physical samples verified."
+}

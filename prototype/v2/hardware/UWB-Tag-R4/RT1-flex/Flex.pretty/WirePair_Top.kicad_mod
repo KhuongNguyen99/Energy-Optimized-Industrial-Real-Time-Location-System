@@ -1,0 +1,4 @@
+(footprint "WirePair_Top" (version 20240108) (generator "pcbnew") (layer "F.Cu") (attr smd)
+ (fp_rect (start -1.5 -0.45) (end 1.5 0.45) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+ (pad "1" smd rect (at -1 0) (size 0.9 0.65) (layers "F.Cu" "F.Mask"))
+ (pad "2" smd rect (at 1 0) (size 0.9 0.65) (layers "F.Cu" "F.Mask")))

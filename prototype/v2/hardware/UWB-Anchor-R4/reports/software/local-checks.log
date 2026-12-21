@@ -1,0 +1,129 @@
+=== firmware-native ===
+PASS logical 400 blinks/s + 10 references/s, 1000 identities, 4100 records, 200 ms pause
+PASS logical 2000 blinks/s + 10 references/s, 5000 identities, 20100 records, 200 ms pause
+PASS concurrent SPSC 100000 records, 5000 identities, exact ordering
+PASS wire, bench parsing, invalid frames, queue overflow/recovery, sequence wrap and send loss
+Context bytes 41024, record RAM bytes 40, maximum UDP payload 1192
+PASS logical 400 blinks/s + 10 references/s, 1000 identities, 4100 records, 200 ms pause
+PASS logical 2000 blinks/s + 10 references/s, 5000 identities, 20100 records, 200 ms pause
+PASS concurrent SPSC 100000 records, 5000 identities, exact ordering
+PASS wire, bench parsing, invalid frames, queue overflow/recovery, sequence wrap and send loss
+Context bytes 41024, record RAM bytes 40, maximum UDP payload 1192
+STATUS 0
+=== fixture-build ===
+STATUS 0
+=== host-system ===
+test_C_integration (__main__.System) ... ok
+test_brackets (__main__.System) ... ok
+test_format (__main__.System) ... ok
+test_reject (__main__.System) ... ok
+test_schedule (__main__.System) ... ok
+test_seq (__main__.System) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.090s
+
+OK
+STATUS 0
+=== radio-build ===
+STATUS 0
+=== radio-native ===
+QM33120 adapter mock tests passed
+STATUS 0
+=== analysis-unittest ===
+test_against_pairwise_oracle (test_capacity.CapacityTests) ... ok
+test_airtime_independent_sum (test_capacity.CapacityTests) ... ok
+test_coding_block_boundary (test_capacity.CapacityTests) ... ok
+test_coincident_start_is_material (test_capacity.CapacityTests) ... ok
+test_diversity_formula (test_capacity.CapacityTests) ... ok
+test_overlap_nested_and_touching (test_capacity.CapacityTests) ... ok
+test_published_metrics_follow_generated_scenarios (test_capacity.CapacityTests) ... ok
+test_random_phase_matches_aloha_approximation (test_capacity.CapacityTests) ... ok
+test_reproducible_and_bounded (test_capacity.CapacityTests) ... ok
+test_transport_contract_matches_firmware (test_capacity.CapacityTests) ... ok
+test_transport_includes_reference_records (test_capacity.CapacityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.149s
+
+OK
+STATUS 0
+=== capacity-model ===
+# Capacity model results
+
+Generated with Python standard library and seed 20261220. Each scenario observes 120 s.
+
+All percentages and rates below are model outputs. No crowded-zone hardware measurement is claimed.
+
+| Scenario | Offered per s | Overlap free % | Remote sync % | Eligible fixes % | Eligible fixes per tag per s |
+| --- | --- | --- | --- | --- | --- |
+| five_isolated_zones_each_1000 | 400.0 | 77.15 | 72.94 | 40.63 | 0.163 |
+| one_zone_1000 | 400.0 | 77.15 | 72.94 | 40.63 | 0.163 |
+| one_zone_1000_coincident | 404.4 | 0.08 | 91.15 | 0.00 | 0.000 |
+| all_5000_audible | 2000.0 | 27.54 | 24.21 | 1.53 | 0.006 |
+| all_5000_coincident | 2020.9 | 0.00 | 91.58 | 0.00 | 0.000 |
+| future_two_channels_500_each | 200.0 | 87.96 | 84.52 | 62.83 | 0.251 |
+| future_two_channels_2500_each | 1000.0 | 52.65 | 46.25 | 10.87 | 0.043 |
+| bench_extrapolation_1000 | 1999.9 | 45.13 | 45.48 | 9.23 | 0.185 |
+| bench_extrapolation_5000 | 10000.0 | 1.89 | 2.92 | 0.00 | 0.000 |
+| bench_1000_coincident | 2004.0 | 1.19 | 76.25 | 0.02 | 0.000 |
+| STS256_1000 | 400.0 | 67.90 | 66.10 | 29.37 | 0.117 |
+| ten_percent_moving_1000 | 55.0 | 96.29 | 91.69 | 81.41 | 0.045 |
+| all_idle_5000 | 83.3 | 94.36 | 89.71 | 75.76 | 0.013 |
+
+A five-zone result is per isolated zone. Total offered load is five times that row. The repeated single-zone row deliberately demonstrates that total facility population is irrelevant only under perfect RF isolation.
+
+Eligible fixes need at least three of four receivers with a decoded blink and two valid reference marks. Geometry, angle validity, multipath, receiver processing time and backend filtering can reduce actual position output further.
+
+Read README.md for assumptions, source provenance and deployment limits.
+STATUS 0
+=== slot-plan ===
+worst residual us 117.755
+STATUS 0
+=== xtensa-objects ===
+14.2.0
+#define ESP_IDF_VERSION_MAJOR   5
+#define ESP_IDF_VERSION_MINOR   5
+#define ESP_IDF_VERSION_PATCH   4
+Cross-compiling firmware/src/r3_rx.c
+Cross-compiling firmware/espidf/r3_rx/r3_ethernet.c
+Cross-compiling radio/src/r3_qm33120.c
+Cross-compiling radio/src/r3_u3.c
+Cross-compiling radio/esp_idf/r3_esp_radio.c
+Cross-compiling app/main/app_main.c
+   text	   data	    bss	    dec	    hex	filename
+   1524	      4	  41140	  42668	   a6ac	/tmp/tmp.kKSRb83Fry/app_main.c.o
+   2940	   2220	     21	   5181	   143d	/tmp/tmp.kKSRb83Fry/r3_esp_radio.c.o
+   3588	      0	     21	   3609	    e19	/tmp/tmp.kKSRb83Fry/r3_ethernet.c.o
+   3695	      0	      4	   3699	    e73	/tmp/tmp.kKSRb83Fry/r3_qm33120.c.o
+   3682	      0	      0	   3682	    e62	/tmp/tmp.kKSRb83Fry/r3_rx.c.o
+    788	      0	      0	    788	    314	/tmp/tmp.kKSRb83Fry/r3_u3.c.o
+Alternate directional entry object compiled. Definitions exercise both branches and do not set production values.
+         U __atomic_fetch_add_4
+         U dwt_checkidlerc
+         U dwt_checkirq
+         U dwt_configure
+         U dwt_configureframefilter
+         U dwt_forcetrxoff
+         U dwt_initialise
+         U dwt_isr
+         U dwt_probe
+         U dwt_readdevid
+         U dwt_readpdoa
+         U dwt_readrxdata
+         U dwt_readrxtimestamp_ipatov
+         U dwt_readrxtimestamp_sts
+         U dwt_readstsquality
+         U dwt_readstsstatus
+         U dwt_readtdoa
+         U dwt_rxenable
+         U dwt_setcallbacks
+         U dwt_setdblrxbuffmode
+         U dwt_setinterrupt
+         U dwt_setpreambledetecttimeout
+         U dwt_setrxantennadelay
+         U dwt_setrxtimeout
+         U dwt_writesysstatuslo
+Partial link complete. Objects in /tmp/tmp.kKSRb83Fry
+STATUS 0
+OVERALL PASS

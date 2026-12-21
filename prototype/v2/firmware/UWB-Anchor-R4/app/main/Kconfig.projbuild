@@ -1,0 +1,57 @@
+menu "R4 anchor receiver"
+config R3_ANCHOR_ID
+    int "Unique installed anchor ID, zero blocks the build"
+    range 0 2147483647
+    default 0
+    help
+        Assign a different nonzero ID to every physical anchor at the site.
+        This configuration cannot check uniqueness across other anchors.
+config R3_DESTINATION_IPV4
+    string "Receiver unicast IPv4 address"
+    default ""
+config R3_DESTINATION_PORT
+    int "Receiver UDP port"
+    range 1 65535
+    default 4242
+config R3_RX_ANTENNA_DELAY
+    int "Measured RX antenna delay in device ticks"
+    range 0 65535
+    default 0
+    help
+        Zero is an uncalibrated engineering default.
+config R3_ACCEPT_U3
+    bool "Accept prospective U3 application frames"
+    default n
+    help
+        Enables the radio component's U3 parser alongside current U2.
+        The existing two-tag bench protocol is U2. R4 firmware is unchanged.
+config R3_CHANNEL_9
+    bool "Receive channel 9 instead of the bench channel 5"
+    depends on R3_ACCEPT_U3
+    default n
+config R3_DIRECTIONAL
+    bool "U3 SP1 STS128 PDoA mode 3 with external session provider"
+    depends on R3_ACCEPT_U3
+    default n
+    help
+        Requires a compatible on-air profile, a provisioned session and an external
+        r3_session_prepare implementation. No keys or fallback session are supplied.
+config R3_STS_QUALITY
+    int "Validated minimum STS quality from the selected driver"
+    depends on R3_DIRECTIONAL
+    range 0 32767
+    default 0
+    help
+        A nonzero qualified threshold must be supplied for directional operation.
+config R3_SPI_VALIDATED
+    bool "Enable a scope-verified post-initialization SPI frequency"
+    default n
+    help
+        Verify on the actual carrier with Ethernet active and repeated ID reads.
+        Startup and probe always use 1 MHz.
+config R3_FAST_MHZ
+    int "Post-initialization SPI frequency in MHz"
+    depends on R3_SPI_VALIDATED
+    range 2 16
+    default 8
+endmenu

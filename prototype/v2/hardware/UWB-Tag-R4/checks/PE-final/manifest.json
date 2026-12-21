@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "command": "verify",
+  "status": "pass",
+  "project": "Tag.kicad_pro",
+  "source_sha256": {
+    "DWM3001C-envelope.step": "73dd7c23e19f26c3b0c85280ed4d58370da88e86bde42d0784a9323320dd7463",
+    "fp-lib-table": "9e592daef4b9609e63fca7d4c31010ef778356f154a2a4f303ab397908a1438c",
+    "sym-lib-table": "223018b2bc5ab01f78fc707a6aba4c8890a75a1ed74619ad35a10752199d60f7",
+    "Tag.kicad_pcb": "70f8772fc6f8b1b2b7da07a666177c2d7d299297e3250c88435cd91a9a039b0f",
+    "Tag.kicad_pro": "28c35a521e429ed3ea1c36c5d0439f69ad0d57bacb612f4b12e77549a3d59737",
+    "Tag.kicad_sch": "3a432bc9a9d5e4e8029f45124d475c58eef67b9595b1fa0df7191282de1287ab",
+    "Wearable.kicad_sym": "cff479b7bb90c6985cb0cb9ef827e0f1533ef2b10e135cffd0b3e147740df311",
+    "Wearable.pretty/DWM3001C_Verified.kicad_mod": "111f924ebbc2b209bfbbdda5f7c00f13d0f0b03b8d5586579edc09b792054efd",
+    "Wearable.pretty/Pogo5.kicad_mod": "1e68bbed75a90c0c927f9638cd517f8368f34f54bd214acdb025d54cbe0bf08a",
+    "Wearable.pretty/Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias.kicad_mod": "fecf3ac3c23b0bd23f27bdf351c9c49f63bbbe5d73f1d4548cc50a9cc9e7bd64",
+    "Wearable.pretty/TI_DDC0005A_TSOT-23-5.kicad_mod": "b55c5b30385980814ab8839628100e734961bc8ac1bf3886ae2ee3825a5f3795",
+    "Wearable.pretty/WirePair.kicad_mod": "10da68f250e99cd4eca5bdb85e65447ee04c836c9c2939c2918c01c00a03a043"
+  },
+  "checks": {
+    "erc": {
+      "violations": 0
+    },
+    "drc": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "sch",
+        "erc",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\erc.json",
+        "Tag.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "drc",
+        "--all-track-errors",
+        "--schematic-parity",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\drc.json",
+        "Tag.kicad_pcb"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "scope": "Saved project rules and native exports only. Review zone fills, part data, model coverage and shop requirements.",
+  "kicad_version": "10.0.9",
+  "ignored_board_rules": [],
+  "ignored_schematic_rules": [],
+  "sha256": {
+    "drc.json": "40f4588721c55976b466dcee46922ba78f3c8d8c56ee8205751476d818e19b53",
+    "drc.log": "567e1fecdeab50eb5adb6cf631b892b7728ac356ae4c677399106ddd0b584023",
+    "erc.json": "de06a66389e6042526a36cb0c45f92308a248b6e78b6449008b8240d16c29c3a",
+    "erc.log": "e268e9c52e9aff75e222d171ebc9959ebc1472aae8e1479e9d9e7ddbb2da9e74",
+    "version.log": "e53bc64b36bfcc8ae5b96eda03b2fa14f53a95ef556b37698673beffff5ea689"
+  }
+}

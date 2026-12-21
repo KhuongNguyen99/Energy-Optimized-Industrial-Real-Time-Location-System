@@ -1,0 +1,15 @@
+{
+  "source": "R5 regeneration",
+  "pass_checks": true,
+  "baseline_board_sha256": "fa175e62a8dffe93ec98414b46e964c5bf729fd636205be99034bc9952ed8f0e",
+  "R5_board_sha256": "4d0ac9f89954498660af393ed2db1e0cf3200c1da80d6137591caedb46a61777",
+  "unchanged_edges": 8,
+  "unchanged_placements": 44,
+  "unchanged_BOM_except_U2_land_name": true,
+  "unchanged_flex": true,
+  "old_route_entries": 548,
+  "extra_ground_entries": 0,
+  "retained_pad_primitives": 171,
+  "removed_U2_pad_primitives": 0,
+  "rebuild_identical_schematic_pads_BOM_and_budget": true
+}

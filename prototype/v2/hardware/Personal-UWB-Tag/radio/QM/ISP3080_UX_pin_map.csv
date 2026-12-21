@@ -1,0 +1,158 @@
+pad,name,x_mm,y_mm,size_x_mm,size_y_mm,rotation_deg,required_link_to_pad,connection
+1,GND,5.3,5.3,0.8,0.8,0.0,,ground
+2,DW_GPIO0,5.45,4.4,0.3,0.5,90.0,,signal
+3,GND,4.75,4.15,0.3,0.5,90.0,,ground
+4,DW_GPIO1,5.45,3.9,0.3,0.5,90.0,,signal
+5,GND,4.75,3.65,0.3,0.5,90.0,,ground
+6,DW_GPIO5,5.45,3.4,0.3,0.5,90.0,,signal
+7,GND,4.75,3.15,0.3,0.5,90.0,,ground
+8,DW_GPIO3,5.45,2.9,0.3,0.5,90.0,,signal
+9,GND,4.75,2.65,0.3,0.5,90.0,,ground
+10,DW_GPIO2,5.45,2.4,0.3,0.5,90.0,,signal
+11,GND,4.75,2.15,0.3,0.5,90.0,,ground
+12,DW_GPIO4,5.45,1.9,0.3,0.5,90.0,,signal
+13,GND,4.75,1.65,0.3,0.5,90.0,,ground
+14,DW_GPIO7,5.45,1.4,0.3,0.5,90.0,,signal
+15,GND,4.75,1.15,0.3,0.5,90.0,,ground
+16,GND,5.45,0.9,0.3,0.5,90.0,,ground
+17,GND,5.3,-0.0,0.8,0.8,0.0,,ground
+18,DW_RF2_NC,4.5,-0.15,0.3,0.5,0.0,,isolated unconnected solder land
+19,GND,4.25,0.55,0.3,0.5,0.0,,ground
+20,GND,4.0,-0.15,0.3,0.5,0.0,,ground
+21,GND,3.75,0.55,0.3,0.5,0.0,,ground
+22,GND,3.5,-0.15,0.3,0.5,0.0,,ground
+23,GND,3.25,0.55,0.3,0.5,0.0,,ground
+24,UWB_ANT,3.0,-0.15,0.3,0.5,0.0,26,signal
+25,GND,2.75,0.55,0.3,0.5,0.0,,ground
+26,DW_RF1,2.5,-0.15,0.3,0.5,0.0,24,signal
+27,GND,2.25,0.55,0.3,0.5,0.0,,ground
+28,GND,2.0,-0.15,0.3,0.5,0.0,,ground
+29,GND,1.75,0.55,0.3,0.5,0.0,,ground
+30,DW_XTI,1.5,-0.15,0.3,0.5,0.0,32,signal
+31,GND,1.25,0.55,0.3,0.5,0.0,,ground
+32,XTAL_XTI,1.0,-0.15,0.3,0.5,0.0,30,signal
+33,GND,0.75,0.55,0.3,0.5,0.0,,ground
+34,DW_XTO,0.5,-0.15,0.3,0.5,0.0,36,signal
+35,GND,0.25,0.55,0.3,0.5,0.0,,ground
+36,XTAL_XTO,-0.0,-0.15,0.3,0.5,0.0,34,signal
+37,GND,-0.25,0.55,0.3,0.5,0.0,,ground
+38,GND,-0.5,-0.15,0.3,0.5,0.0,,ground
+39,GND,-0.75,0.55,0.3,0.5,0.0,,ground
+40,GND,-1.0,-0.15,0.3,0.5,0.0,,ground
+41,GND,-1.25,0.55,0.3,0.5,0.0,,ground
+42,GND,-1.5,-0.15,0.3,0.5,0.0,,ground
+43,GND,-1.75,0.55,0.3,0.5,0.0,,ground
+44,BLE_ANT,-2.0,-0.15,0.3,0.5,0.0,46,signal
+45,GND,-2.25,0.55,0.3,0.5,0.0,,ground
+46,BLE_OUT,-2.5,-0.15,0.3,0.5,0.0,44,signal
+47,GND,-2.75,0.55,0.3,0.5,0.0,,ground
+48,GND,-3.0,-0.15,0.3,0.5,0.0,,ground
+49,GND,-3.25,0.55,0.3,0.5,0.0,,ground
+50,GND,-3.5,-0.15,0.3,0.5,0.0,,ground
+51,GND,-3.75,0.55,0.3,0.5,0.0,,ground
+52,GND,-4.0,-0.15,0.3,0.5,0.0,,ground
+53,GND,-4.25,0.55,0.3,0.5,0.0,,ground
+54,GND,-4.5,-0.15,0.3,0.5,0.0,,ground
+55,GND,-5.3,-0.0,0.8,0.8,0.0,,ground
+56,P0.09_NFC1,-5.45,0.9,0.3,0.5,90.0,,signal
+57,P0.10_NFC2,-4.75,1.15,0.3,0.5,90.0,,signal
+58,GND,-5.45,1.4,0.3,0.5,90.0,,ground
+59,GND,-4.75,1.65,0.3,0.5,90.0,,ground
+60,VDD,-5.45,1.9,0.3,0.5,90.0,,signal
+61,P0.22,-4.75,2.15,0.3,0.5,90.0,,signal
+62,SWDIO,-5.45,2.4,0.3,0.5,90.0,,signal
+63,GND,-4.75,2.65,0.3,0.5,90.0,,ground
+64,SWDCLK,-5.45,2.9,0.3,0.5,90.0,,signal
+65,P0.17,-4.75,3.15,0.3,0.5,90.0,,signal
+66,P0.18_nRESET,-5.45,3.4,0.3,0.5,90.0,,signal
+67,P0.14,-4.75,3.65,0.3,0.5,90.0,,signal
+68,USB_D+,-5.45,3.9,0.3,0.5,90.0,,signal
+69,P0.28_AIN4,-4.75,4.15,0.3,0.5,90.0,,signal
+70,USB_D-,-5.45,4.4,0.3,0.5,90.0,,signal
+71,GND,-5.3,5.3,0.8,0.8,0.0,,ground
+72,VBUS,-4.5,5.45,0.3,0.5,0.0,,signal
+73,P0.21,-4.25,4.75,0.3,0.5,0.0,,signal
+74,P0.06,-4.0,5.45,0.3,0.5,0.0,,signal
+75,P0.25,-3.75,4.75,0.3,0.5,0.0,,signal
+76,P0.05_AIN3,-3.5,5.45,0.3,0.5,0.0,,signal
+77,P0.27,-3.25,4.75,0.3,0.5,0.0,,signal
+78,P0.04_AIN2,-3.0,5.45,0.3,0.5,0.0,,signal
+79,P0.26,-2.75,4.75,0.3,0.5,0.0,,signal
+80,P0.02_AIN0,-2.5,5.45,0.3,0.5,0.0,,signal
+81,GND,-2.25,4.75,0.3,0.5,0.0,,ground
+82,P0.03_AIN1,-2.0,5.45,0.3,0.5,0.0,,signal
+83,GND,-1.75,4.75,0.3,0.5,0.0,,ground
+84,P0.11,-1.5,5.45,0.3,0.5,0.0,,signal
+85,GND,-1.25,4.75,0.3,0.5,0.0,,ground
+86,P0.07,-1.0,5.45,0.3,0.5,0.0,,signal
+87,GND,-0.75,4.75,0.3,0.5,0.0,,ground
+88,P1.09,-0.5,5.45,0.3,0.5,0.0,,signal
+89,GND,-0.25,4.75,0.3,0.5,0.0,,ground
+90,P0.08,-0.0,5.45,0.3,0.5,0.0,,signal
+91,GND,0.25,4.75,0.3,0.5,0.0,,ground
+92,P0.12,0.5,5.45,0.3,0.5,0.0,,signal
+93,GND,0.75,4.75,0.3,0.5,0.0,,ground
+94,P1.00,1.0,5.45,0.3,0.5,0.0,,signal
+95,GND,1.25,4.75,0.3,0.5,0.0,,ground
+96,GND,1.5,5.45,0.3,0.5,0.0,,ground
+97,GND,1.75,4.75,0.3,0.5,0.0,,ground
+98,GND,2.0,5.45,0.3,0.5,0.0,,ground
+99,GND,2.25,4.75,0.3,0.5,0.0,,ground
+100,GND,2.5,5.45,0.3,0.5,0.0,,ground
+101,GND,2.75,4.75,0.3,0.5,0.0,,ground
+102,GND,3.0,5.45,0.3,0.5,0.0,,ground
+103,GND,3.25,4.75,0.3,0.5,0.0,,ground
+104,GND,3.5,5.45,0.3,0.5,0.0,,ground
+105,GND,3.75,4.75,0.3,0.5,0.0,,ground
+106,GND,4.0,5.45,0.3,0.5,0.0,,ground
+107,GND,4.25,4.75,0.3,0.5,0.0,,ground
+108,DW_GPIO6,4.5,5.45,0.3,0.5,0.0,,signal
+109,GND,-2.5,3.15,0.8,0.8,0.0,,ground
+110,GND,-1.5,3.15,0.8,0.8,0.0,,ground
+111,GND,-0.5,3.15,0.8,0.8,0.0,,ground
+112,GND,0.5,3.15,0.8,0.8,0.0,,ground
+113,GND,1.5,3.15,0.8,0.8,0.0,,ground
+114,GND,2.5,3.15,0.8,0.8,0.0,,ground
+115,GND,-2.5,2.15,0.8,0.8,0.0,,ground
+116,GND,-1.5,2.15,0.8,0.8,0.0,,ground
+117,GND,-0.5,2.15,0.8,0.8,0.0,,ground
+118,GND,0.5,2.15,0.8,0.8,0.0,,ground
+119,GND,1.5,2.15,0.8,0.8,0.0,,ground
+120,GND,2.5,2.15,0.8,0.8,0.0,,ground
+121,NC_MECHANICAL,5.45,-0.875,0.3,0.5,90.0,,isolated unconnected solder land
+122,NC_MECHANICAL,5.45,-1.375,0.3,0.5,90.0,,isolated unconnected solder land
+123,NC_MECHANICAL,5.45,-1.875,0.3,0.5,90.0,,isolated unconnected solder land
+124,NC_MECHANICAL,5.45,-2.375,0.3,0.5,90.0,,isolated unconnected solder land
+125,NC_MECHANICAL,5.45,-2.875,0.3,0.5,90.0,,isolated unconnected solder land
+126,NC_MECHANICAL,5.45,-3.375,0.3,0.5,90.0,,isolated unconnected solder land
+127,NC_MECHANICAL,5.45,-3.875,0.3,0.5,90.0,,isolated unconnected solder land
+128,NC_MECHANICAL,5.45,-4.375,0.3,0.5,90.0,,isolated unconnected solder land
+129,NC_MECHANICAL,5.3,-5.3,0.8,0.8,0.0,,isolated unconnected solder land
+130,NC_MECHANICAL,4.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+131,NC_MECHANICAL,4.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+132,NC_MECHANICAL,3.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+133,NC_MECHANICAL,3.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+134,NC_MECHANICAL,2.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+135,NC_MECHANICAL,2.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+136,NC_MECHANICAL,1.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+137,NC_MECHANICAL,1.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+138,NC_MECHANICAL,0.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+139,NC_MECHANICAL,-0.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+140,NC_MECHANICAL,-0.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+141,NC_MECHANICAL,-1.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+142,NC_MECHANICAL,-1.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+143,NC_MECHANICAL,-2.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+144,NC_MECHANICAL,-2.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+145,NC_MECHANICAL,-3.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+146,NC_MECHANICAL,-3.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+147,NC_MECHANICAL,-4.0,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+148,NC_MECHANICAL,-4.5,-5.45,0.3,0.5,0.0,,isolated unconnected solder land
+149,NC_MECHANICAL,-5.3,-5.3,0.8,0.8,0.0,,isolated unconnected solder land
+150,NC_MECHANICAL,-5.45,-4.375,0.3,0.5,90.0,,isolated unconnected solder land
+151,NC_MECHANICAL,-5.45,-3.875,0.3,0.5,90.0,,isolated unconnected solder land
+152,NC_MECHANICAL,-5.45,-3.375,0.3,0.5,90.0,,isolated unconnected solder land
+153,NC_MECHANICAL,-5.45,-2.875,0.3,0.5,90.0,,isolated unconnected solder land
+154,NC_MECHANICAL,-5.45,-2.375,0.3,0.5,90.0,,isolated unconnected solder land
+155,NC_MECHANICAL,-5.45,-1.875,0.3,0.5,90.0,,isolated unconnected solder land
+156,NC_MECHANICAL,-5.45,-1.375,0.3,0.5,90.0,,isolated unconnected solder land
+157,NC_MECHANICAL,-5.45,-0.875,0.3,0.5,90.0,,isolated unconnected solder land

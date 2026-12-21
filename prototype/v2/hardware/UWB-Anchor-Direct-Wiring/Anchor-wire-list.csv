@@ -1,0 +1,12 @@
+﻿Lead,Function,Olimex header,Olimex pin,Olimex signal,Qorvo header,Qorvo pin,Qorvo signal,Connection,Checked
+01,5 V,EXT1,1,5V,POWER,4,5V,Host to radio,
+02,3.3 V,EXT1,2,3V3,POWER,5,3V3,Host to radio,
+03,Ground,EXT1,3,GND,POWER,3,GND,Common ground,
+04,SPI return,EXT1,3,GND,DigH,7,GND,Second ground from common splice,
+05,SCK,EXT2,9,GPIO14,DigH,6,D13,Host to radio,
+06,MOSI,EXT2,10,GPIO13,DigH,4,D11,"Host to radio, SPICDO, B7",
+07,MISO,EXT2,8,GPIO15,DigH,5,D12,"Radio to host, SPICDI, A6",
+08,CS low,EXT1,10,GPIO5,DigH,3,D10,"Host to radio, idle high",
+09,IRQ,EXT2,7,GPIO16,DigH,1,D8,"Radio to host, active high",
+10,WAKE,EXT2,6,GPIO32,DigH,2,D9,"Host to radio, add 100k to GND",
+11,RESET,EXT2,5,GPIO33,DigLo,8,D7,"Open drain only, low or release",

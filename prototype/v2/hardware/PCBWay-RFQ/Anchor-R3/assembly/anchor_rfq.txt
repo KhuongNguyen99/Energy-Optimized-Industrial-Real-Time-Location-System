@@ -1,0 +1,60 @@
+ANCHOR R3 - RFQ ONLY - 5 PCBS
+
+Please quote fabrication, listed component sourcing and full assembly of five
+custom carrier PCBs. This package is for quotation only. It is not a purchase
+order, fabrication release or authorization to begin production.
+
+126 x 112 mm. Four layers: F.Cu, In1.Cu, In2.Cu, B.Cu. Both inner planes GND.
+Nominal 1.6 mm FR-4. Minimum routed width 0.25 mm; design clearance 0.20 mm.
+Vias 0.60 mm copper diameter / 0.30 mm drill. Minimum drill 0.30 mm.
+Quote assumptions: FR-4 TG150, 1 oz outer and inner copper, lead-free HASL,
+green soldermask and white silkscreen. Final dielectric stack needs shop confirmation.
+No controlled impedance requirement is stated in the source design.
+
+Population per board: 21 parts, 11 unique manufacturer part numbers, top side.
+SMT: C1-C5, R1-R7, D1 = 13 components, 26 pads.
+THT: SW1, SW2 plus six female socket strips = 8 components, 60 solder joints.
+Bare board drill count: 87 PTH (20 vias, 60 fitted leads, 7 unpopulated test
+holes) plus four NPTH mounting holes. Do not count test pads as purchased parts.
+
+Included files:
+anchor_bom.xlsx - English assembly BOM, per-PCB quantities, exact MPNs.
+anchor_bom.csv - Same BOM in plain text.
+anchor_smt.csv - Native KiCad SMT centroid file, 13 parts, top only.
+anchor_tht.csv - THT body/pad-array centroid file, 8 parts, top only.
+anchor_pins.csv - Every one of the 52 socket contact positions and CAD mappings.
+anchor_map.pdf - Three-page assembly map, socket endpoints and scope.
+gerbers/ - Fresh native fabrication outputs, copper/mask/silk/paste/outline/drill.
+
+All coordinates are millimetres, absolute board origin at the upper-left
+outline corner as viewed from top. X increases right; Y increases up. Negative
+Y values are intentional and match the native Gerber and Excellon outputs.
+Socket rotations: direction from the first listed CAD pad to the last, 0 deg
+right and 180 deg left. Socket mating openings face away from the PCB.
+
+M1 and M2 CAD footprints describe plug-in module locations. Their individual
+socket strips are represented by assembly aliases in the BOM and map:
+M1_EXT1: M1 pads 1-10, SSQ-110-01-G-S.
+M1_EXT2: M1 pads 11-20, SSQ-110-01-G-S.
+M2_POWER: M2 pads 1-8, SSQ-108-01-G-S.
+M2_ANALOG: M2 pads 9-14, SSQ-106-01-G-S.
+M2_DIGLO: M2 pads 15-22, SSQ-108-01-G-S.
+M2_DIGH: M2 pads 23-32, SSQ-110-01-G-S.
+Do not use a continuous strip across the gaps between these six groups.
+
+Excluded: complete Olimex ESP32-POE-ISO module; Qorvo QM33120WDK1 kit,
+QM33120WEVB shield and JL359 antenna; their male plug headers; standoffs,
+screws, cables, enclosure and other mounting hardware. Do not fit TP1-TP7.
+D1 cathode is CAD pad 1, GND, on the left in the top-view assembly map.
+Do not substitute parts without approval.
+
+Source qualification hold: fabrication remains on hold pending physical module
+and socket fit checks, solder-tail length/stack confirmation and final DFM.
+Fresh KiCad 10.0.9: zero ERC, zero DRC, zero unconnected items, zero schematic
+parity discrepancies. These digital checks do not remove the physical-fit hold.
+
+Prepared 2026-12-20 from the supplied UWB-Anchor-R3 project and assembly BOM.
+The RFQ copy adds top/bottom solder-mask openings on all 67 plated THT pads.
+The original design omitted these openings. Original project files are unchanged.
+Copper, drills, footprint positions, components and nets are unchanged.
+Requirements reference: https://www.pcbway.com/assembly-file-requirements.html

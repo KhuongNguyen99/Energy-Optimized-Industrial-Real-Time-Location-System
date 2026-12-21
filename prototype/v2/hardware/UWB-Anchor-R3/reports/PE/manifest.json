@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "command": "verify",
+  "status": "pass",
+  "project": "PoE-AoA-Anchor-R3.kicad_pro",
+  "source_sha256": {
+    "Anchor.kicad_sym": "3a562fb9b33026af3e63df17c449c91f0e4d74c30a9652ed39221b0ac2c5936d",
+    "Anchor.pretty/C1_C_0805_2012Metric.kicad_mod": "c223694d019ad5093d2e6936b84d2df94728b48bbbe4138bf0526d904d49451a",
+    "Anchor.pretty/C2_C_0805_2012Metric.kicad_mod": "bad623b1c5fb0a09d69ea9959026aa927bc6ce87ed18061da14888733a094e55",
+    "Anchor.pretty/C3_C_0805_2012Metric.kicad_mod": "1d04ff8770bfb06c102332b8460d13e7d39f5805a577ba305e01dc42b92e5154",
+    "Anchor.pretty/C4_C_0805_2012Metric.kicad_mod": "fee285bb921c7fdac921451decdb51bf52f3d245319915a8d84606b8892c3b61",
+    "Anchor.pretty/C5_C_0805_2012Metric.kicad_mod": "6d473791242355476243bd1cd7cc0cf7c4aee7a33319217d5bc1a827ea5655a4",
+    "Anchor.pretty/D1_LED_0805_2012Metric.kicad_mod": "288edece966d16485e5405e5ed6be3d2d2df78cfd323e9353f60ae78e14956ad",
+    "Anchor.pretty/H1_MountingHole_3.2mm_M3.kicad_mod": "98bf52ffe82315ef02e91c008afec2e4941137fc7865264231e8c2b7db11851d",
+    "Anchor.pretty/H2_MountingHole_3.2mm_M3.kicad_mod": "00f0594953a50abea992ea2cb3e845764c41e8c69613d6b464bcac81d2cb4ff4",
+    "Anchor.pretty/H3_MountingHole_3.2mm_M3.kicad_mod": "318b18feea3758996a943f1515b7ebb787d6fa97c5ff28256a1102d84885cfb6",
+    "Anchor.pretty/H4_MountingHole_3.2mm_M3.kicad_mod": "ca8993dcea24c20a03fe849de5195ae80839fb855c23b79e1859626b3caa5fa8",
+    "Anchor.pretty/Olimex_ESP32_POE_ISO_RevN.kicad_mod": "9b0fdfa5e1e56deb52af20b7d5387678e6e3964ef7a118540ade77385e614579",
+    "Anchor.pretty/QM33120WEVB_Arduino.kicad_mod": "872feb9aa74310d5dd846ab4ee9328f72d8d90e1c1e0e725dad5ae65852113c8",
+    "Anchor.pretty/R1_R_0805_2012Metric.kicad_mod": "0b049f7a13bbcee2d47e5085a091751ac1b098dcf84cd0c43bb2a69a9a06ea5f",
+    "Anchor.pretty/R2_R_0805_2012Metric.kicad_mod": "efd01f4ce78031f49ab8fb467cb1a5a4a07f12bf67b65d3e58108a38e4f8a5c7",
+    "Anchor.pretty/R3_R_0805_2012Metric.kicad_mod": "99b83e95b8e9c11ebec91d4d9a88c6cb3d9d199f77992d8a61854d35c4c66b59",
+    "Anchor.pretty/R4_R_0805_2012Metric.kicad_mod": "6a5e3b78417a3869aabf28ca28f1b0b3ec97b9b85e81fb4b887949f3927bbfb5",
+    "Anchor.pretty/R5_R_0805_2012Metric.kicad_mod": "3b4b25b3b34a977dfa8bd5b05618e38b82ebc584e13f16efcf7b00763b5ae347",
+    "Anchor.pretty/R6_R_0805_2012Metric.kicad_mod": "4e4e15bc5224a4dfd220332eba37806a536124579bbfcab543ee4d3731cca69f",
+    "Anchor.pretty/R7_R_0805_2012Metric.kicad_mod": "619cc13459b68f7364e4d542f381a05fc702f359afe0cef85dda6c12fbb60ae1",
+    "Anchor.pretty/SW1_SW_PUSH_6mm.kicad_mod": "133bade42891472a90deefe382830361f0607430e8804af3a89b850d7d4da7d1",
+    "Anchor.pretty/SW2_SW_PUSH_6mm.kicad_mod": "ea23259bad8ed8c620ac71d6f921a4c5eca4fbd54b3b8405ae27acbbca0fb693",
+    "Anchor.pretty/TP1_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "7270e5aa0f843e7ba59153e49a38cefcf6ee0f220c174b4a176ed7fa60e391c7",
+    "Anchor.pretty/TP2_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "f06c6d5cbad106fa86f1f795c224f327595370597b673b991a28c5f5553969d0",
+    "Anchor.pretty/TP3_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "fd8ceab09f86a47438b60748f33b08f0c535ca4ce0fee86a357540cc4b2f4bc2",
+    "Anchor.pretty/TP4_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "a79e059c14ea00ba1cd624eb8b5c4286387f8a51c719dd5f079e8d998e6fa731",
+    "Anchor.pretty/TP5_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "a48ec7091c9e5807f1f9f0dbba90a4fd1de7c9b9db8d8d7e8f0e968512ccc090",
+    "Anchor.pretty/TP6_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "32919d0acc9ad3050101bdb4489b032bab0c67fa690358a1efb503c510a6f1ac",
+    "Anchor.pretty/TP7_TestPoint_THTPad_D2.0mm_Drill1.0mm.kicad_mod": "7a1cbb279a5c2d965bae54e6ee951f02af76954b84a8fe876140685da37d232a",
+    "fp-lib-table": "ece55beb45e594e7de8edba322be92cfcfa7357f71b88170b7ef359c96b93bb6",
+    "M1-concept.step": "92768cf9d95354707db3eef15343ff3a360f9be4eb684cbdc0751d7587253066",
+    "M2-concept.step": "69310d51efbbb8a7c982e5b17166fb0269ccf4236892318274a55d59cf2cdcbd",
+    "PoE-AoA-Anchor-R3.kicad_pcb": "472f79c11fcdcb5f96f01880d109d1e94cb486baa8d42664845725a452c1aeaf",
+    "PoE-AoA-Anchor-R3.kicad_pro": "04fd9f1cdaa7d58243aa94cebb6037bf64e15385d7ebc7f8b7a228886cd07199",
+    "PoE-AoA-Anchor-R3.kicad_sch": "6367d015574197f231887ec8563a5ac7e94731de7de59d049bb47d8de475bcea",
+    "sym-lib-table": "c6c51dbc6d3331cfef6281ff7912630cefed2b9900650d2692d9c9366f699bc5"
+  },
+  "checks": {
+    "erc": {
+      "violations": 0
+    },
+    "drc": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "sch",
+        "erc",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\erc.json",
+        "PoE-AoA-Anchor-R3.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "drc",
+        "--all-track-errors",
+        "--schematic-parity",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\drc.json",
+        "PoE-AoA-Anchor-R3.kicad_pcb"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "scope": "Saved project rules and native exports only. Review zone fills, part data, model coverage and shop requirements.",
+  "kicad_version": "10.0.9",
+  "ignored_board_rules": [],
+  "ignored_schematic_rules": [],
+  "sha256": {
+    "drc.json": "22fbb53e53c97deb9d94a317a7715fa88972da253910b29c7d674d9d272f44d7",
+    "drc.log": "b4b727c42b0cbc5bee2d0bb22114a46f4bcf1b79bc116e4b6fd4a4d004d99cd9",
+    "erc.json": "183369a9e4ae0813115752f7e70934adeabe8a52dda6b82b3125c7e704646fef",
+    "erc.log": "89ff18cf895b345c940176a9acaf4930834cb750c69b8dbfd59f15ea8ba5f616",
+    "version.log": "e53bc64b36bfcc8ae5b96eda03b2fa14f53a95ef556b37698673beffff5ea689"
+  }
+}

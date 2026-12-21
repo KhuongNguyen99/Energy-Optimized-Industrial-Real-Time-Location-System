@@ -1,0 +1,20 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T18:52:34",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/49ad3227-0b5b-5df0-8f9e-cdc1cdeddf21",
+            "violations": []
+        }
+    ],
+    "source": "PoE-AoA-Anchor-R3.kicad_sch"
+}

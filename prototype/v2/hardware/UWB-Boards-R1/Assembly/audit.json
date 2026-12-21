@@ -1,0 +1,23 @@
+{
+  "tag": {
+    "bounds_mm": [
+      42.05,
+      50.05
+    ],
+    "tracks_and_vias": 325,
+    "footprints": 42,
+    "checked_pin_assignments": 161,
+    "matched_project_files": 11,
+    "minimum_y_copper_mm": 9.7
+  },
+  "anchor": {
+    "bounds_mm": [
+      110.05,
+      112.05
+    ],
+    "tracks_and_vias": 164,
+    "footprints": 25,
+    "checked_pin_assignments": 83,
+    "matched_project_files": 34
+  }
+}

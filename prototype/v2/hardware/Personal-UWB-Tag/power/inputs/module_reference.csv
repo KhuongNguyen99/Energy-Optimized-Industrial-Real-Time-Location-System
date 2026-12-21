@@ -1,0 +1,15 @@
+source,parameter,value,unit,conditions,status
+ISP3080 DS R7 section 2.3,supply_min,2.4,V,module operating minimum,manufacturer specification
+ISP3080 DS R7 section 2.3,supply_max,3.6,V,module operating maximum,manufacturer specification
+ISP3080 DS R7 section 2.4,uwb_tx_ch5,48,mA,typical indicative table without guaranteed maximum,manufacturer indication
+ISP3080 DS R7 section 2.4,uwb_tx_ch9,59,mA,typical indicative table without guaranteed maximum,manufacturer indication
+ISP3080 DS R7 section 2.4,uwb_rx_ch5,72,mA,typical indicative table without guaranteed maximum,manufacturer indication
+ISP3080 DS R7 section 2.4,uwb_rx_ch9,88,mA,typical indicative table without guaranteed maximum,manufacturer indication
+ISP3080 DS R7 section 2.4,uwb_deep_sleep,0.1,uA,UWB subsection only not complete module or carrier,manufacturer indication
+ISP3080 DS R7 section 2.4,cpu_system_on,1.8,uA,full RAM retention base current not whole board,manufacturer indication
+ISP3080 DS R7 section 2.6,uwb_range,50,m,open field at 1m height 6.8Mbps and preamble128,manufacturer typical indication not indoor guarantee
+ISP3080 AN240101 R3 section 4.3,twr_event,50,uC,calibration plus transmit plus receive loading circuit bypassed,manufacturer measured reference not this carrier or TDoA firmware
+ISP3080 AN240101 R3 section 4.3,ble_advertisement,13,uC,demo BLE event loading circuit bypassed,manufacturer measured reference
+ISP3080 AN240101 R3 section 4.3,tag_sleep,5,uA,demo calculation assumes this sensor configuration unspecified,manufacturer assumption
+LIS2DE12 datasheet Table11,motion_25Hz,4,uA,normal mode at25Hz typical,manufacturer sensor value
+QM33110W datasheet Rev B Table5,bare_ic_deep_sleep,0.21,uA,3.0V at25C bare transceiver only,manufacturer typical value not added to module allowance

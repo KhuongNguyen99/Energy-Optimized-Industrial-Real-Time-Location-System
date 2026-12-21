@@ -1,0 +1,7 @@
+Reference,Qty,Manufacturer,Candidate,Connection,Acceptance condition
+RX1,1,LinkCom,U05QR-6065,J1 regulated 5 V,Verify startup with light load and charge taper plus pinout and thermal limits
+BAT1,1,DNK Power,DNK602030 PCM 300 mAh,J2 protected 4.20 V 1S,Confirm term current and 72.8 mA charge with supplier and characterize cell retention
+RT1,1,Semitec,103AT-2 10 kOhm NTC,J3 to pack surface,Insulated and thermally coupled to actual cell
+ANT1,1,Molex,1462360151 15 x 15 mm 2.10 uH,J4 short leads,Adhesive ferrite loop - trim C13 in final stack
+FIX1,1,Fixture,2.00 mm pitch 5 pogo contacts,J5 SWD bench use,VTref sense only
+CASE,1,Custom,Nonmetallic enclosure and strain relief,Edge retention,Keep antenna clear and provide plunger pressure vent light windows and pouch clearance

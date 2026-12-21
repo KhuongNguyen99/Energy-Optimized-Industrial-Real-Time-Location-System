@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1,000 wearable UWB tags • QM33110W and QM33120W</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#162e41;font:16px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#0b283c;color:white;border-top:5px solid #64e2c5}
+main,.inner{max-width:1150px;margin:auto;padding:32px 30px}
+header .inner{padding-block:39px 44px}
+.over{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#087163}
+header .over{color:#79ecd2}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.5vw,55px);letter-spacing:-1.8px;line-height:1.08;margin:18px 0}
+header p{max-width:900px;font-size:18px;color:#d3e1ea}h2{font-size:26px;letter-spacing:-.6px;line-height:1.2;margin:6px 0 14px}
+h3{font-size:18px;margin:0 0 7px}p+p{margin-top:10px}a{color:#00685e;text-underline-offset:3px;overflow-wrap:anywhere}
+section{background:white;padding:26px 28px;border:1px solid #dbe4e8;border-radius:14px;margin-bottom:22px;box-shadow:0 3px 6px #19394a04}
+.small,small{font-size:14px;color:#486174}.small{margin-top:10px}
+.grid,.metrics,.choices,.fieldgrid{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 16px}
+.metric,.choice{padding:16px 19px;background:#f0f6f7;border-radius:9px}
+.metric strong{display:block;letter-spacing:-1px;font-size:32px;line-height:1.4;color:#073847}
+.metric span{font-size:14px;font-weight:650}.metric small{display:block}
+#result.pass,.teal{color:#006e59}.warn,#result.fail{color:#a23e14}.note{background:#ecf7f4;border-left:4px solid #23997d;padding:14px 18px;margin-top:18px}
+.table{overflow:auto;margin:18px 0 12px}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px}
+th,td{border-bottom:1px solid #dbe4e8;padding:10px 12px;vertical-align:top}
+th{font-size:13px;letter-spacing:.02em;background:#eaf1f4}td:first-child{font-weight:600}#compare{table-layout:fixed}#compare th:first-child{width:21%}
+#compare th{font-size:16px}#compare td:nth-child(3){border-left:1px solid #e3eaee}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #c6d5dc;border-radius:6px;padding:7px 11px}
+button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#e3f5f0}
+header button{color:white;background:#14394c;border-color:#548091}header button:hover{background:#1c4b65}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}input,select{width:100%;min-width:0;font-size:16px;font-weight:400}
+.fieldgrid{grid-template-columns:repeat(4,minmax(0,1fr));margin:17px 0}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0a9479}
+.bars{background:#edf2f4;border-radius:3px;width:100%;height:10px;overflow:hidden;margin-top:5px}
+.bars i{display:block;height:100%;background:#179682}.bars i.hot{background:#ce692f}
+#areas tr.here{background:#edf9f5}.num{text-align:right;white-space:nowrap}
+#areas td:nth-child(4){width:21%}li{margin:7px 0}ol,ul{margin:8px 0 0;padding-left:23px}
+details{margin:15px 0 0}summary{cursor:pointer;font-weight:600;color:#075d56}code{font-size:13px;overflow-wrap:anywhere}
+footer{font-size:13px;color:#486174;padding-bottom:34px}.choices{margin-top:18px}.choice{background:#f5f8fa}
+@media(max-width:780px){.fieldgrid,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.choices,.grid{grid-template-columns:1fr}.inner,main{padding:18px 12px}section{padding:20px 14px}#compare{min-width:600px}td,th{padding:8px}.metric strong{font-size:27px}.metric{padding:12px}.metrics .metric:last-child{grid-column:1/-1}}
+@media(max-width:420px){.fieldgrid{gap:10px}.metrics{grid-template-columns:1fr}h1{font-size:33px}}
+@media print{body{font-size:10pt;background:white;color:black}header{color:#122b40;background:white}header p,header .over{color:#214862}header .inner,main{padding:10px 0}h1{font-size:28pt}header p{font-size:11pt}section{padding:0;border:none;margin:14px 0}h2{font-size:17pt}button{display:none}.table{overflow:visible}td,th{font-size:9pt;padding:5px}small,.small,label{font-size:9pt}input,select{font-size:10pt;padding:3px}.metric strong{font-size:19pt}#power,#traffic,#validation{break-before:page}tr,.note,.metric,.choice{break-inside:avoid}a{color:#075d56}.metric,.choice{padding:8px}*{print-color-adjust:exact}}
+</style></head>
+<body><header><div class="inner"><div class="top"><div class="over">UWB engineering review &nbsp; / &nbsp; 20 Dec 2026</div><button onclick="window.print()">Print comparison</button></div>
+<h1>1,000 wearable tags, one year per charge</h1>
+<p>QM33110W and QM33120W support the same uplink data rates. The choice turns on where a direction measurement would improve positioning. Crowded areas need a separate capacity check.</p>
+</div></header><main>
+<section id="silicon">
+<div class="over">01 &nbsp; / &nbsp; Device comparison</div><h2>What the second antenna changes</h2>
+<p>In uplink time difference of arrival (TDoA), each tag broadcasts once. Several synchronized anchors timestamp that same packet. The server estimates position from the differences in arrival time. A tag can sleep between reports. Two-way ranging would require extra exchanges with each ranging partner.</p>
+<div class="table"><table id="compare"><thead><tr><th>Role or feature</th><th>QM33110W</th><th>QM33120W</th></tr></thead><tbody>
+<tr><td>Wearable tag</td><td>One antenna port. Provides the transmit function for an ordinary tag and can send a compatible frame for a direction-finding anchor.</td><td>Two ports. The second path is useful if the tag must measure an incoming direction. A transmit-only tag leaves this capability idle.</td></tr>
+<tr><td>Timing anchor</td><td>Receives TDoA packets and timestamps them. A single RF path reduces antenna layout and calibration work.</td><td>Can do the same timing job. With one antenna, the unused RF2 port needs the specified termination. Both variants require clock and delay calibration.</td></tr>
+<tr><td>Direction at a doorway</td><td>No built-in two-port phase measurement. Nearby timing anchors can still locate a tag when geometry and visibility permit.</td><td>Switches between two calibrated antenna paths to measure phase difference of arrival (PDoA). This can add a bearing in one plane. One bearing alone does not give an XY position.</td></tr>
+<tr><td>Radio and host</td><td colspan="2">Channels 5 and 9, 850 kb/s and 6.8 Mb/s, external MCU, SPI up to 32 MHz. Each chip has one receiver. Two ports cannot listen to two packets or channels simultaneously.</td></tr>
+<tr><td>Power at the IC</td><td colspan="2">Both list 0.21 µA deep sleep and 0.81 µA sleep, typical. Channel 5 nominal-power continuous TX and RX test currents are 40 and 68 mA typical. Channel 9 figures are 50 and 82 mA. These values do not specify the charge of a complete tag report.</td></tr>
+<tr><td>Public price reference</td><td><a href="https://store.qorvo.com/products/detail/qm33110w-qorvo/696683/">US$8.77</a> at 100–249 units.</td><td><a href="https://store.qorvo.com/products/detail/qm33120w-qorvo/696682/">US$9.23</a> at 100–249 units. Both listings require a quote for 1,000. Antennas, assembly and calibration are extra.</td></tr>
+</tbody></table></div>
+<p class="small">Qorvo’s <a href="https://www.qorvo.com/products/p/QM33110W">QM33110W page</a> mentions PDoA in its introduction, but its parameter table says “No”. The <a href="https://www.mouser.com/datasheet/3/1081/1/QM33110W_Data_Sheet.pdf">Rev B data sheet</a> and the <a href="https://www.mouser.com/datasheet/3/1081/1/QM33120W_Data_Sheet.pdf">QM33120W Rev D data sheet</a> distinguish the single and dual RF paths. See pages 1, 4, 7 and 11.</p>
+<div class="note"><strong>What to test before choosing</strong><p>Compare timing alone against timing plus angle at a doorway or aisle where the wrong side matters. The current project source has scrambled timestamp sequences (STS) disabled. The documented PDoA modes use STS and require a compatible tag frame, calibrated antenna geometry and a new energy and airtime measurement. A mixed fleet can keep a single antenna on transmitting tags.</p></div>
+<p class="small"><a href="https://www.mouser.com/datasheet/3/1081/1/QM33120W_Data_Sheet.pdf#page=17">QM33120W Table 15</a> gives ±6.25° equivalent angle accuracy for one channel 9 mode with a 128-symbol preamble and 256-symbol STS. At 10 m, that angle corresponds to about 1.1 m of lateral displacement. Other entries are unconfirmed. This example cannot predict indoor position error. Check oscillator offset, multipath, body blockage and front/back ambiguity in the actual installation.</p>
+</section>
+<section id="power">
+<div class="top"><div class="over">02 &nbsp; / &nbsp; One-year charge model</div><button id="reset">Reset assumptions</button></div>
+<h2>How often can a tag report?</h2>
+<p>The example uses a 300 mAh rechargeable cell, 20% held back for capacity tolerance, cutoff, aging and self-discharge, and another 5 mAh for service and exceptional events. That leaves 235 mAh for regular operation. Replace the two electrical estimates with battery-terminal measurements.</p>
+<div class="fieldgrid">
+<label>Active hours per day<input id="hours" type="number" value="8" min="0.1" max="24" step="any" required></label>
+<label>Active days per year<input id="days" type="number" value="260" min="1" max="365" step="1" required></label>
+<label>Base draw (µA)<input id="base" type="number" value="15" min="0" max="1000" step="any" required></label>
+<label>Charge per blink (µC)<input id="charge" type="number" value="100" min="1" max="10000" step="any" required></label>
+</div>
+<div class="top"><label>Moving interval for this test<select id="period"><option value="2.5">2.5 seconds</option><option value="0.5">0.5 seconds · current 2 Hz</option><option value="1">1 second</option><option value="2">2 seconds</option><option value="3.5">3.5 seconds</option><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option><option value="60">60 seconds</option><option value="auto">Battery limit, rounded up to 0.1 s</option></select></label>
+<div class="top"><button id="shift">8 h × 260 days</button><button id="daily">8 h × 365 days</button><button id="always">24 h × 365 days</button></div></div>
+<p class="small">Presets set hours, days and a trial interval. Rest reports stay at 60 s. Count any high-rate time after motion stops as active time or debit the extra events from the service allowance, once.</p>
+<div class="metrics" aria-live="polite">
+<div class="metric"><span>Fastest interval on battery</span><strong id="limit">—</strong><small id="hz">No added margin at this limit</small></div>
+<div class="metric"><span>Demand over 365 days</span><strong id="need">—</strong><small id="result">Includes 5 mAh service</small></div>
+<div class="metric"><span>Allowed charge per report</span><strong id="allowed">—</strong><small id="qnote">At selected interval and base draw</small></div>
+</div>
+<p id="insight" class="note"></p>
+<div class="table"><table><thead><tr><th>Active schedule</th><th>Fastest interval</th><th>Example trial</th><th>Annual use</th><th>Charge limit at 2 Hz</th></tr></thead><tbody id="duties"></tbody></table></div>
+<p class="small">The table follows the base current and charge fields. Each example interval is fixed so a change in electrical assumptions can expose a failing case. At 15 µA and 100 µC the daily average allowance is about 10,218 reports, including rest reports. A rolling annual counter can slow updates if a tag moves more often than expected.</p>
+<details><summary>Power equations and measurement boundary</summary>
+<p class="small">Let f be hours × days / 8,760 and r the moving rate in reports per second. Mean rate = f × r + (1 − f) / 60. Annual demand in mAh = 5 + 8.76 × (base µA + charge µC × mean rate). Maximum r = ((235 / 8.76 − base) / charge − (1 − f) / 60) / f. If the result is below 1/60 Hz, the assumed rest policy already exceeds the budget. The 240 mAh budget is 27.40 µA averaged over a year, including service. No RF delivery probability enters this energy equation.</p>
+<p class="small">Base draw includes wakeups for routine motion processing, regulator, charger, cell protection and all leakage. Incremental event charge includes wake, MCU, any TX indicator, sensors, radio calibration, TX and the return to baseline including capacitor recharge. Add actual service traffic, firmware updates and repeated failures separately if 5 mAh is insufficient. Regular BLE, scheduled RX or angle packets require fresh measurements. No battery lifetime has been demonstrated.</p></details>
+</section>
+<section id="traffic">
+<div class="over">03 &nbsp; / &nbsp; Facility load</div><h2>What one busy anchor hears</h2>
+<p>Count tags whose packets can interfere at this receiver on its channel, including tags through walls. More anchors hearing the same traffic improve geometry and redundancy. They do not divide the shared airtime. The annual activity fraction above is separate from the simultaneous movement below.</p>
+<div class="fieldgrid">
+<label>Tags heard locally<input id="crowd" type="number" min="1" max="1000" step="1" value="250" required></label>
+<label>Moving at this moment (%)<input id="active" type="number" min="0" max="100" step="any" value="100" required></label>
+<label>Tag frame including CRC<select id="size"><option value="18">18 B · current</option><option value="19">19 B · wider ID</option><option value="24">24 B · example</option><option value="32">32 B · example</option></select></label>
+<label>Motion starts in one burst<input id="burst" type="number" value="100" min="1" max="1000" step="1" required></label>
+</div>
+<div class="metrics" aria-live="polite">
+<div class="metric"><span>Tag packets per second</span><strong id="load">—</strong><small id="factor"></small></div>
+<div class="metric"><span>Offered airtime with sync</span><strong id="air">—</strong><small id="frame"></small></div>
+<div class="metric"><span>Tag-to-tag overlap risk</span><strong id="risk">—</strong><small>Random start model, before sync effects</small></div>
+</div>
+<div class="table"><table><thead><tr><th>Shared RF area</th><th>Tag packets/s</th><th>Airtime with sync</th><th>Tag overlap</th><th>Two clear sync marks</th><th>Payload to host</th></tr></thead><tbody id="areas"></tbody></table></div>
+<p class="small">Highlighted row uses the local count. The 1,000-tag row puts the entire facility in a single radio area. The last row tests the current moving rate with every tag moving in that area. The final column uses the current 40-byte reporting format per reception and one 20-byte heartbeat per second, before link overhead or loss.</p>
+<p class="small" id="screen"></p>
+<div class="note"><strong>When a shift starts</strong><p id="wave"></p></div>
+<p class="small">An overlap can be recoverable. A clear transmission can still fail from poor coverage, a busy receiver, clock drift, a lost sync bracket or a full queue. The table estimates timing exposure, not the probability of a position fix. The three or more receiving anchors can experience correlated failures.</p>
+<details><summary>Radio model, assumptions and limits</summary>
+<p class="small">Current channel 5 configuration uses a 128-symbol preamble, 8-symbol delimiter, standard 21-symbol header, 6.8 Mb/s data, 64 MHz PRF, and STS disabled. Duration in µs for B bytes including CRC is 136 × 1.01763 + 21 × 1.02564 + (8B + 48 × ceil(8B / 330)) × 0.12821. The reference packet has 12 bytes. See <a href="https://www.mouser.com/datasheet/3/1081/1/QM33110W_Data_Sheet.pdf#page=22">QM33110W frame structure</a> and <a href="https://www.mouser.com/datasheet/2/412/DW3300Q_Data_Sheet-3367948.pdf#page=30">Qorvo’s standard BPRF symbol timings</a>. These timing estimates exclude rearming, settling and guards. A wider ID can change the packet duration. Recalculate the power input after changing the frame.</p>
+<p class="small">For N audible tags, fraction m moving and selected interval T, λ = N × (m/T + (1 − m)/60). Let t and b be tag and beacon seconds. Duty offered = λt + 10b. Independent Poisson starts give approximate tag overlap 1 − exp(−2λt) and the probability of no tag overlap with either adjacent 100 ms reference mark exp(−2λ(t + b)). The latter is a receiver-side exposure estimate for a follower anchor. It excludes A1's own receive blackout. Do not multiply the columns to predict field accuracy. For an independent uniform burst of n starts over W = 20 ms, u = t/W. The expected isolated fraction is (1 − 2u)ⁿ + 2((1 − u)ⁿ − (1 − 2u)ⁿ)/n. This includes edge effects. The burst calculation is independent of the steady traffic case.</p></details>
+</section>
+<section id="validation">
+<div class="over">04 &nbsp; / &nbsp; Scale-up and decision criteria</div>
+<h2>What has to change for either device</h2>
+<p>The DWM3001CDK project assigns three receivers, A1, A3 and A4. The XY solver needs at least three synchronized observations of a packet at a known tag height. Loss of one receiver can prevent a fix.</p>
+<div class="choices">
+<div class="choice"><h3>1. Expand the protocol</h3><p>Replace the two fixed tag kinds, presence masks and two-element arrays throughout tags, anchors and PC software. Use a provisioned 16-bit or larger tag ID, independent sequence and restart identifier. Add a version field and recheck airtime.</p></div>
+<div class="choice"><h3>2. Size the whole data path</h3><p>Each anchor stores 10 receptions per roughly one-second batch. The Bluetooth queue holds 42 notifications and each reception takes two. The PC retains 512 pending timing groups over a 400 ms wait. Use buffered reception, explicit drop counters, batched wired backhaul such as PoE Ethernet and load-tested queues.</p></div>
+<div class="choice"><h3>3. Protect timing</h3><p>A1 transmits every 100 ms and can leave receive mode about 2 ms before each mark. Followers need consecutive marks. Evaluate shared hardware clocks and sync distribution or protected wireless sync with measured holdover. Ethernet connectivity alone does not synchronize UWB timestamps.</p></div>
+<div class="choice"><h3>4. Design for crowding</h3><p>Survey the busiest doorway, aisle and break area. Aim for four or more well-spaced visible anchors per critical XY area so three can still contribute when one path is blocked. Confirm RF isolation before counting zones separately. A second channel needs a listening plan and compatible coverage.</p></div>
+</div>
+<p class="note"><strong>Deciding whether angle data helps.</strong> First establish timing-only performance. Then enable angle measurements at selected test anchors and measure the change in wrong-side-of-door classifications, 95th-percentile XY error, update gaps, valid fixes per attempted report and battery charge. Compare the benefit with the additional RF work and packet cost.</p>
+<ol>
+<li>Measure full-cycle event charge and baseline at several battery voltages and temperatures. For 8 h × 260 days at 2.5 s, 15 µA baseline permits about 110 µC per event. Include tags that never go still.</li>
+<li>Replay 1,000 unique IDs through the host. Separately test sustained rates and synchronized starts over the air. Include 100, 250, 500 and 1,000 audible transmitters or equivalent controlled radio traffic. Log losses at every stage.</li>
+<li>Measure receive turnaround and clock error. Compare a wider first-transmission spread, decorrelated subsequent phases and scheduled reporting. Count RX windows in the energy model. At an assumed 1.4 m/s walking speed, 2.5 s between reports is 3.5 m of travel before any missed transmissions.</li>
+</ol>
+<p class="small">The <a href="https://www.qorvo.com/products/ek/QM33120WDK2">QM33120WDK2</a> can compare timing and angle configurations. Its six modules include one AoA board and active RF circuitry. To compare IC power use the two actual silicon variants on equivalent hardware.</p>
+<details open><summary>Evidence from the current project</summary>
+<p class="small">Read-only review of the local <a href="../../tdoa/README.md">uplink design</a>. Timing and framing come from <a href="../../tdoa/tag_schedule.h">tag_schedule.h</a> lines 5–11 and 36–76, <a href="../../tdoa/tag.c">tag.c</a> lines 153–179 and <a href="../../tdoa/radio.c">radio.c</a> lines 51–52 and 86–96. Anchor limits come from <a href="../../tdoa/uplink.h">uplink.h</a> lines 18–45, <a href="../../tdoa/uplink.c">uplink.c</a> lines 3–22, <a href="../../tdoa/main.c">main.c</a> lines 5–6, 23–47 and 95–110, and <a href="../../tdoa/bluetooth.c">bluetooth.c</a> lines 10–40. Host matching comes from <a href="../../tdoa/pc/uplink.py">pc/uplink.py</a> lines 112–155 and 237–243.</p>
+<p class="small">The <a href="https://docs.sewio.net/docs/tag-leonardo-personal-30146967.html">Leonardo Personal reference</a> supplies the 300 mAh baseline. The <a href="../power/README.md">generic power model</a> states the separate engineering assumptions. They are independent of chip selection.</p></details>
+</section>
+<footer>Decision status &nbsp; / &nbsp; Component choice open. Calculations and source review only. No PCB release, procurement, firmware change or physical range test.</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), v=id=>Number(el(id).value), set=(id,s)=>{el(id).textContent=s};
+function dur(bytes){return ((128+8)*1.01763+21*1.02564+(8*bytes+48*Math.ceil(8*bytes/330))*.12821)*1e-6}
+function profile(h,d,i,q){
+ const f=h*d/8760,budget=235/8.76-i, maxRate=(budget/q-(1-f)/60)/f;
+ const avg=t=>f/t+(1-f)/60;
+ return {cap:maxRate>=1/60?1/maxRate:Infinity, rate:maxRate, use:t=>5+8.76*(i+q*avg(t)), allowed:t=>Math.max(0,budget/avg(t)), n:t=>31536000*avg(t)};
+}
+function traffic(n,m,T,t){
+ const r=n*(m/T+(1-m)/60), b=dur(12);
+ return {r,air:r*t+10*b,risk:1-Math.exp(-2*r*t),pair:Math.exp(-2*r*(t+b)),host:(40*r+20)/1000};
+}
+function fraction(n,u){return (1-2*u)**n+2*((1-u)**n-(1-2*u)**n)/n}
+const pct=x=>(x*100).toFixed(1)+'%', number=x=>x.toLocaleString('en-US',{maximumFractionDigits:1}), fastest=x=>isFinite(x)?x.toFixed(3)+' s':'No fit';
+function update(){
+ const bad=[...document.querySelectorAll('input')].find(x=>!x.checkValidity());
+ if (bad){for(const id of ['limit','hz','need','result','allowed','qnote','load','factor','air','frame','risk','wave','screen','duties','areas']) set(id,'');set('insight','Inputs incomplete. Correct the highlighted field to resume.');bad.reportValidity();return}
+ const i=v('base'), q=v('charge'), p=profile(v('hours'),v('days'),i,q), auto=el('period').value==='auto';
+ const T=auto?(isFinite(p.cap)?Math.max(.1,Math.ceil(p.cap*10-1e-9)/10):60):v('period');
+ const need=p.use(T), headroom=240-need;
+ set('limit',fastest(p.cap));set('hz',isFinite(p.cap)?p.rate.toFixed(3)+' Hz at the budget boundary':'Even 60 s exceeds the budget');
+ set('need',need.toFixed(1)+' mAh');set('result',Math.abs(headroom).toFixed(1)+' mAh '+(headroom>=0?'remaining':'over budget'));el('result').className=headroom>=0?'pass':'fail';
+ set('allowed',p.allowed(T).toFixed(1)+' µC');set('qnote','At '+T+' s moving and 60 s resting');
+ set('insight',(auto&&!isFinite(p.cap)?'No feasible rate. Using 60 s for the traffic example. ':'')+'At '+T+' s while moving, one tag sends about '+number(Math.round(p.n(T)))+' reports per year. '+(headroom>=0?'This fits the assumed annual budget. ':'This exceeds the assumed annual budget. ')+'The original 2 Hz schedule would use '+p.use(.5).toFixed(1)+' mAh with the same active hours.');
+ el('duties').innerHTML=[[8,260,2.5],[8,365,3.5],[24,365,10]].map(([h,d,t])=>{
+  const f=profile(h,d,i,q);return '<tr><td>'+h+' h × '+d+' days</td><td>'+fastest(f.cap)+'</td><td>'+t+' s</td><td class="'+(f.use(t)>240?'warn':'teal')+'">'+f.use(t).toFixed(1)+' mAh</td><td>'+f.allowed(.5).toFixed(2)+' µC</td></tr>'}).join('');
+ const n=v('crowd'),m=v('active')/100,t=dur(v('size')),z=traffic(n,m,T,t);
+ set('load',number(z.r));set('factor',(z.r/10).toFixed(2)+'× the current batch capacity');set('air',pct(z.air));set('risk',pct(z.risk));set('frame',(1e6*t).toFixed(1)+' µs per tag packet');
+ function row(x,label,here){return '<tr class="'+(here?'here':'')+'"><td>'+label+'</td><td>'+number(x.r)+'</td><td>'+pct(x.air)+'</td><td>'+pct(x.risk)+'<div class="bars"><i class="'+(x.risk>.1?'hot':'')+'" style="width:'+Math.min(100,100*x.risk)+'%"></i></div></td><td>'+pct(x.pair)+'</td><td class="num">'+x.host.toFixed(2)+' kB/s</td></tr>'}
+ el('areas').innerHTML=[...new Set([100,250,500,1000,n])].sort((a,b)=>a-b).map(k=>row(traffic(k,m,T,t),number(k)+' tags',n===k)).join('')+row(traffic(1000,1,.5,t),'1,000 at 2 Hz',false);
+ const maxLoad=-Math.log(.95)/(2*t), capacity=maxLoad/n-(1-m)/60;
+ const rfT=m===0?0:(capacity<=0?Infinity:m/capacity), bound=Math.max(p.cap,rfT);
+ const screened=bound<=60?('a moving interval of at least '+(Math.ceil(10*bound)/10).toFixed(1)+' s would satisfy both the battery model and this overlap target.'):('even a 60 s interval would fail at least one condition.');
+ set('screen','Illustrative planning check. Holding tag-to-tag overlap below 5% gives about '+maxLoad.toFixed(0)+' reports/s per shared channel with this frame. At the local count and moving fraction, '+screened+' This example assumes upgraded firmware and excludes sync losses, receiver delays and RF coverage.');
+ const s=v('burst'),iso=fraction(s,t/.02);
+ set('wave','If '+number(s)+' tags detect movement at once and start independently within the existing 20 ms window, '+(iso<.001?'less than 0.1%':pct(iso))+' of first packets would avoid other tags in that burst on average. The ±45 ms jitter around later nominal times can leave a cluster. Test a broader initial spread and independent, staggered phases. This example omits background traffic.');
+}
+for(const x of document.querySelectorAll('input,select'))x.addEventListener('input',update);
+for(const [id,h,d,t] of [['shift',8,260,2.5],['daily',8,365,3.5],['always',24,365,10]])el(id).onclick=()=>{el('hours').value=h;el('days').value=d;el('period').value=t;update()};
+el('reset').onclick=()=>{for(const x of document.querySelectorAll('input'))x.value=x.defaultValue;for(const x of document.querySelectorAll('select'))x.selectedIndex=0;update()};
+let closed=[];window.addEventListener('beforeprint',()=>{closed=[...document.querySelectorAll('details:not([open])')];closed.forEach(x=>x.open=true)});
+window.addEventListener('afterprint',()=>closed.forEach(x=>x.open=false));update();
+</script></body></html>

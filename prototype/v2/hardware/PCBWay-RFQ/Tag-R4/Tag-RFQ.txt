@@ -1,0 +1,46 @@
+TAG R4 - QUOTATION ONLY - 10 MAINBOARD ASSEMBLIES
+NOT RELEASED FOR PRODUCTION. Do not purchase parts or manufacture from this RFQ.
+
+Fabrication quotation basis
+- Quantity: 10 rigid mainboards, 4 copper layers, nominal finished outline 22.8 x 23.5 mm, thickness 1.0 mm.
+- Stack order: F.Cu / In1.Cu (GND) / In2.Cu (3.0 V) / B.Cu.
+- FR-4, ENIG, 1 oz copper, green mask and white legend are RFQ assumptions, not source-approved fabrication specifications. Supplier to propose final stackup and finish for approval.
+- Minimum track 0.15 mm; design clearance 0.125 mm; routed vias 0.45/0.20 mm; 71 route vias plus 2 plated 0.20 mm thermal holes. No NPTH or mounting holes.
+- U2 exposed-pad holes MUST be filled, capped and flat. Quote selective via-in-pad fill/cap, not ordinary tenting alone. Normal route vias tented. Confirm process and flatness with customer.
+- U2 thermal holes in common drill-origin coordinates: X=8.500 mm, Y=10.400 and 9.300 mm. They are the two pad-9 holes, not component leads.
+- Carrier outline excludes U1 antenna overhang. Populated envelope is approximately 22.8 x 32.43 x 5.83 mm. Supplier to propose panel rails, tooling and dielectric support for double-sided reflow. No production panel is supplied.
+
+Assembly quotation basis
+- 39 fitted SMT components per PCB: 6 top, 33 bottom; 26 distinct procurement lines.
+- 156 unique soldered terminal/pad sites per PCB, including U1's 48 module lands and U2 exposed pad once. Raw KiCad SMD object count is 159 because it also contains two paste-only windows and opposite-side exposed-pad copper.
+- 0 through-hole component placements; 0 true BGA; 1 WSON-8 plus exposed pad (U2), 1 HLGA-10 (U4). For combined BGA/QFN-class fields, quote 2 leadless fine-pitch packages and state the actual packages.
+- J1-J4 are bare wire attachment pads. J5 is bare SWD pogo targets. Do not buy or place connectors at these references. They remain visible on the assembly drawings for identification.
+- Mainboard-only scope excludes battery/PCM pack, Qi receiver/coil, NFC loop, RT1 thermistor flex, external wires, pogo fixture, enclosure and mechanical supports. Do not treat any excluded system item as a fitted mainboard component.
+- All 39 BOM references are fitted for this RFQ. C13 is provisionally 33 pF pending tuning. No optional fitted DNP variant is authorized.
+- Use Tag-BOM.xlsx; BOM tab is procurement scope. Excluded-PCB-lands tab identifies non-components. Quantities are per PCB; lot size is 10. Supplier may separately quote attrition allowances.
+- 12 BOM lines are specification-only and lack exact manufacturer/MPN. Propose exact candidates with compliance data for customer approval. Do not interpret TBD as permission to substitute or procure. Specified R1, U3, C2/C6 and C5 must match R4; older R3 parts are not applicable.
+
+Placement and orientation
+- Tag-CPL.csv contains exactly the 39 fitted references, including U1 and U2.
+- Millimetres. Origin at carrier lower-left in top view. X right; Y up. Both sides share the same coordinates; bottom X is NOT negated. Rotations are the native KiCad 10 position-export values. Supplier must check pin-1 and LED polarity against drawings before programming placement machines.
+- Tag-top.svg is top view. Tag-bottom.svg is mirrored to show the board from the rear. Bottom drawing coordinates must not be copied into the common top-view placement coordinate system.
+- U1 antenna points beyond the carrier top edge; maintain required RF keepout and support with dielectric material. Do not add metal supports into the antenna zone.
+- U4 pressure port must remain open and clean. Review cleaning, coating and handling with supplier.
+- Review U2 paste aperture coverage, filled/capped holes, solder voiding and inspection method. Confirm reflow sequence and module compatibility for both sides.
+
+Open engineering holds
+- Supplier footprint, pin-1, stencil, panel support, stackup, finish and assembly review.
+- Exact MPN selection/approval for specification-only passives; effective MLCC capacitance at actual bias, temperature and aging.
+- Regulator burst droop, peak load and startup/inrush measurements.
+- Charger/pack voltage-tolerance overlap and charge-current/termination validation. Temperature sensor coupling and TS open/short/corner tests remain open. No charging on a person.
+- NFC tuning and UWB/BLE/antenna verification in the intended final assembly; Qi/NFC interaction and heating.
+- Firmware, mechanical fit/drop testing, enclosure and final system qualification remain open. DRC does not establish these results.
+
+Export verification performed
+- KiCad 10.0.9: fresh DRC, unconnected-item and schematic-parity counts all zero.
+- 12 source hashes match the recorded R4 verification manifest.
+- 44 PCB references reconciled to source parts list; 5 bare-PCB land references excluded, leaving 39 BOM/CPL placements.
+- Gerbers use common drill/place origin and RS-274X format, with copper, mask, legend, paste and outline included. Excellon drill files use millimetres and the same origin.
+- Manufacturing files are a fresh source export for RFQ review. Supplier CAM review and final assembly qualification are still required.
+
+PCBWay format reference: https://www.pcbway.com/assembly-file-requirements.html

@@ -1,0 +1,21 @@
+{
+  "added_refs": [],
+  "removed_refs": [],
+  "changed_parts": [
+    {
+      "ref": "U2",
+      "r4": {
+        "Value": "BQ25170DSGR",
+        "Part or specification": "BQ25170DSGR",
+        "Footprint": "Wearable:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
+      },
+      "r5": {
+        "Value": "BQ25170DSGR",
+        "Part or specification": "BQ25170DSGR",
+        "Footprint": "Wearable:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_SolidPad"
+      }
+    }
+  ],
+  "moved_or_rotated": [],
+  "changed_pad_nets": []
+}

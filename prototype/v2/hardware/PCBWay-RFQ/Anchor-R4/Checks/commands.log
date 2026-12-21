@@ -1,0 +1,48 @@
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe pcb drc --format json --severity-all --schematic-parity --exit-code-violations -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\drc.json D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_pcb
+exit=0
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to D:/UWB development board/PCBWay-RFQ/Anchor-R4/Checks/drc.json
+
+
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe sch erc --format json --severity-all --exit-code-violations -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\erc.json D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_sch
+exit=0
+Found 0 violations
+Saved ERC Report to D:/UWB development board/PCBWay-RFQ/Anchor-R4/Checks/erc.json
+
+
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe pcb export gerbers --check-zones -l F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,Edge.Cuts -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_pcb
+exit=0
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-F_Cu.gtl'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-B_Cu.gbl'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-F_Paste.gtp'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-F_Silkscreen.gto'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-B_Silkscreen.gbo'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-F_Mask.gts'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-B_Mask.gbs'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-Edge_Cuts.gm1'.
+
+
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe pcb export drill --format excellon --drill-origin absolute --excellon-units mm --excellon-separate-th -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_pcb
+exit=0
+Created file 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-PTH.drl'
+Created file 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\fab\PoE-AoA-Anchor-R4-NPTH.drl'
+Done.
+
+
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe pcb export svg --check-zones --mode-multi --fit-page-to-board --exclude-drawing-sheet -l F.Cu,B.Cu,F.Mask,B.Mask,Edge.Cuts -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_pcb
+exit=0
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg\PoE-AoA-Anchor-R4-F_Cu.svg'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg\PoE-AoA-Anchor-R4-B_Cu.svg'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg\PoE-AoA-Anchor-R4-F_Mask.svg'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg\PoE-AoA-Anchor-R4-B_Mask.svg'.
+Plotted to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\svg\PoE-AoA-Anchor-R4-Edge_Cuts.svg'.
+Done.
+
+
+$ C:\Users\phape\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe pcb export pos --side front --format csv --units mm --smd-only -o D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\native_smt.csv D:\UWB development board\PCBWay-RFQ\Anchor-R4\Work\source\PoE-AoA-Anchor-R4.kicad_pcb
+exit=0
+Wrote position data to 'D:\UWB development board\PCBWay-RFQ\Anchor-R4\Checks\native_smt.csv'.
+
+

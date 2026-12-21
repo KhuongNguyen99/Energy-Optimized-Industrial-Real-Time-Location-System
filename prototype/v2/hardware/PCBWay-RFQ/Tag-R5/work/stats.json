@@ -1,0 +1,56 @@
+{
+  "revision": "R5",
+  "quantity": 10,
+  "pcb_refs": 44,
+  "fitted_refs": 39,
+  "excluded_bare_land_refs": [
+    "J5",
+    "J1",
+    "J2",
+    "J3",
+    "J4"
+  ],
+  "bom_lines": 26,
+  "top_placements": 6,
+  "bottom_placements": 33,
+  "numbered_pad_objects": 169,
+  "copper_layers": 4,
+  "nominal_finished_outline_mm": [
+    22.8,
+    23.5
+  ],
+  "edge_stroke_inclusive_bbox_mm": [
+    22.85,
+    23.55
+  ],
+  "populated_envelope_mm": [
+    22.8,
+    32.43,
+    5.83
+  ],
+  "board_thickness_mm": 1.0,
+  "route_vias": 73,
+  "track_segments": 475,
+  "pad_drills": 0,
+  "via_in_pad_centers": 0,
+  "true_bga": 0,
+  "pcbway_bga_qfp_field": 1,
+  "irregular_over_10_pin_modules": 1,
+  "min_track_mm": 0.15,
+  "min_via_drill_mm": 0.2,
+  "source_sha256": {
+    "KiCad\\DWM3001C-envelope.step": "73dd7c23e19f26c3b0c85280ed4d58370da88e86bde42d0784a9323320dd7463",
+    "KiCad\\fp-lib-table": "70ece514b158d0b353743d61aaa6a7aaebdf2f2bb57484c43fc58ef275855acd",
+    "KiCad\\sym-lib-table": "f5688aa99fbec381c5a8072142d32c3193ae7e541b8538af24d96b7420d22689",
+    "KiCad\\Tag.kicad_pcb": "4d0ac9f89954498660af393ed2db1e0cf3200c1da80d6137591caedb46a61777",
+    "KiCad\\Tag.kicad_pro": "28c35a521e429ed3ea1c36c5d0439f69ad0d57bacb612f4b12e77549a3d59737",
+    "KiCad\\Tag.kicad_sch": "ae5b77379af63709571acac74f5525a424d06d1e78a3740fa8ed1c6ccc495201",
+    "KiCad\\Wearable.kicad_sym": "cff479b7bb90c6985cb0cb9ef827e0f1533ef2b10e135cffd0b3e147740df311",
+    "KiCad\\Wearable.pretty\\DWM3001C_Verified.kicad_mod": "111f924ebbc2b209bfbbdda5f7c00f13d0f0b03b8d5586579edc09b792054efd",
+    "KiCad\\Wearable.pretty\\Pogo5.kicad_mod": "1e68bbed75a90c0c927f9638cd517f8368f34f54bd214acdb025d54cbe0bf08a",
+    "KiCad\\Wearable.pretty\\Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_SolidPad.kicad_mod": "1faa84f7bcb0a3c6c446f29b834d2e4deb0878740fdfbe56ae9a82c664637f2a",
+    "KiCad\\Wearable.pretty\\TI_DDC0005A_TSOT-23-5.kicad_mod": "b55c5b30385980814ab8839628100e734961bc8ac1bf3886ae2ee3825a5f3795",
+    "KiCad\\Wearable.pretty\\WirePair.kicad_mod": "10da68f250e99cd4eca5bdb85e65447ee04c836c9c2939c2918c01c00a03a043",
+    "review/PCB-parts.csv": "0ccbf6bd3aeac425cb2d8f5812b397dd2a4b2f166e7eb8bd0d94d00c169c06a9"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "board_sha256": "3d8bca6229ae22ac713544c120c57d3fc8afcbec20876794ef2714e675c4913f",
+  "mask_F": 93,
+  "mask_B": 67,
+  "paste_F": 26,
+  "PTH_drills": 103,
+  "NPTH_drills": 4,
+  "bom_lines": 11,
+  "matched_designators": 21,
+  "wrong_position_rejected": true,
+  "attachments": {
+    "R4-BOM.xlsx": {
+      "bytes": 2730,
+      "sha256": "7df146aba7d2bd2bec53168113f1006d4444e6aff9edf8fa54a7f968bfa0c8e5"
+    },
+    "R4-Centroids.zip": {
+      "bytes": 803,
+      "sha256": "0d262da540f14daabc10478bbf98f425d04c78dd7d72654aef8c7a9e709b7665"
+    },
+    "R4-Gerbers.zip": {
+      "bytes": 80747,
+      "sha256": "a474dab2a191ffb04cdb7533044081b6da91d0ecf2b3e2f7860e688c5b0b0aae"
+    },
+    "R4-Notes.zip": {
+      "bytes": 4758,
+      "sha256": "e0e6711d5faddc534f6004ee83d00ceea65320e2d12d33a1fe142a056673dbc7"
+    }
+  }
+}

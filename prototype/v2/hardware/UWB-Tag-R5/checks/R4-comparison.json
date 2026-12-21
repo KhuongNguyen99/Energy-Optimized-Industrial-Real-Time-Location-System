@@ -1,0 +1,14 @@
+{
+  "source": "R4",
+  "pass_checks": true,
+  "baseline_board_sha256": "70f8772fc6f8b1b2b7da07a666177c2d7d299297e3250c88435cd91a9a039b0f",
+  "R5_board_sha256": "4d0ac9f89954498660af393ed2db1e0cf3200c1da80d6137591caedb46a61777",
+  "unchanged_edges": 8,
+  "unchanged_placements": 44,
+  "unchanged_BOM_except_U2_land_name": true,
+  "unchanged_flex": true,
+  "old_route_entries": 543,
+  "extra_ground_entries": 5,
+  "retained_pad_primitives": 171,
+  "removed_U2_pad_primitives": 3
+}
