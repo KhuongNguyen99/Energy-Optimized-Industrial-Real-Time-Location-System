@@ -1,26 +1,52 @@
 # Energy-Optimized Industrial Real-Time Location System
 
-[Project guide](Project-guide.md) · [Capacity study](prototype/v2/firmware/UWB-Anchor-R4/analysis/Results.md) · [Qualification plan](prototype/v2/docs/Qualification.md)
+[Features](#key-features) · [Applications](#industrial-applications) · [Targets](#design-targets) · [Documentation](#engineering-documentation)
 
-The system uses ultra-wideband (UWB) radio to locate personnel and mobile equipment inside factories and warehouses. Battery-powered tags send frequent signals during movement and conserve energy at rest.
+This system uses ultra-wideband (UWB) radio to locate personnel and mobile equipment inside factories and warehouses. Tags send frequent signals during movement and use less battery power at rest.
 
-![A forklift and a worker carry tags. Three fixed anchors receive the same UWB signal from the forklift.](shared/figures/indoor-positioning.svg)
+![A worker and a forklift carry tags. Three fixed anchors receive the same radio signal from the forklift.](shared/figures/indoor-positioning.svg)
 
-## Operating principle
+## Key features
 
-Personnel wear a small **tag** or attach it to equipment. Each tag sends a radio signal to fixed receivers called **anchors**.
+The **Version 1** prototype detects movement and estimates tag positions on the test bench. The **Version 2** design adds the following features. Integration and testing are pending.
 
-Each anchor records when the signal arrives. The system compares these times and uses the known anchor positions to estimate the location of the tag.
+| Feature | Intended benefit |
+| --- | --- |
+| **Wearable tag** | A compact badge or clip keeps the tag with the worker throughout a shift. |
+| **Wireless charging** | Crews can recharge tags on a pad without connecting a cable to each tag. |
+| **Battery monitoring** | Crews can use battery voltage readings to plan charging between shifts. |
+| **Contactless setup** | A phone with near-field communication (NFC) lets technicians set up each tag. |
+| **Bluetooth updates** | Technicians can install updates without opening the tag enclosure. |
+| **Direction sensing** | Fixed receivers can measure the direction of a signal to help locate a tag. |
+| **Network connection** | One network cable supplies power and carries data for each fixed receiver. |
 
-### Energy management
+## Industrial applications
 
-The tag continues to send frequent signals during brief stops. If it remains stationary, it sends fewer signals to extend the time between charges. The tag resumes frequent transmissions when it detects movement.
+The operator application is in the planning stage. These examples show how teams could use location data.
+
+- **Equipment dispatch** — A dispatcher finds the forklift nearest a loading bay before assigning a pickup.
+- **Personnel coordination** — A supervisor checks which maintenance team is closest to a stopped production line.
+- **Material flow** — A production planner compares how long tagged carts wait at each station to identify delays.
+- **Restricted areas** — A site manager reviews when personnel enter and leave a designated work area.
+- **Emergency drills** — A coordinator compares tag locations with the roll call at the assembly point.
+
+The prototype is for evaluation only. It has not been qualified for safety functions.
+
+## Energy management
+
+The tag sends frequent signals during brief stops. If the tag remains stationary, it sends fewer signals to extend the time between charges. It resumes frequent transmissions when it detects movement.
 
 ![Signals remain frequent during a brief stop. They become less frequent at rest and return to the original rate when movement resumes.](shared/figures/tag-activity.svg)
 
+## System operation
+
+1. A **tag** on a person or a vehicle sends a short radio signal.
+2. Fixed receivers called **anchors** record when the signal arrives.
+3. The system compares the arrival times and uses the known anchor locations to estimate the position of the tag.
+
 ## Design targets
 
-The following targets apply to Version 2. Each requires field verification.
+Site tests must confirm these Version 2 targets.
 
 | Measure | Target | Operating conditions |
 | --- | ---: | --- |
@@ -28,14 +54,14 @@ The following targets apply to Version 2. Each requires field verification.
 | Facility capacity | **5,000 tags** | Registered tags across all work areas |
 | Zone capacity | **1,000 tags** | Tags within range of the same group of anchors |
 
-The capacity study simulates a facility with up to 1,000 of its 5,000 tags in one zone. Site tests must confirm location accuracy and the time between updates as activity increases.
+The [capacity study](prototype/v2/firmware/UWB-Anchor-R4/analysis/Results.md) simulates a facility with 1,000 of its 5,000 tags in one zone. The field evaluation will measure location accuracy and the time between updates as activity increases.
 
-## Prototype status
+## Development roadmap
 
-**[Version 1 · Bench prototype](prototype/v1/README.md)**  
-The test setup uses two tags and three anchors to evaluate movement detection, signal timing and position estimates.
+- **[Version 1 · Bench prototype](prototype/v1/README.md)** — The test setup has two tags and three anchors.
+- **[Version 2 · Custom prototype](prototype/v2/README.md)** — The next steps are assembly, integration and calibration.
+- **Field evaluation** — The [qualification plan](prototype/v2/docs/Qualification.md) covers battery life, radio coverage and performance in busy work areas.
 
-**[Version 2 · Custom prototype](prototype/v2/README.md)**  
-The second prototype pairs a compact wearable tag with anchors designed to measure signal direction. Integration and calibration are pending.
+## Engineering documentation
 
-The operator application is planned. Deployment requires successful integration and field tests.
+[Project guide](Project-guide.md) · [Assembly guide](prototype/v1/docs/Build.md) · [Procurement](prototype/v2/docs/Procurement.md)
