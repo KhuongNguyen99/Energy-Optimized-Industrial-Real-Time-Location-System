@@ -1,0 +1,16 @@
+#access{max-width:410px}
+#access::backdrop{background:#050c15c9}
+#access h2{margin-top:16px;font-size:22px}
+#access input{margin-top:8px}
+#access button{width:100%;min-height:40px}
+#authError{color:var(--amber);font-size:13px}
+#localMap,#webMap{color:var(--mint);text-decoration:none}
+#localMap:hover,#webMap:hover{text-decoration:underline}
+.readLabel{color:var(--muted);font-size:12px;letter-spacing:.5px}
+#wire{font:12px var(--mono);color:var(--mint)}
+#wire.late{color:var(--amber)}
+#empty p{margin-bottom:0}
+@media(max-width:1100px){#health,.readLabel{display:none}}
+@media(max-width:760px){header{flex-wrap:wrap;min-height:64px;height:auto;padding:10px 12px;gap:10px}
+header .brand{border:0;margin-right:auto}#wire{font:11px var(--mono)}
+#localMap{font-size:12px}#copyCode,#logout{min-height:30px;font-size:12px;padding:0 10px}}

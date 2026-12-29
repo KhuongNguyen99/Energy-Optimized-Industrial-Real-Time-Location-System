@@ -1,8 +1,0 @@
-Tag-300 6 [1.60438, 1.48887, 1.48814]
-Anchor-800 6 [1.60438, 1.48887, 1.48814]
-Anchor-2200 6 [1.60438, 1.48887, 1.48814]
-4 [{'start_angle_z': (60.0, 2.85), 'end_angle_z': (60.0, 0.18), 'intervals': 28, 'minimum_sampled_gap_mm': 0.12, 'max_displacement_to_nearest_sample_mm': 0.047679, 'lower_bound_gap_mm': 0.072}, {'start_angle_z': (60.0, 0.18), 'end_angle_z': (0.0, 0.18), 'intervals': 40, 'minimum_sampled_gap_mm': 0.12, 'max_displacement_to_nearest_sample_mm': 0.033983, 'lower_bound_gap_mm': 0.085}, {'start_angle_z': (0.0, 0.18), 'end_angle_z': (0.0, 0.0), 'intervals': 5, 'minimum_sampled_gap_mm': 0.131, 'max_displacement_to_nearest_sample_mm': 0.018, 'lower_bound_gap_mm': 0.112}] 2
-11 [{'start_angle_z': (60.0, 2.85), 'end_angle_z': (60.0, 0.18), 'intervals': 28, 'minimum_sampled_gap_mm': 0.12, 'max_displacement_to_nearest_sample_mm': 0.047679, 'lower_bound_gap_mm': 0.072}, {'start_angle_z': (60.0, 0.18), 'end_angle_z': (0.0, 0.18), 'intervals': 40, 'minimum_sampled_gap_mm': 0.12, 'max_displacement_to_nearest_sample_mm': 0.033983, 'lower_bound_gap_mm': 0.085}, {'start_angle_z': (0.0, 0.18), 'end_angle_z': (0.0, 0.0), 'intervals': 5, 'minimum_sampled_gap_mm': 0.131, 'max_displacement_to_nearest_sample_mm': 0.018, 'lower_bound_gap_mm': 0.112}] 2
-Base 19 [0.328, 0.133, 0.158] 2
-Base 28.5 [0.191, 0.131, 0.158] 2
-Base 37.5 [0.328, 0.142, 0.158] 2

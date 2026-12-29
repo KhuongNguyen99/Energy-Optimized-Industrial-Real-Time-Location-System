@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>UWB Live Monitor</title>
+<link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./map.css">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://kiaglmdzrtakxcdxsbwp.supabase.co wss://kiaglmdzrtakxcdxsbwp.supabase.co; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="stylesheet" href="./monitor.css">
+<script defer src="./remote.js"></script><script defer src="./grid.js"></script><script defer src="./map.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="9" r="2"/><path d="M7.8 4.8a6 6 0 0 0 0 8.4m8.4-8.4a6 6 0 0 1 0 8.4M5 2a10 10 0 0 0 0 14m14-14a10 10 0 0 1 0 14m-7-5L8 22m4-11 4 11m-6-4h4"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18m6-18v18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z"/></symbol>
+<symbol id="i-ble" viewBox="0 0 24 24"><path d="m6 6 12 12-6 4V2l6 4L6 18"/></symbol>
+<symbol id="i-config" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H18a3 3 0 0 0 0-6H6a3 3 0 0 1 0-6h10.5"/></symbol>
+</svg>
+<header>
+  <div class="brand"><img alt="" src="./mark.svg" width="34" height="34"><h1>UWB Tracker</h1></div>
+  <div class="modes" hidden aria-label="Data source">
+    <button id="live" aria-pressed="true"><svg><use href="#i-ble"/></svg>Live</button>
+    <button id="demo" aria-pressed="false"><svg><use href="#i-play"/></svg>Demo</button>
+  </div>
+  <span class="readLabel">Read only</span><div class="spacer"></div>
+  <span id="wire"></span>
+  <a id="webMap" hidden target="_blank" rel="noopener noreferrer">Web monitor</a>
+  <a id="localMap" hidden href="http://127.0.0.1:8765/" target="_blank" rel="noopener">Local setup</a>
+  <button id="copyCode" hidden>Copy viewer code</button>
+  <button id="logout" hidden>Sign out</button>
+  <div id="health" role="status"><i></i><span>Connecting</span></div>
+  <button id="setup" hidden><svg><use href="#i-config"/></svg>Anchor setup</button>
+</header>
+<main>
+  <aside>
+    <section class="anchors">
+      <div class="heading"><h2>Anchors</h2><span id="count" class="count">0 / 4</span></div>
+      <div id="devices"></div>
+      <p id="scanNote" class="sub"></p>
+      <button id="connect" hidden disabled>Starting…</button>
+    </section>
+    <section class="tags">
+      <div class="heading"><h2>Tags</h2><span class="tiny">POSITION · m</span></div>
+      <div id="tags"></div>
+    </section>
+    <div class="bottom"><span>Uplink TDoA</span><span id="sync">0 synchronized</span></div>
+  </aside>
+  <article>
+    <div class="toolbar">
+      <h2><svg><use href="#i-grid"/></svg>Floor map</h2>
+      <span id="demoFlag" hidden>Simulated</span><div class="spacer"></div>
+      <button id="trails" aria-pressed="true"><svg><use href="#i-route"/></svg>Trails</button>
+      <button id="sigma" aria-pressed="false" title="Model XY standard deviation, not measured accuracy"><svg><use href="#i-cross"/></svg>Uncertainty</button>
+      <button id="export" class="icon" title="Save a 10 cm per pixel PNG of the visible map" aria-label="Save PNG"><svg><use href="#i-save"/></svg></button>
+    </div>
+    <div class="viewport" id="viewport">
+      <canvas id="grid" tabindex="0" aria-label="XY floor grid. Drag to pan or use the arrow keys. Scroll to zoom. Press 1 for ten centimeters per pixel."></canvas>
+      <div id="empty" hidden>
+        <svg class="diagram" viewBox="0 0 112 66" aria-hidden="true">
+        <path d="M15 14H97V53H15Z" fill="#42dfbf0a" stroke-dasharray="4 4" stroke="#427272"/>
+        <path d="M15 14 64 31 97 14M15 53 64 31 97 53" stroke="#325a61" />
+        <g fill="#0c2929" stroke="#46dabc"><rect x="10" y="9" width="10" height="10" rx="2"/><rect x="92" y="9" width="10" height="10" rx="2"/><rect x="10" y="48" width="10" height="10" rx="2"/><rect x="92" y="48" width="10" height="10" rx="2"/></g>
+        <circle cx="64" cy="31" r="10" fill="#49e2c122" stroke="#49e2c155"/><circle cx="64" cy="31" r="4" fill="#49e2c1"/></svg>
+        <h3>Waiting for floor measurements</h3>
+        <p>The gateway needs all four antenna locations and the tag height before it can estimate positions.</p>
+        <div hidden><button class="primary" id="measure">Enter measurements</button><button id="preview">Try demo</button></div>
+      </div>
+      <div class="zoom">
+        <button id="plus" title="Zoom in (+)" aria-label="Zoom in"><svg><use href="#i-plus"/></svg></button>
+        <button id="minus" title="Zoom out (−)" aria-label="Zoom out"><svg><use href="#i-minus"/></svg></button>
+        <button id="fit" title="Fit all devices (F)" aria-label="Fit all devices"><svg><use href="#i-fit"/></svg></button>
+        <button id="native" title="10 cm per pixel (1)">1×</button>
+      </div>
+      <div id="tip" hidden></div>
+      <div id="alert" hidden role="alert"></div>
+    </div>
+    <footer>
+      <span class="coords"><svg><use href="#i-cross"/></svg><span id="cursor">X — &nbsp; Y —</span></span>
+      <div class="spacer"></div>
+      <span id="scale">10 cm/px</span><span id="zoomLevel">1×</span>
+    </footer>
+  </article>
+</main>
+<dialog id="dialog">
+  <form id="layout">
+    <div class="heading"><h2>Anchor setup</h2><button class="icon" id="close" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+    <p>Measure in meters from one origin, such as the floor directly below A1. X points right, Y points up on the map and Z is height above the floor.</p>
+    <div class="formGrid" id="fields"></div>
+    <label class="height">Tag height <span>Shared by T1 and T2</span><input id="height" type="number" step="any" required aria-label="Tag height in meters"><b>m</b></label>
+    <details><summary>Timing bias</summary><p>Leave at zero unless calibrated. A positive bias compensates for a late arrival.</p><div id="bias"></div></details>
+    <p id="validation" role="alert"></p>
+    <div class="actions"><button id="cancel" type="button">Cancel</button><button class="primary" type="submit">Save layout</button></div>
+  </form>
+</dialog>
+<dialog id="access">
+<form id="signin">
+  <img width="42" height="42" src="./mark.svg" alt="">
+  <h2>UWB Live Monitor</h2>
+  <p>On the receiver PC, open <b>UWB Cloud.cmd</b> and choose <b>Copy viewer code</b>. Paste the code below to view the map.</p>
+  <label>Viewer code<input autocomplete="off" spellcheck="false" id="pair" type="password" required maxlength="90"></label>
+  <p id="authError" role="alert"></p>
+  <button type="submit" class="primary">View live map</button>
+</form></dialog>
+</body></html>

@@ -1,3 +1,0 @@
-(kicad_wks (version 20231118) (generator "uwb_harness")
-    (setup (textsize 1.5 1.5) (linewidth 0.15) (textlinewidth 0.15) (left_margin 9) (right_margin 9) (top_margin 9) (bottom_margin 9))
-    (rect (name "border") (start 0 0 ltcorner) (end 0 0 rbcorner) (linewidth 0.2)))

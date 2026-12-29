@@ -1,5 +1,0 @@
-R11-H2D-Three-lids: PASS 26 counter/layer checks
-R11-H2D-Six-lids: PASS 52 counter/layer checks
-R11-H2D-Tag-300: PASS 5 counter/layer checks
-R11-H2D-Anchor-800: PASS 13 counter/layer checks
-R11-H2D-Anchor-2200: PASS 8 counter/layer checks

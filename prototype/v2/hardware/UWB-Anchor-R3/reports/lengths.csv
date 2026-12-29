@@ -1,6 +1,0 @@
-signal,R2 planar mm,R3 planar mm,R2 vias,R3 vias,reduction percent
-SCK,87.652,27.109,1,0,69.1
-MISO,80.389,30.151,0,0,62.5
-MOSI,74.721,22.047,0,1,70.5
-CS,114.567,51.916,1,1,54.7
-IRQ,75.77,25.59,1,0,66.2

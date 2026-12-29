@@ -1,8 +1,0 @@
-RFQ ONLY - 5 PCBs. No fabrication release.
-126 x 112 mm board outline centreline, 4 layers, nominal 1.6 mm.
-Quote assumptions: FR-4 TG150, 1 oz outer and inner copper, lead-free HASL, green mask, white silk.
-Layers: F.Cu / In1.Cu / In2.Cu / B.Cu. Both inner planes GND.
-Min track 0.25 mm, design clearance 0.20 mm, min drill 0.30 mm.
-PTH drills: 20 x 0.30 mm; 59 x 1.00 mm; 8 x 1.10 mm. NPTH: 4 x 3.20 mm.
-RFQ copy corrects missing top/bottom mask openings on 67 THT pads. Copper and drills unchanged.
-Physical module/socket fit check remains required before fabrication release.

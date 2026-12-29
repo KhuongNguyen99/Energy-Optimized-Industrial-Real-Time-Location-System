@@ -1,6 +1,0 @@
-feature,event_uC,events_per_s,additional_mAh_year,evidence
-BLE at one advertisement each second,13,1,113.88,OEM approximate13uC event repeated at assumed rate
-BLE at one advertisement each minute,13,0.016666666666666666,1.8980000000000004,OEM approximate13uC event repeated at assumed rate
-BLE accompanying each15s UWB report,13,0.06666666666666667,7.592000000000001,Additional to100uC target unless included in measured report
-Extra10ms channel5 RX each15s,720,0.06666666666666667,420.48,Illustration using indicative72mA current not guaranteed waveform
-LED1mA for5ms each15s,5,0.06666666666666667,2.92,Assumed LED pulse not selected design requirement

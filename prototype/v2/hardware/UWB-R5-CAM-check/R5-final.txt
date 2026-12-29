@@ -1,9 +1,0 @@
-F copper_pad: 0 contacts; min 0.255000 mm at via (2.8, 5.75) / opening (1.995, 6.48)
-F mask: 0 contacts; min 0.205000 mm at via (2.8, 5.75) / opening (1.995, 6.48)
-F paste: 0 contacts; min 0.255000 mm at via (2.8, 5.75) / opening (1.995, 6.48)
-F via_land_to_copper_pad: 0 contacts; min 0.130000 mm at via (2.8, 5.75) / opening (1.995, 6.48)
-B copper_pad: 0 contacts; min 0.260227 mm at via (4.7, 3.65) / opening (5.33, 3.85)
-B mask: 0 contacts; min 0.260227 mm at via (4.7, 3.65) / opening (5.33, 3.85)
-B paste: 0 contacts; min 0.260227 mm at via (4.7, 3.65) / opening (5.33, 3.85)
-B via_land_to_copper_pad: 0 contacts; min 0.135227 mm at via (4.7, 3.65) / opening (5.33, 3.85)
-73 plated holes checked (including 0 ComponentDrill thermal holes); PASS; D:\UWB development board\UWB-R5-CAM-check\R5-final.json
