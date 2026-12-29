@@ -1,6 +1,6 @@
 #access{max-width:410px}
 #access::backdrop{background:#050c15c9}
-#access h2{margin-top:16px;font-size:22px}
+#access h2{margin:16px 0 22px;font-size:22px}
 #access input{margin-top:8px}
 #access button{width:100%;min-height:40px}
 #authError{color:var(--amber);font-size:13px}
