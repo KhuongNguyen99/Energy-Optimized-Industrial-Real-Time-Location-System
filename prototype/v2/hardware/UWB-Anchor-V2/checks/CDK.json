@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "file": "CDK.step",
+  "sha256": "c73aa1b9d8a968d51a3202876ba5508a5a809a83ab69f2b257e1240ccd87e70c",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 1,
+  "solid_count": 20,
+  "bounds_mm": [
+    [
+      -2.4881148,
+      -54.0,
+      -1.32
+    ],
+    [
+      43.13,
+      8.91,
+      10.34
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "A1_CDK_community_model/A1_CDK_community_model[1]",
+      "solid_count": 20,
+      "bounds_mm": [
+        [
+          -2.4881148,
+          -54.0,
+          -1.32
+        ],
+        [
+          43.13,
+          8.91,
+          10.34
+        ]
+      ]
+    }
+  ]
+}

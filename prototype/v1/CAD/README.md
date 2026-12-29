@@ -2,7 +2,9 @@
 
 [Prototype overview](../README.md) · [Assembly guide](../docs/Build.md)
 
-Use **[enclosures-M3-R11](enclosures-M3-R11/README.md)** for the current parts. Open the [interactive preview](enclosures-M3-R11/Preview.html) or the [standalone viewer](UWB-R11-Share/UWB-Enclosures-R11.html).
+For the **Anchor-2200**, use the [R12 charger-retaining base](enclosures-M3-R12/README.md) with the R11 keeper, deck and lid. [Print the replacement base](enclosures-M3-R12/Print/Anchor-2200-R12-Base.3mf) or [try the fit sample](enclosures-M3-R12/Print/Anchor-2200-R12-Fit-Sample.stl). The older multi-base plates and viewers still show the R11 charger pocket.
+
+Use **[enclosures-M3-R11](enclosures-M3-R11/README.md)** for the remaining parts. Open the [R11 interactive preview](enclosures-M3-R11/Preview.html) or the [standalone viewer](UWB-R11-Share/UWB-Enclosures-R11.html).
 
 | Task | Files |
 |---|---|

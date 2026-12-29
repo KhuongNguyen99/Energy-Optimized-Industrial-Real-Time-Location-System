@@ -29,13 +29,36 @@ class UpdateUplinkTests(unittest.TestCase):
         os.chdir(self.root / 'build')
         self.addCleanup(os.chdir, self.cwd)
 
+    def test_current_assignments_have_distinct_boards(self):
+        self.assertEqual(probe.PROBES[1], 760230792)
+        self.assertEqual(probe.PROBES[2], 760228835)
+        self.assertEqual(probe.PROBES[3], 760229110)
+        self.assertEqual(probe.PROBES[4], 760228979)
+        self.assertEqual(probe.PROBES[5], 760230830)
+        self.assertEqual(probe.PROBES[6], 760230828)
+        self.assertEqual(len(set(probe.PROBES.values())), len(probe.PROBES))
+
+    def test_role_rejects_other_boards_before_backup(self):
+        for role, serial in ((2, 760230792), (3, 760230830), (3, 760228835),
+                             (4, 760229110), (4, 760230792), (1, 760228979),
+                             (5, 760229110), (5, 760230828), (6, 760230830)):
+            with self.subTest(role=role, serial=serial), \
+                    patch.object(update_anchors, 'root', self.root), \
+                    patch.object(update_anchors, 'validated_image', return_value=b'NEW'), \
+                    patch.object(update_anchors, 'cmd', return_value=f'S/N: {serial}\n10000100 = 00052833\n') as command, \
+                    patch.object(update_anchors, 'run') as flash:
+                with self.assertRaisesRegex(RuntimeError, 'part check failed'):
+                    update_anchors.update(role, True)
+                command.assert_called_once_with(role, f'identify-{probe.NAMES[role]}', ['mem32 0x10000100 1'])
+                flash.assert_not_called()
+
     def test_wrong_serial_stops_before_backup(self):
         with patch.object(update_anchors, 'root', self.root), \
                 patch.object(update_anchors, 'validated_image', return_value=b'NEW'), \
                 patch.object(update_anchors, 'cmd', return_value='S/N: 760228835\n10000100 = 00052833\n') as command, \
                 patch.object(update_anchors, 'run') as flash:
             with self.assertRaisesRegex(RuntimeError, 'part check failed'):
-                update_anchors.update(5, True)
+                update_anchors.update(6, True)
         self.assertEqual(command.call_count, 1)
         flash.assert_not_called()
 
@@ -57,13 +80,13 @@ class UpdateUplinkTests(unittest.TestCase):
                 patch.object(update_anchors, 'validated_image', return_value=image), \
                 patch.object(update_anchors, 'cmd', side_effect=fake_cmd), \
                 patch.object(update_anchors, 'run') as flash:
-            update_anchors.update(5, True)
-        self.assertEqual(captured, ['identify-T1', 'backup-T1'])
+            update_anchors.update(6, True)
+        self.assertEqual(captured, ['identify-T2', 'backup-T2'])
         self.assertEqual(recovery.read_bytes(), b'FACTORY RECOVERY')
         backup = flash.call_args.kwargs['current_backup']
         self.assertEqual(backup.read_bytes()[:3], b'OLD')
         self.assertEqual(backup.stat().st_size, 524288)
-        flash.assert_called_once_with(5, 'flash', current_backup=backup)
+        flash.assert_called_once_with(6, 'flash', current_backup=backup)
 
     def test_up_to_date_image_skips_flash(self):
         def fake_cmd(role, label, steps):
@@ -75,7 +98,7 @@ class UpdateUplinkTests(unittest.TestCase):
                 patch.object(update_anchors, 'validated_image', return_value=b'NEW'), \
                 patch.object(update_anchors, 'cmd', side_effect=fake_cmd), \
                 patch.object(update_anchors, 'run') as flash:
-            update_anchors.update(5, True)
+            update_anchors.update(6, True)
         flash.assert_not_called()
         self.assertFalse((self.workspace / 'backups/760230828-flash.bin').exists())
 
@@ -95,10 +118,11 @@ class UpdateUplinkTests(unittest.TestCase):
 
     def test_runtime_role_id_required_after_verify(self):
         (self.root / 'build/1.map').write_text('0x200068bc diag\n')
-        recovery = self.workspace / 'backups/760228979-flash.bin'
+        serial = probe.PROBES[1]
+        recovery = self.workspace / f'backups/{serial}-flash.bin'
         recovery.parent.mkdir()
         recovery.write_bytes(b'FACTORY RECOVERY')
-        backup = self.workspace / 'backups/A1-760228979-current.bin'
+        backup = self.workspace / f'backups/A1-{serial}-current.bin'
         backup.write_bytes(bytes(524288))
 
         class FakeHex:
@@ -116,7 +140,7 @@ class UpdateUplinkTests(unittest.TestCase):
         class Result:
             returncode = 0
             def __init__(self, role_id):
-                self.stdout = (f'S/N: 760228979\n10000100 = 00052833\n'
+                self.stdout = (f'S/N: {serial}\n10000100 = 00052833\n'
                                f'Verify successful.\n200068BC = {role_id:08X} 00000000\n').encode()
 
         with patch.object(probe, 'root', self.root), patch.object(probe, 'IntelHex', FakeHex), \

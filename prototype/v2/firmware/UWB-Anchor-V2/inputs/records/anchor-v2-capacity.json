@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "analysis/capacity.py": "3356163377fec1939e149c7234aea01f4ddc5f5890ee06b6a1480f58a9bc5e6d",
+    "analysis/test_capacity.py": "7803876d016fe3e876a4cfbe46c5264bcc9305dc05cb942798a2ed88a6ed0c9b",
+    "bridge/bridge_core.h": "92ad6977b34ab4d09e864951e2400345bb644b0d86389a31d4a6cef76807df9d",
+    "common/wire.h": "ccccaead6cf81546f88d41ca6593693f904d339ac47e71b0003d8e0ea672939f",
+    "radio/schedule.h": "4b7db9031280cd2fe5fe597fe8fadfb5612834814c0db7dfa07dfcb9ac61a65d"
+  },
+  "outputs": {
+    "analysis/Results.md": "f05b02062df98b02137cf89714cf88f686750833977990c3814d8de8620b7f96",
+    "analysis/scenarios.csv": "dc6c13101e688057baa63595905446d75ac66dc813a28850cb24ec6f6d12a46c",
+    "analysis/transport.csv": "07f2840e8f037c26e0119d4475aa5fecbe789ac1c4697777eef8ff80574c67a1"
+  },
+  "schema": 1,
+  "source": "60 s deterministic simulation and independent collision sanity check. Actual RF performance unverified."
+}

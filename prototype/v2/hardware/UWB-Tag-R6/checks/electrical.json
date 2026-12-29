@@ -1,0 +1,307 @@
+{
+  "thermal": {
+    "initial_sensor_stop_margin_mV_cold_hot": [
+      152.4269,
+      9.8285
+    ],
+    "sensor_estimates_C_low_typ_high": {
+      "cold_stop": [
+        2.45,
+        5.32,
+        8.0
+      ],
+      "cold_recover": [
+        5.47,
+        8.44,
+        11.25
+      ],
+      "hot_stop": [
+        36.71,
+        40.04,
+        43.65
+      ],
+      "hot_recover": [
+        33.58,
+        36.57,
+        39.77
+      ]
+    },
+    "recovery_15C_and_30C_margin_mV": [
+      150.575,
+      43.856
+    ],
+    "illustrative_additional_3pct_drift_and_10ohm_series_hot_margin_mV_cold_hot": [
+      115.3757,
+      4.4527
+    ],
+    "deliberate_old_3435K_substitution_margin_mV_approx_should_fail": [
+      -83.9676,
+      -17.7374
+    ],
+    "exclusions": "thermal contact, lag, gradients, leakage and actual life drift"
+  },
+  "adc": {
+    "R2": {
+      "Rth_ohm": 2221782.1782178218,
+      "ratio": 0.32673267326732675,
+      "at_4V2_V": 1.3722772277227724,
+      "tau_us": 222178.21782178216,
+      "t99_us": 1023168.5046888393,
+      "step_fraction_at_us": {
+        "20": 9.001377382907549e-05,
+        "80": 0.00036000648335670157,
+        "100": 0.00044998785164360725,
+        "1000": 0.004490777433946539
+      }
+    },
+    "R6": {
+      "Rth_ohm": 22217.821782178216,
+      "ratio": 0.32673267326732675,
+      "at_4V2_V": 1.3722772277227724,
+      "tau_us": 2.2217821782178215,
+      "t99_us": 10.231685046888392,
+      "step_fraction_at_us": {
+        "20": 0.999876809981793,
+        "80": 0.9999999999999998,
+        "100": 1.0,
+        "1000": 1.0
+      }
+    },
+    "R6_plus_0p1pct_R_5pct_C_and_50pF_stray_assumption": {
+      "Rth_ohm": 22240.039603960395,
+      "ratio": 0.3267326732673268,
+      "at_4V2_V": 1.3722772277227726,
+      "tau_us": 3.447206138613861,
+      "t99_us": 15.874970934499686,
+      "step_fraction_at_us": {
+        "20": 0.9969778894473666,
+        "80": 0.9999999999165855,
+        "100": 0.9999999999997479,
+        "1000": 1.0
+      }
+    },
+    "min_pulse_evaluated_us": 100,
+    "sample_interval_us": 20,
+    "acquisition_us": 10,
+    "nominal_enabled_divider_uA": 41.584158415841586,
+    "monitor_only_typ_uA_at_2ms_on_2Hz": 0.2982966336633664,
+    "excluded": "ADC, clocks, start time variation, leakage, conversion accuracy, parasitics and other loads"
+  },
+  "charge": {
+    "R1_ohms": 5000.0,
+    "gain_and_R1_initial_mA": [
+      53.94605394605395,
+      60.0,
+      66.06606606606607
+    ],
+    "with_60K_resistor_excursion_mA": [
+      53.86533665835412,
+      60.0,
+      66.16541353383458
+    ],
+    "fast_charge_C": 0.2,
+    "standard_mA": 60,
+    "max_mA": 150,
+    "precharge_typ_mA": 12.0,
+    "termination_typ_mA": 6.0,
+    "ideal_CC_comparison_hours": 5.0,
+    "fast_timer_hours_min_typ_max": [
+      9.5,
+      10,
+      10.5
+    ],
+    "PCM_overvoltage_min_V": 4.2250000000000005,
+    "charger_V_max_25C": 4.221,
+    "charger_V_max_full_Tj": 4.2336,
+    "full_Tj_protection_overlap_mV": 8.6,
+    "qualification": "Shared OUT, PCM, charger and TS behavior require measurements."
+  },
+  "U3": {
+    "part": "TPS78330DDCR",
+    "capacitors_nominal_uF": {
+      "V3": {
+        "C1": 0.1,
+        "C2": 10.0,
+        "C6": 10.0,
+        "C7": 0.1,
+        "C9": 1.0,
+        "C12": 0.1
+      },
+      "VNFC": {
+        "C8": 0.1,
+        "C10": 0.1
+      },
+      "VBAT": {
+        "C4": 4.7,
+        "C5": 1.0
+      }
+    },
+    "carrier_V3_nom_uF": 21.3,
+    "additional_switched_uF": 0.2,
+    "C5_required_uF": 0.1,
+    "C6_required_uF": 1,
+    "ESR_must_be_below_ohms": 1,
+    "example_bias_and_age_retained": 0.3,
+    "C5_example_min_uF": 0.22949999999999998,
+    "C6_example_min_uF": 2.295,
+    "screen_conditions": "3.5 to 5.5 V input, 100 uA to 150 mA for +/-3% DC. Pulse sensitivity uses C6 only, 100 mOhm ESR and no incremental LDO response.",
+    "qualified_dc_output_V": [
+      2.91,
+      3.09
+    ],
+    "module_operating_V": [
+      2.5,
+      3.6
+    ],
+    "rated_mA": 150,
+    "dropout_max_mV_at_150mA": 250,
+    "no_response_examples": [
+      {
+        "mA": 45,
+        "us": 2,
+        "V": 2.8663,
+        "above_2p5": true
+      },
+      {
+        "mA": 45,
+        "us": 5,
+        "V": 2.8075,
+        "above_2p5": true
+      },
+      {
+        "mA": 45,
+        "us": 10,
+        "V": 2.7094,
+        "above_2p5": true
+      },
+      {
+        "mA": 100,
+        "us": 2,
+        "V": 2.8129,
+        "above_2p5": true
+      },
+      {
+        "mA": 100,
+        "us": 5,
+        "V": 2.6821,
+        "above_2p5": true
+      },
+      {
+        "mA": 100,
+        "us": 10,
+        "V": 2.4643,
+        "above_2p5": false
+      },
+      {
+        "mA": 150,
+        "us": 2,
+        "V": 2.7643,
+        "above_2p5": true
+      },
+      {
+        "mA": 150,
+        "us": 5,
+        "V": 2.5682,
+        "above_2p5": true
+      },
+      {
+        "mA": 150,
+        "us": 10,
+        "V": 2.2414,
+        "above_2p5": false
+      }
+    ],
+    "100mA_hold_to_2p5_us": 9.180000000000001,
+    "thermal_screen_degC_at_100mA_45C_4p2V": 69.897,
+    "status": "Design calculation only. Measure effective capacitance, ESR, cold startup, ramp, sleep and TX/RX at U1.12."
+  },
+  "year_example": {
+    "typ_no_load_Iq_change_uA": 0.39499999999999996,
+    "annual_delta_mAh": 3.4602,
+    "total_reports": 3396000.0,
+    "base_uA": 15.395,
+    "service_mAh": 5,
+    "incremental_report_uC": 100,
+    "usable_mAh": 240.0,
+    "total_mAh": 234.19353333333333,
+    "remaining_mAh": 5.806466666666665,
+    "max_uC_per_report_at_assumed_base": 106.15526501766784,
+    "status": "Assumptions only. No claim of measured time or peak current."
+  },
+  "ts_tap": {
+    "ratio": 0.1622103386809269,
+    "low_high_ratio": [
+      0.15951061456470547,
+      0.16494678846395433
+    ],
+    "r_source_nom_ohm": 762388.5918003565,
+    "r_source_ohm_40k_sensor_high_1pct": 771057.5874940853,
+    "adc_40us_max_ohm": 800000,
+    "tau_1pct_R_10pct_C_ms": 3.986367727344421,
+    "settle_99p9_ms": 27.53685271252745,
+    "adc_mV_disabled_max_active_min_active_max_open_min": [
+      9.89680730783726,
+      28.073868163388163,
+      179.79199942571023,
+      366.8744134988226
+    ],
+    "gate_mV": [
+      18,
+      215
+    ],
+    "gate_delay_ms": 100,
+    "leakage_10nA_error_mV": 7.7105758749408535,
+    "10Mohm_probe_loss_pct": 7.083823310200905,
+    "ADC_stuck_3p6V_hot_stop_margin_mV": 6.60101756201675,
+    "ADC_grounded_cold_stop_margin_mV": 150.9542976061225,
+    "limits": "Initial tolerances, ideal ADC. No simultaneous faults, electrode contamination, TS clamp dynamics or leakage included. Verify on the assembled board."
+  },
+  "indicators": {
+    "channels": {
+      "R13": {
+        "R_ohm": 3300.0,
+        "assumed_Vf_V": 1.9,
+        "example_mA": 0.3181818181818182,
+        "shorted_die_3p09V_Rlow_mA": 0.945821854912764,
+        "pessimistic_headroom_mA": 0.10801080108010808
+      },
+      "R12": {
+        "R_ohm": 2200.0,
+        "assumed_Vf_V": 2.55,
+        "example_mA": 0.1818181818181819,
+        "shorted_die_3p09V_Rlow_mA": 1.418732782369146,
+        "pessimistic_headroom_mA": 0.0
+      },
+      "R16": {
+        "R_ohm": 3300.0,
+        "assumed_Vf_V": 1.9,
+        "example_mA": 0.3181818181818182,
+        "shorted_die_3p09V_Rlow_mA": 0.945821854912764,
+        "pessimistic_headroom_mA": 0.10801080108010808
+      },
+      "R17": {
+        "R_ohm": 2200.0,
+        "assumed_Vf_V": 2.55,
+        "example_mA": 0.1818181818181819,
+        "shorted_die_3p09V_Rlow_mA": 1.418732782369146,
+        "pessimistic_headroom_mA": 0.0
+      },
+      "R18": {
+        "R_ohm": 2200.0,
+        "assumed_Vf_V": 2.55,
+        "example_mA": 0.1818181818181819,
+        "shorted_die_3p09V_Rlow_mA": 1.418732782369146,
+        "pessimistic_headroom_mA": 0.0
+      }
+    },
+    "assumed_GPIO_drop_V": 0.05,
+    "blink_duty_fraction": 0.002,
+    "blink_average_uA_while_low": 0.6363636363636364,
+    "charging_red_plus_PG_STAT_pullups_mA": 0.9181818181818182,
+    "full_RGB_mA": 0.681818181818182,
+    "example_charging_red_2_pullups_and_RGB_mA": 1.6,
+    "14_days_low_and_RGB_10s_daily_mAh": 0.9051060606060608,
+    "remaining_if_additional_to_service_mAh": 4.901360606060605,
+    "limits": "No LED duty assumed in sleep. Example excludes MCU wake, ADC, base changes, charger cycling, temperature and optical bin spread. Confirm brightness under the cover and current at the pack."
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "inputs": {
+    "Anchor-2200.step": "53315789a26bd36cc1a7172d7ad840bf76cb3c8b476160a14369b7e9f7898e54",
+    "R12-board.step": "ea82b2af1605157a83e1179a45448ef268a3ad46574c489b1cb5f04c2fcb0c09"
+  },
+  "summary": {
+    "status": "pass",
+    "minimum_mm": 0.2,
+    "measured_mm": 0.29999999999999716,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "settings": {
+    "translate_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 0.2
+  },
+  "pairs": [
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Charger[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.29999999999999716,
+      "closest_mm": [
+        [
+          50.11,
+          -63.8,
+          5.17
+        ],
+        [
+          50.11,
+          -63.5,
+          5.17
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Keeper[1]",
+      "moving": "moving/Charger[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.4299999999999997,
+      "closest_mm": [
+        [
+          49.49,
+          -52.43,
+          5.6
+        ],
+        [
+          49.49,
+          -52.43,
+          5.17
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Keeper[1]",
+      "moving": "moving/Ports[1]/SOLID[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.7299999999999969,
+      "closest_mm": [
+        [
+          48.65,
+          -59.73,
+          7.8
+        ],
+        [
+          47.92,
+          -59.73,
+          7.8
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Ports[1]/SOLID[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.8299999999999983,
+      "closest_mm": [
+        [
+          48.75,
+          -64.5,
+          6.12
+        ],
+        [
+          47.92,
+          -64.5,
+          6.12
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Ports[1]/SOLID[2]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.37,
+      "closest_mm": [
+        [
+          40.9,
+          -55.2,
+          2.8
+        ],
+        [
+          40.9,
+          -55.2,
+          5.17
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Keeper[1]",
+      "moving": "moving/Ports[1]/SOLID[2]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.850438562747844,
+      "closest_mm": [
+        [
+          48.65,
+          -51.17,
+          7.8
+        ],
+        [
+          46.0,
+          -51.17,
+          6.75
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/Ports[1]/SOLID[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 6.620000000000001,
+      "closest_mm": [
+        [
+          38.98,
+          -64.9,
+          15.05
+        ],
+        [
+          38.98,
+          -64.9,
+          8.43
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/Ports[1]/SOLID[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 7.975644174610599,
+      "closest_mm": [
+        [
+          39.18,
+          -65.4,
+          16.4
+        ],
+        [
+          39.18,
+          -65.1,
+          8.43
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/Ports[1]/SOLID[2]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 8.3,
+      "closest_mm": [
+        [
+          40.9,
+          -55.2,
+          15.05
+        ],
+        [
+          40.9,
+          -55.2,
+          6.75
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Deck[1]",
+      "moving": "moving/Charger[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 9.88,
+      "closest_mm": [
+        [
+          36.7,
+          -63.41,
+          15.05
+        ],
+        [
+          36.7,
+          -63.41,
+          5.17
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/Ports[1]/SOLID[2]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 10.961865717112211,
+      "closest_mm": [
+        [
+          51.2,
+          -55.2,
+          16.4
+        ],
+        [
+          46.0,
+          -55.2,
+          6.75
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Lid[1]",
+      "moving": "moving/Charger[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 11.259742105878514,
+      "closest_mm": [
+        [
+          50.9304659,
+          -63.7986418,
+          16.4
+        ],
+        [
+          50.1913364,
+          -63.4485278,
+          5.17
+        ]
+      ],
+      "intersections": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "fabrication_sha256": "f795226b2b893c56f003e06030a1bd41cb306538ae969c750fcf35d452741472",
+  "PE_hash_match": true,
+  "full_references": 49,
+  "fitted": 44,
+  "top": 10,
+  "LED_lands_copper_mask_paste_checked": 8,
+  "via_count": 75,
+  "clearances_mm": {
+    "F": {
+      "via_land_to_copper_pad": 0.13,
+      "copper_pad": 0.255,
+      "mask": 0.205,
+      "paste": 0.255
+    },
+    "B": {
+      "via_land_to_copper_pad": 0.1354016,
+      "copper_pad": 0.2604005,
+      "mask": 0.2604005,
+      "paste": 0.2604005
+    }
+  },
+  "CAM_aliases": {
+    "Tag-PTH.drl": "Tag-PTH.drl",
+    "Tag-F_Cu.gbr": "Tag-F_Cu.gtl",
+    "Tag-F_Mask.gbr": "Tag-F_Mask.gts",
+    "Tag-F_Paste.gbr": "Tag-F_Paste.gtp",
+    "Tag-B_Cu.gbr": "Tag-B_Cu.gbl",
+    "Tag-B_Mask.gbr": "Tag-B_Mask.gbs",
+    "Tag-B_Paste.gbr": "Tag-B_Paste.gbp"
+  }
+}

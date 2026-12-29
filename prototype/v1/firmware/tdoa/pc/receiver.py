@@ -334,7 +334,8 @@ class Output:
             self.file.close()
 
 
-async def run(args):
+async def run(args, *, output=None, on_link=None):
+    """Run the receiver. An embedded display can consume events and BLE state."""
     from bleak import BleakClient, BleakScanner
 
     selected = sorted(set(args.anchors))
@@ -348,7 +349,7 @@ async def run(args):
         if not path.exists() and path.with_suffix(".json").exists():
             path = path.with_suffix(".json")
     watch = GeometryWatch(path, selected) if path else None
-    out = Output(args.log)
+    out = Output(args.log) if output is None else output
     out.live = args.live
     if args.live:
         print("DWM3001CDK  |  UWB and motion BLE monitor  |  Ctrl+C to stop")
@@ -363,6 +364,7 @@ async def run(args):
 
     async def connection(anchor, device):
         name = f"UWB-A{anchor}"
+        failure = None
         try:
             async with BleakClient(device, timeout=12) as client:
                 out.emit({"type": "status", "anchor": anchor, "message": f"connected {name}"})
@@ -371,13 +373,18 @@ async def run(args):
                     queue.put_nowait((anchor, bytes(data)))
 
                 await client.start_notify(NOTIFY_UUID, on_notify)
+                if on_link:
+                    on_link(anchor, "connected")
                 while client.is_connected:
                     await asyncio.sleep(0.5)
         except asyncio.CancelledError:
             raise
         except Exception as exc:
+            failure = str(exc)
             out.emit({"type": "status", "anchor": anchor, "message": f"{name} disconnected: {exc}"})
         finally:
+            if on_link:
+                on_link(anchor, "retrying", error=failure)
             out.emit({"type": "status", "anchor": anchor, "message": f"{name} awaiting reconnect"})
 
     async def scan_loop():
@@ -387,16 +394,23 @@ async def run(args):
                 continue
             try:
                 found = await BleakScanner.discover(timeout=4.0, return_adv=True)
+                if on_link:
+                    on_link(None, "scanned")
                 for device, adv in found.values():
                     name = adv.local_name or device.name or ""
                     if not name.startswith("UWB-A") or name[5:] not in ("1", "2", "3", "4"):
                         continue
                     anchor = int(name[5:])
                     if anchor in selected and (anchor not in workers or workers[anchor].done()):
+                        if on_link:
+                            on_link(anchor, "connecting", rssi=getattr(adv, "rssi", None),
+                                    address=getattr(device, "address", None))
                         workers[anchor] = asyncio.create_task(connection(anchor, device))
             except asyncio.CancelledError:
                 raise
             except Exception as exc:
+                if on_link:
+                    on_link(None, "failed", error=str(exc))
                 out.emit({"type": "status", "message": f"BLE scan failed: {exc}"})
             await asyncio.sleep(2)
 
@@ -409,6 +423,8 @@ async def run(args):
                 if message:
                     positions = watch.stream
                     uplink_positions = watch.uplink_stream
+                    if on_link:
+                        on_link(None, "geometry", geometry=positions.tracker.geometry if positions else None)
                     out.emit({"type": "status", "message": message})
             if positions:
                 for event in positions.flush(time.monotonic()):

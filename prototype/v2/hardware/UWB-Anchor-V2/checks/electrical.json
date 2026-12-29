@@ -1,0 +1,43 @@
+{
+  "harness": "matches both drawings and firmware pins",
+  "faults_rejected": [
+    "VBUS",
+    "GP0"
+  ],
+  "cases": {
+    "planning_floor": {
+      "assumed_vsys_V": 4.35,
+      "buck_input_floor_V": 3.825,
+      "peak_total_A": 0.6,
+      "assumed_module_A": 0.75,
+      "uart_10_90_ns": 63.137,
+      "passes_assumed_limits": true
+    },
+    "sag_fault": {
+      "assumed_vsys_V": 4.1,
+      "buck_input_floor_V": 3.575,
+      "peak_total_A": 0.6,
+      "assumed_module_A": 0.75,
+      "uart_10_90_ns": 63.137,
+      "passes_assumed_limits": false
+    },
+    "capacity_fault": {
+      "assumed_vsys_V": 4.35,
+      "buck_input_floor_V": 3.825,
+      "peak_total_A": 0.6,
+      "assumed_module_A": 0.65,
+      "uart_10_90_ns": 63.137,
+      "passes_assumed_limits": false
+    },
+    "load_capacitance_fault": {
+      "assumed_vsys_V": 4.35,
+      "buck_input_floor_V": 3.825,
+      "peak_total_A": 0.6,
+      "assumed_module_A": 0.75,
+      "uart_10_90_ns": 189.412,
+      "passes_assumed_limits": false
+    }
+  },
+  "required_min_module_A_at_example_load": 0.75,
+  "hardware": "unverified"
+}

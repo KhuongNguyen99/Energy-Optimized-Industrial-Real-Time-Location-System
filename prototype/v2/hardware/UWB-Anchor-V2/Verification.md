@@ -1,0 +1,56 @@
+# Anchor V2 • Qualification record
+
+[Wiring sheet](Anchor-V2.pdf) · [Engineering decisions](Design.md) · [Controller files and commands](../../firmware/UWB-Anchor-V2/README.md) · [Software test log](checks/software.txt) · [Review log](checks/egm/consolidated_review_report.md)
+
+**Status** • Digital checks completed. No assembly, power measurement, flash operation or live RF test was performed. Keep shared power and field deployment on hold. All limits below are provisional engineering screens unless attributed to a part specification.
+
+## 1 · Check the power source before connecting the boards
+
+Use the [Waveshare kit](https://www.waveshare.com/product/raspberry-pi/rp2350-poe-eth.htm) and verify [SKU 35199](https://docs.waveshare.com/RP2350-POE-ETH) against the actual label. Compare the kit's PoE Module (B) with the manufacturer's installed photograph. Check the polarity marks on the module and base. In the [Waveshare schematic](https://files.waveshare.com/wiki/RP2350-POE-ETH/RP2350-POE-ETH_Logic.pdf), H2 positions 1–4 connect to the Ethernet pairs and 5–6 are POE_5V and GND. Keep that header dedicated to the factory module. Never attach the harness or a probe to the primary. Pin 32 is USB VBUS. The required rail is pin 31 VSYS, downstream of D2.
+
+**Open supplier requirement.** Neither the schematic nor the public kit description establishes a guaranteed output rating for the exact plug-in module. Obtain the supplied revision's data for regulated output, available current over temperature, isolation, power sourcing equipment (PSE) type and orientation. Use a compatible active switch only after checking this evidence. Stop if data or polarity is uncertain. The quoted 800 mA relates to the host 3.3 V regulator. Never use it as the PoE rating. The [board FAQ](https://docs.waveshare.com/RP2350-POE-ETH/FAQ) identifies A4 silicon. Check the received revision.
+
+1. Remove PoE, USB and the battery. Confirm all three harness ends are isolated from the other board. Check for unintended shorts. Verify the pin numbers against [Qorvo Table 3 and schematic](../../../v1/CAD/component-review/inputs/qorvo/DWM3001CDK_QSG_RevB_May2022.pdf#page=5) and the Waveshare Pin Out block. Use J10 **19** (P0.27, module pad 41) as UART TX. The nRF firmware assigns this SPI-labeled header pad to UART. Leave J10 pins 8, 10 and 15 open. [Nordic's pin table](https://docs.nordicsemi.com/r/bundle/ps_nrf52833/page/pin.html) marks P0.28 for low frequency use. The final harness avoids it.
+2. With the radio disconnected, measure VSYS at the board under network traffic and with a 150 mA dummy load. Capture start, steady load and load release. Require 4.35–5.25 V after startup and no transient above 5.25 V. Compare the actual peak demand of host plus load with the supplier rating. Require at least 25% margin over demand. Repeat at the proposed installation temperature limits. Power budget for each switch port must cover the measured input including conversion losses.
+3. Separately test the CDK via VRPI using a regulated, current-limited source and a common return. Remove other supplies. Sweep 4.35–5.25 V and capture boot, receiving and beacon transmission. Require no current limiting at 150 mA, a buck input of at least 3.70 V in operation, and 3.15–3.45 V at the logic rail. The [MAX40200](https://www.analog.com/en/products/max40200.html) and [XC9258A33CMR-G](https://www.digikey.com/en/products/detail/torex-semiconductor-ltd/XC9258A33CMR-G/10155039) have 5.5 V maximum operating inputs.
+4. After both tests pass, turn everything off. Fit the harness, check ground continuity and measure 465–475 ohms end to end on the isolated signal lead. Verify no swap to pin 32 and no link between the two 3.3 V outputs. Secure all wires clear of the antenna. Repeat the voltage and peak checks under simultaneous traffic and after ten power cycles. Scope both rails and GP1 through turn-on and loss of power. Require no backfeed, no receiver input outside its rated range, no steady-load resets, and no UART errors. Check that the UART rise and fall times each stay below 100 ns and the waveform meets the input limits in the [RP2350 datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf). A series resistor alone cannot guarantee safe partial power. Stop and add powered-off isolation or a qualified independent supply if sequencing fails.
+
+The [electrical calculation](checks/electrical.json) assumes 450 mA host plus 150 mA CDK, hence a required rating of at least 750 mA for this example. It assumes 0.10 ohm total loop resistance, a 0.45 V allowance for [D16](https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf), and 0.06 V for U2. Starting from 4.35 V **after D2**, the estimated buck input is 3.825 V. With 50 pF and 100 ohms source resistance, the estimated edge takes 63 ns. All are assumptions. The negative tests reject a VBUS substitution, GP0 substitution, 4.1 V rail, 650 mA capacity and 150 pF load.
+
+## 2 · Check physical fit
+
+The installed [STEP](../../CAD/anchor-v2/Anchor-V2.step) has 25 solids. The [CDK measurements](../../../v1/CAD/component-review/inputs/qorvo/SOURCES_AND_FINDINGS.md) are approximate. The [network board outline](https://www.waveshare.com/img/devkit/RP2350-POE-ETH/RP2350-POE-ETH-details-size.jpg) is 21 × 63 mm with an RJ45 projection. The study reserves 24 mm over the controller PCB for the PoE module and components and 4 mm below for solder. In the model the top left of the CDK PCB is the origin, X increases right, Y decreases down and Z increases toward the viewer.
+
+Physical Engineering measured [12.87 mm nominal](checks/nominal/fit.json) and [10.87 mm at minimum offset](checks/assembly_tolerance/fit.json). An intentional 14 mm shift toward the radio caused [two overlaps](checks/deliberate_overlap/fit.json). Measure the real outline, tolerance, solder joints, cable bend, access and retention. Keep the antenna end free of material and compare reception with and without the final mount. The spacing is a mechanical allowance. RF isolation has not been measured.
+
+## 3 · Bench gates
+
+Apply these screens in order after the [offline tests and programming precautions](../../firmware/UWB-Anchor-V2/README.md). The serial stress source is an external 3.3 V UART fixture. Disconnect W3 at the transmitter before injecting test data, use the normal ground, and never drive against P0.27.
+
+| Trial | Procedure and pass condition |
+|---|---|
+| Serial and Ethernet | Generate numbered records at 411/s for one hour, then 2,011/s for ten minutes. Compare emitted sequences at the collector. Require no gaps, CRC failures, drops or resets on an isolated link. Corrupt one CRC, then delete one byte and insert one byte in separate runs. Confirm rejection and resynchronization on subsequent clean frames. |
+| Overload and link loss | A 1 Mbaud line cannot carry 5,000 records/s. Use the offline producer test for that overload. Simulate network failure without interrupting power by disabling forwarding at the switch. Check UDP gaps against captured batches. For a physical link outage with power maintained, check network-loss counters and resumption within 10 s after link restoration. A silent downstream drop may only show up as a collector gap. A PoE reset must start a fresh session. |
+| Timing | Confirm one local TX mark and matching listener RX marks at 10 Hz. Disable reference transmission for at least 20 s while keeping the UART heartbeat active. Require no new synchronized groups after pending observations expire. Restart, require fresh bracketing marks and check a complete 40-bit wrap. The offline test injects this fault. |
+| Bench tags | Use one known T1 and one T2 in line of sight with other references off. Capture at least 200 attempts each using their sequence logs. Require at least 95% bracketed for each and a 95th percentile collector hold time at most 550 ms. This measures first receipt to output, excluding air and network transit. |
+| Crowded cell | Use a controlled RF source with the U3 format, 1,000 IDs, randomized phases, 0.4 Hz per ID and 60 minutes per run. Compare logged attempts with observations. Initial screen is at least 0.18 groups/s per tag averaged across moving tags, no silent moving ID over the hour, and the same 550 ms collector limit. Report per-ID gaps and bottom decile. Repeat with neighboring cells active and at 2 Hz as stress. Do not infer position accuracy from these counts. |
+
+## 4 · Calibrate separately from the throughput test
+
+1. Survey the antenna centers and at least six unobstructed points spanning the cell, all in metres. Record fixed tag height. Warm up for 15 minutes. Keep the firmware TX and RX delays at the documented starting values for this test. Do not adjust them from a one-way residual. A separate calibrated two-way reference fixture is required to change the device delays. Any such change invalidates the residual fit.
+2. Use the first three points to fit the effective receiver biases. In a copy of bench.json set all xyz_m fields and initially use zero bias_m. Require 200 complete four-receiver observations at each point, span 1 and anchor 1 as pivot. For receiver i and surveyed point P calculate the median of (raw_delta_ticks[i] × 299702547 / 63897600000) + distance(i,1) − (distance(P,i) − distance(P,1)) across the calibration points. Enter this result as bias_m for i. Keep reference bias zero. Restart the collector with the edited file.
+3. Use the remaining three points for validation with 200 new observations per point. Compare range_difference_m against distance(P,i) minus distance(P,pivot). As a provisional bench screen, require 95% absolute residuals within 0.50 m per pair. Repeat after a cold start and at both intended temperature extremes. Test span 3 against the same captures by validated replay or repeat the same fixture trial. Keep span 1 unless the wider span meets that residual limit and worsens the 95th percentile by at most 0.10 m. Verify actual position error separately.
+4. The V2 collector stops at timing and range differences. Integration with a fixed-height XY solver, a surveyed coverage test and agreed limits for position accuracy, latency, loss, availability and roaming remain prerequisites for a field decision. No field approval or 5,000-tag rating is implied.
+
+## Reproduce the checks
+
+Use Python 3.14 with build123d 0.13.0, cadquery-ocp-novtk 8.0.1.1.0, reportlab and the installed Physical Engineering 0.5.0-preview.3 plugin. Set PE_PLUGIN to its root. On Windows the general setup launcher expects a Unix CAD executable. The [fit script](design/fit.py) uses the installed, unmodified assembly_fit inventory and inspect functions directly. The geometry uses the existing v1 STEP. Run regeneration in a copy to preserve the checked evidence.
+
+~~~powershell
+python -B design/fit.py
+python -B design/electrical.py
+python -B design/sheet.py
+python "$env:PE_PLUGIN/scripts/exchange.py" check .
+~~~
+
+Run the exchange check on the original files first. A fresh STEP export may contain new IDs or times. Compare geometry after regeneration. The [firmware test command](../../firmware/UWB-Anchor-V2/test_all.sh) regenerates the traffic rows, checks the executable components and independently compares modeled collisions against a Poisson estimate.

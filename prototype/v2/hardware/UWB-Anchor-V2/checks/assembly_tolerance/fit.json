@@ -1,0 +1,2231 @@
+{
+  "summary": {
+    "status": "pass",
+    "minimum_mm": 10,
+    "measured_mm": 10.869999999999997,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "settings": {
+    "translate_mm": [
+      -2,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 10
+  },
+  "pairs": [
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 10.869999999999997,
+      "closest_mm": [
+        [
+          43.13,
+          0.0,
+          0.0
+        ],
+        [
+          54.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 10.869999999999997,
+      "closest_mm": [
+        [
+          43.13,
+          0.0,
+          1.68
+        ],
+        [
+          54.0,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 10.869999999999997,
+      "closest_mm": [
+        [
+          43.13,
+          0.0,
+          0.0
+        ],
+        [
+          54.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 13.32,
+      "closest_mm": [
+        [
+          43.13,
+          -54.0,
+          1.68
+        ],
+        [
+          56.45,
+          -54.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 16.894999999999996,
+      "closest_mm": [
+        [
+          43.13,
+          0.0,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        9,
+        1
+      ],
+      "distance_mm": 18.794048111722,
+      "closest_mm": [
+        [
+          35.2059519,
+          -0.2667616,
+          1.68
+        ],
+        [
+          54.0,
+          -0.2667616,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        10,
+        1
+      ],
+      "distance_mm": 18.794048111722,
+      "closest_mm": [
+        [
+          35.2059519,
+          -7.0146718,
+          1.68
+        ],
+        [
+          54.0,
+          -7.0146718,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        9,
+        1
+      ],
+      "distance_mm": 18.79421837762138,
+      "closest_mm": [
+        [
+          35.2059519,
+          -0.2667616,
+          1.68
+        ],
+        [
+          54.0,
+          -0.2667616,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        10,
+        1
+      ],
+      "distance_mm": 18.79421837762138,
+      "closest_mm": [
+        [
+          35.2059519,
+          -7.0146718,
+          1.68
+        ],
+        [
+          54.0,
+          -7.0146718,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        9,
+        1
+      ],
+      "distance_mm": 18.86898631155689,
+      "closest_mm": [
+        [
+          35.2059519,
+          -0.2667616,
+          1.68
+        ],
+        [
+          54.0,
+          -0.2667616,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        10,
+        1
+      ],
+      "distance_mm": 18.86898631155689,
+      "closest_mm": [
+        [
+          35.2059519,
+          -7.0146718,
+          1.68
+        ],
+        [
+          54.0,
+          -7.0146718,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        13,
+        1
+      ],
+      "distance_mm": 21.227751166807998,
+      "closest_mm": [
+        [
+          32.7722488,
+          -3.4825172,
+          8.98
+        ],
+        [
+          54.0,
+          -3.4825172,
+          8.98
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        14,
+        1
+      ],
+      "distance_mm": 21.227751166807998,
+      "closest_mm": [
+        [
+          32.7722488,
+          -10.1832763,
+          8.98
+        ],
+        [
+          54.0,
+          -10.1832763,
+          8.98
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        13,
+        1
+      ],
+      "distance_mm": 21.57943047441054,
+      "closest_mm": [
+        [
+          32.7722488,
+          -3.4825172,
+          5.48
+        ],
+        [
+          54.0,
+          -3.4825172,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        14,
+        1
+      ],
+      "distance_mm": 21.57943047441054,
+      "closest_mm": [
+        [
+          32.7722488,
+          -10.1832763,
+          5.48
+        ],
+        [
+          54.0,
+          -10.1832763,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        13,
+        1
+      ],
+      "distance_mm": 21.923681707229704,
+      "closest_mm": [
+        [
+          32.7722488,
+          -3.4825172,
+          5.48
+        ],
+        [
+          54.0,
+          -3.4825172,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        14,
+        1
+      ],
+      "distance_mm": 21.923681707229704,
+      "closest_mm": [
+        [
+          32.7722488,
+          -10.1832763,
+          5.48
+        ],
+        [
+          54.0,
+          -10.1832763,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        15,
+        1
+      ],
+      "distance_mm": 22.026323126529,
+      "closest_mm": [
+        [
+          31.9736769,
+          -22.3139969,
+          1.68
+        ],
+        [
+          54.0,
+          -22.3139969,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        17,
+        1
+      ],
+      "distance_mm": 22.026323126529,
+      "closest_mm": [
+        [
+          31.9736769,
+          -23.6119699,
+          1.68
+        ],
+        [
+          54.0,
+          -23.6119699,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        18,
+        1
+      ],
+      "distance_mm": 22.026323126529,
+      "closest_mm": [
+        [
+          31.9736769,
+          -21.1298812,
+          1.68
+        ],
+        [
+          54.0,
+          -21.1298812,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        19,
+        1
+      ],
+      "distance_mm": 22.026323126529,
+      "closest_mm": [
+        [
+          31.9736769,
+          -18.6364067,
+          1.68
+        ],
+        [
+          54.0,
+          -18.6364067,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        20,
+        1
+      ],
+      "distance_mm": 22.026323126529,
+      "closest_mm": [
+        [
+          31.9736769,
+          -24.8985571,
+          1.68
+        ],
+        [
+          54.0,
+          -24.8985571,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        15,
+        1
+      ],
+      "distance_mm": 22.026468406766124,
+      "closest_mm": [
+        [
+          31.9736769,
+          -22.3139969,
+          1.68
+        ],
+        [
+          54.0,
+          -22.3139969,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        17,
+        1
+      ],
+      "distance_mm": 22.026468406766124,
+      "closest_mm": [
+        [
+          31.9736769,
+          -23.6119699,
+          1.68
+        ],
+        [
+          54.0,
+          -23.6119699,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        18,
+        1
+      ],
+      "distance_mm": 22.026468406766124,
+      "closest_mm": [
+        [
+          31.9736769,
+          -21.1298812,
+          1.68
+        ],
+        [
+          54.0,
+          -21.1298812,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        19,
+        1
+      ],
+      "distance_mm": 22.026468406766124,
+      "closest_mm": [
+        [
+          31.9736769,
+          -18.6364067,
+          1.68
+        ],
+        [
+          54.0,
+          -18.6364067,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        20,
+        1
+      ],
+      "distance_mm": 22.026468406766124,
+      "closest_mm": [
+        [
+          31.9736769,
+          -24.8985571,
+          1.68
+        ],
+        [
+          54.0,
+          -24.8985571,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        15,
+        1
+      ],
+      "distance_mm": 22.09029901278537,
+      "closest_mm": [
+        [
+          31.9736769,
+          -22.3139969,
+          1.68
+        ],
+        [
+          54.0,
+          -22.3139969,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        17,
+        1
+      ],
+      "distance_mm": 22.09029901278537,
+      "closest_mm": [
+        [
+          31.9736769,
+          -23.6119699,
+          1.68
+        ],
+        [
+          54.0,
+          -23.6119699,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        18,
+        1
+      ],
+      "distance_mm": 22.09029901278537,
+      "closest_mm": [
+        [
+          31.9736769,
+          -21.1298812,
+          1.68
+        ],
+        [
+          54.0,
+          -21.1298812,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        19,
+        1
+      ],
+      "distance_mm": 22.09029901278537,
+      "closest_mm": [
+        [
+          31.9736769,
+          -18.6364067,
+          1.68
+        ],
+        [
+          54.0,
+          -18.6364067,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        20,
+        1
+      ],
+      "distance_mm": 22.09029901278537,
+      "closest_mm": [
+        [
+          31.9736769,
+          -24.8985571,
+          1.68
+        ],
+        [
+          54.0,
+          -24.8985571,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        16,
+        1
+      ],
+      "distance_mm": 22.299580599209,
+      "closest_mm": [
+        [
+          31.7004194,
+          -16.9740904,
+          1.68
+        ],
+        [
+          54.0,
+          -16.9740904,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        16,
+        1
+      ],
+      "distance_mm": 22.299724099203974,
+      "closest_mm": [
+        [
+          31.7004194,
+          -16.9740904,
+          1.68
+        ],
+        [
+          54.0,
+          -16.9740904,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        16,
+        1
+      ],
+      "distance_mm": 22.362774758527138,
+      "closest_mm": [
+        [
+          31.7004194,
+          -16.9740904,
+          1.68
+        ],
+        [
+          54.0,
+          -16.9740904,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        9,
+        1
+      ],
+      "distance_mm": 24.8204816819307,
+      "closest_mm": [
+        [
+          35.2059519,
+          -0.2667616,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        10,
+        1
+      ],
+      "distance_mm": 25.7912925141171,
+      "closest_mm": [
+        [
+          35.2059519,
+          -7.0146718,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        13,
+        1
+      ],
+      "distance_mm": 27.462512689907292,
+      "closest_mm": [
+        [
+          32.7597678,
+          -3.2738839,
+          5.48
+        ],
+        [
+          60.025,
+          0.0,
+          5.2
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        14,
+        1
+      ],
+      "distance_mm": 28.98990607036089,
+      "closest_mm": [
+        [
+          32.6734265,
+          -9.6035245,
+          5.48
+        ],
+        [
+          60.025,
+          0.0,
+          5.2
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        20,
+        1
+      ],
+      "distance_mm": 30.46489865901002,
+      "closest_mm": [
+        [
+          31.9736769,
+          -25.741101,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        2,
+        1
+      ],
+      "distance_mm": 30.849999999999998,
+      "closest_mm": [
+        [
+          23.15,
+          -18.34,
+          1.68
+        ],
+        [
+          54.0,
+          -18.34,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        2,
+        1
+      ],
+      "distance_mm": 30.850103727540365,
+      "closest_mm": [
+        [
+          23.15,
+          -18.34,
+          1.68
+        ],
+        [
+          54.0,
+          -18.34,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        2,
+        1
+      ],
+      "distance_mm": 30.89571005819416,
+      "closest_mm": [
+        [
+          23.15,
+          -18.34,
+          1.68
+        ],
+        [
+          54.0,
+          -18.34,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        17,
+        1
+      ],
+      "distance_mm": 31.21268040229161,
+      "closest_mm": [
+        [
+          31.9736769,
+          -24.5114424,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        7,
+        1
+      ],
+      "distance_mm": 31.60547340867913,
+      "closest_mm": [
+        [
+          22.4305425,
+          -50.9039668,
+          3.1084106
+        ],
+        [
+          54.0,
+          -50.9039668,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        8,
+        1
+      ],
+      "distance_mm": 31.711000587826426,
+      "closest_mm": [
+        [
+          22.6147866,
+          -50.8,
+          6.133866
+        ],
+        [
+          54.0,
+          -50.8,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        7,
+        1
+      ],
+      "distance_mm": 31.720300564756503,
+      "closest_mm": [
+        [
+          22.4253636,
+          -50.9039668,
+          3.0364131
+        ],
+        [
+          54.0,
+          -50.9039668,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        8,
+        1
+      ],
+      "distance_mm": 31.977011639719006,
+      "closest_mm": [
+        [
+          22.6014965,
+          -50.8,
+          6.0550186
+        ],
+        [
+          54.0,
+          -50.8,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        15,
+        1
+      ],
+      "distance_mm": 31.997595021758897,
+      "closest_mm": [
+        [
+          31.9736769,
+          -23.270398,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        3,
+        1
+      ],
+      "distance_mm": 32.08,
+      "closest_mm": [
+        [
+          21.92,
+          -1.21,
+          2.53
+        ],
+        [
+          54.0,
+          -1.21,
+          2.53
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        3,
+        1
+      ],
+      "distance_mm": 32.09347753048896,
+      "closest_mm": [
+        [
+          21.92,
+          -1.21,
+          2.53
+        ],
+        [
+          54.0,
+          -1.21,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        8,
+        1
+      ],
+      "distance_mm": 32.121986641627515,
+      "closest_mm": [
+        [
+          22.6322518,
+          -50.8,
+          6.3769227
+        ],
+        [
+          54.0,
+          -43.88,
+          6.3769227
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        3,
+        1
+      ],
+      "distance_mm": 32.17961000385182,
+      "closest_mm": [
+        [
+          21.92,
+          -1.21,
+          2.53
+        ],
+        [
+          54.0,
+          -1.21,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        7,
+        1
+      ],
+      "distance_mm": 32.305503685974706,
+      "closest_mm": [
+        [
+          22.3995165,
+          -50.5923031,
+          3.18
+        ],
+        [
+          54.0,
+          -43.88,
+          3.18
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        18,
+        1
+      ],
+      "distance_mm": 32.848626069792864,
+      "closest_mm": [
+        [
+          31.9736769,
+          -21.972425,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        16,
+        1
+      ],
+      "distance_mm": 33.021229717281464,
+      "closest_mm": [
+        [
+          31.7004194,
+          -16.9740904,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        19,
+        1
+      ],
+      "distance_mm": 33.67777285771511,
+      "closest_mm": [
+        [
+          31.9736769,
+          -18.6364067,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        8,
+        1
+      ],
+      "distance_mm": 33.817748178743,
+      "closest_mm": [
+        [
+          22.6322518,
+          -50.8,
+          6.3769227
+        ],
+        [
+          56.45,
+          -50.8,
+          6.3769227
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        7,
+        1
+      ],
+      "distance_mm": 34.017748178743005,
+      "closest_mm": [
+        [
+          22.4322518,
+          -50.9039668,
+          3.18
+        ],
+        [
+          56.45,
+          -50.9039668,
+          3.18
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        19,
+        1
+      ],
+      "distance_mm": 34.01936231452438,
+      "closest_mm": [
+        [
+          31.9736769,
+          -20.2531801,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        18,
+        1
+      ],
+      "distance_mm": 35.11906329890118,
+      "closest_mm": [
+        [
+          31.9736769,
+          -21.1298812,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        16,
+        1
+      ],
+      "distance_mm": 35.7691825972043,
+      "closest_mm": [
+        [
+          31.7004194,
+          -18.0557346,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        15,
+        1
+      ],
+      "distance_mm": 35.843983953964,
+      "closest_mm": [
+        [
+          31.9736769,
+          -22.3139969,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        17,
+        1
+      ],
+      "distance_mm": 36.66608583292595,
+      "closest_mm": [
+        [
+          31.9736769,
+          -23.6119699,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        2,
+        1
+      ],
+      "distance_mm": 36.875,
+      "closest_mm": [
+        [
+          23.15,
+          0.0,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        10,
+        1
+      ],
+      "distance_mm": 37.144658468019514,
+      "closest_mm": [
+        [
+          35.2059519,
+          -13.4100792,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        20,
+        1
+      ],
+      "distance_mm": 37.50753093288175,
+      "closest_mm": [
+        [
+          31.9736769,
+          -24.8985571,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        3,
+        1
+      ],
+      "distance_mm": 38.124206549120245,
+      "closest_mm": [
+        [
+          21.92,
+          -1.21,
+          2.53
+        ],
+        [
+          60.025,
+          0.0,
+          2.53
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        14,
+        1
+      ],
+      "distance_mm": 40.46421223099948,
+      "closest_mm": [
+        [
+          32.0763622,
+          -11.5801819,
+          8.98
+        ],
+        [
+          56.45,
+          -43.88,
+          8.98
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        2,
+        1
+      ],
+      "distance_mm": 41.966434206403065,
+      "closest_mm": [
+        [
+          23.15,
+          -18.34,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        9,
+        1
+      ],
+      "distance_mm": 42.74484039349263,
+      "closest_mm": [
+        [
+          35.2059519,
+          -6.7880629,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        3,
+        1
+      ],
+      "distance_mm": 43.69157584707119,
+      "closest_mm": [
+        [
+          21.92,
+          -17.11,
+          2.53
+        ],
+        [
+          56.45,
+          -43.88,
+          2.53
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        4,
+        1
+      ],
+      "distance_mm": 44.547442730876,
+      "closest_mm": [
+        [
+          9.4525573,
+          -25.7605561,
+          1.68
+        ],
+        [
+          54.0,
+          -25.7605561,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        4,
+        1
+      ],
+      "distance_mm": 44.54751456434665,
+      "closest_mm": [
+        [
+          9.4525573,
+          -25.7605561,
+          1.68
+        ],
+        [
+          54.0,
+          -25.7605561,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        4,
+        1
+      ],
+      "distance_mm": 44.57911006133565,
+      "closest_mm": [
+        [
+          9.4525573,
+          -25.7605561,
+          1.68
+        ],
+        [
+          54.0,
+          -25.7605561,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        5,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -26.5455561,
+          0.0
+        ],
+        [
+          54.0,
+          -26.5455561,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        6,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -29.0855561,
+          0.0
+        ],
+        [
+          54.0,
+          -29.0855561,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        5,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -26.5455561,
+          10.34
+        ],
+        [
+          54.0,
+          -26.5455561,
+          10.34
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        6,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -29.0855561,
+          10.34
+        ],
+        [
+          54.0,
+          -29.0855561,
+          10.34
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        5,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -26.5455561,
+          -1.32
+        ],
+        [
+          54.0,
+          -26.5455561,
+          -1.32
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        6,
+        1
+      ],
+      "distance_mm": 45.522442730876,
+      "closest_mm": [
+        [
+          8.4775573,
+          -29.0855561,
+          -1.32
+        ],
+        [
+          54.0,
+          -29.0855561,
+          -1.32
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        13,
+        1
+      ],
+      "distance_mm": 45.983920246432504,
+      "closest_mm": [
+        [
+          31.9544699,
+          -4.963552,
+          8.98
+        ],
+        [
+          56.45,
+          -43.88,
+          8.98
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        4,
+        1
+      ],
+      "distance_mm": 48.86206762007384,
+      "closest_mm": [
+        [
+          9.4525573,
+          -30.5105561,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        11,
+        1
+      ],
+      "distance_mm": 48.986475124902995,
+      "closest_mm": [
+        [
+          5.0135249,
+          -34.7792147,
+          1.68
+        ],
+        [
+          54.0,
+          -34.7792147,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/PoE_module_and_components[1]",
+      "solid_indices": [
+        12,
+        1
+      ],
+      "distance_mm": 48.986475124902995,
+      "closest_mm": [
+        [
+          5.0135249,
+          -37.0149975,
+          1.68
+        ],
+        [
+          54.0,
+          -37.0149975,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        11,
+        1
+      ],
+      "distance_mm": 48.98654044901252,
+      "closest_mm": [
+        [
+          5.0135249,
+          -34.7792147,
+          1.68
+        ],
+        [
+          54.0,
+          -34.7792147,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Main_board[1]",
+      "solid_indices": [
+        12,
+        1
+      ],
+      "distance_mm": 48.98654044901252,
+      "closest_mm": [
+        [
+          5.0135249,
+          -45.8110377,
+          1.68
+        ],
+        [
+          54.0,
+          -45.8110377,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        11,
+        1
+      ],
+      "distance_mm": 49.01527461070416,
+      "closest_mm": [
+        [
+          5.0135249,
+          -34.7792147,
+          1.68
+        ],
+        [
+          54.0,
+          -34.7792147,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Underside_solder_allowance[1]",
+      "solid_indices": [
+        12,
+        1
+      ],
+      "distance_mm": 49.01527461070416,
+      "closest_mm": [
+        [
+          5.0135249,
+          -45.8110377,
+          1.68
+        ],
+        [
+          54.0,
+          -45.8110377,
+          0.0
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        6,
+        1
+      ],
+      "distance_mm": 50.017032521720736,
+      "closest_mm": [
+        [
+          8.4775573,
+          -29.7255561,
+          10.34
+        ],
+        [
+          56.45,
+          -43.88,
+          10.34
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        5,
+        1
+      ],
+      "distance_mm": 50.794288232422986,
+      "closest_mm": [
+        [
+          8.4775573,
+          -27.1855561,
+          10.34
+        ],
+        [
+          56.45,
+          -43.88,
+          10.34
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        12,
+        1
+      ],
+      "distance_mm": 51.436475124903,
+      "closest_mm": [
+        [
+          5.0135249,
+          -45.8110377,
+          1.68
+        ],
+        [
+          56.45,
+          -45.8110377,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/Ethernet_jack[1]",
+      "solid_indices": [
+        11,
+        1
+      ],
+      "distance_mm": 52.23538328326257,
+      "closest_mm": [
+        [
+          5.0135249,
+          -34.7792147,
+          1.68
+        ],
+        [
+          56.45,
+          -43.88,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        4,
+        1
+      ],
+      "distance_mm": 56.75542455932171,
+      "closest_mm": [
+        [
+          9.4525573,
+          -25.7605561,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        5,
+        1
+      ],
+      "distance_mm": 57.98107797712175,
+      "closest_mm": [
+        [
+          8.4775573,
+          -26.5455561,
+          1.6
+        ],
+        [
+          60.025,
+          0.0,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        6,
+        1
+      ],
+      "distance_mm": 59.187063017432095,
+      "closest_mm": [
+        [
+          8.4775573,
+          -29.0855561,
+          1.6
+        ],
+        [
+          60.025,
+          0.0,
+          1.6
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        11,
+        1
+      ],
+      "distance_mm": 60.88938021119905,
+      "closest_mm": [
+        [
+          5.0135249,
+          -26.1008472,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        7,
+        1
+      ],
+      "distance_mm": 62.68299461615424,
+      "closest_mm": [
+        [
+          21.8458758,
+          -49.7143067,
+          3.18
+        ],
+        [
+          60.025,
+          0.0,
+          3.18
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        8,
+        1
+      ],
+      "distance_mm": 63.08868790940036,
+      "closest_mm": [
+        [
+          22.6314819,
+          -50.8,
+          6.3257659
+        ],
+        [
+          60.025,
+          0.0,
+          5.2
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/A1_CDK_community_model[1]",
+      "moving": "moving/USB_C_tip[1]",
+      "solid_indices": [
+        12,
+        1
+      ],
+      "distance_mm": 66.30514635673178,
+      "closest_mm": [
+        [
+          5.0135249,
+          -37.0149975,
+          1.68
+        ],
+        [
+          60.025,
+          0.0,
+          1.68
+        ]
+      ],
+      "intersections": []
+    }
+  ],
+  "sha256": {
+    "CDK.step": "c73aa1b9d8a968d51a3202876ba5508a5a809a83ab69f2b257e1240ccd87e70c",
+    "Bridge.step": "6c4ddd6a67e9c79662534edb6f2a2ebc2349844cad531c54afaec33b23cde2d5"
+  }
+}

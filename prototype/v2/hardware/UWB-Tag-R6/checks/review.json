@@ -1,0 +1,293 @@
+{
+  "revision": "R6",
+  "saved_source_hash_matches": 14,
+  "KiCad": "10.0.9",
+  "physical_engineering": {
+    "erc": {
+      "violations": 0
+    },
+    "drc": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  },
+  "board_pin_assignments": 183,
+  "pin_changes_vs_R5": {
+    "C14.1": [
+      null,
+      "TS_SNS"
+    ],
+    "C14.2": [
+      null,
+      "GND"
+    ],
+    "D1.1": [
+      "GREEN_N",
+      "V3"
+    ],
+    "D1.2": [
+      "A1",
+      "CHG_R_K"
+    ],
+    "D1.3": [
+      null,
+      "CHG_G_K"
+    ],
+    "D1.4": [
+      null,
+      "unconnected-(D1-KB-Pad4)"
+    ],
+    "D2.1": [
+      "RED_N",
+      "V3"
+    ],
+    "D2.2": [
+      "A2",
+      "RGB_R_K"
+    ],
+    "D2.3": [
+      null,
+      "RGB_G_K"
+    ],
+    "D2.4": [
+      null,
+      "RGB_B_K"
+    ],
+    "D3.1": [
+      "STAT_N",
+      null
+    ],
+    "D3.2": [
+      "A3",
+      null
+    ],
+    "R12.1": [
+      "V3",
+      "CHG_G_N"
+    ],
+    "R12.2": [
+      "A1",
+      "CHG_G_K"
+    ],
+    "R13.1": [
+      "V3",
+      "CHG_R_N"
+    ],
+    "R13.2": [
+      "A2",
+      "CHG_R_K"
+    ],
+    "R14.1": [
+      "QI5",
+      "STAT_N"
+    ],
+    "R14.2": [
+      "A3",
+      "V3"
+    ],
+    "R16.1": [
+      null,
+      "RGB_R_N"
+    ],
+    "R16.2": [
+      null,
+      "RGB_R_K"
+    ],
+    "R17.1": [
+      null,
+      "RGB_G_N"
+    ],
+    "R17.2": [
+      null,
+      "RGB_G_K"
+    ],
+    "R18.1": [
+      null,
+      "RGB_B_N"
+    ],
+    "R18.2": [
+      null,
+      "RGB_B_K"
+    ],
+    "R19.1": [
+      null,
+      "TS"
+    ],
+    "R19.2": [
+      null,
+      "TS_SNS"
+    ],
+    "R20.1": [
+      null,
+      "TS_SNS"
+    ],
+    "R20.2": [
+      null,
+      "GND"
+    ],
+    "U1.10": [
+      "GREEN_N",
+      "CHG_G_N"
+    ],
+    "U1.13": [
+      "unconnected-(U1-P0.12-Pad13)",
+      "CHG_R_N"
+    ],
+    "U1.22": [
+      "unconnected-(U1-P0.11-Pad22)",
+      "RGB_R_N"
+    ],
+    "U1.23": [
+      "unconnected-(U1-P1.08-Pad23)",
+      "RGB_G_N"
+    ],
+    "U1.26": [
+      "unconnected-(U1-P0.13-Pad26)",
+      "RGB_B_N"
+    ],
+    "U1.7": [
+      "RED_N",
+      "STAT_N"
+    ],
+    "U1.9": [
+      "unconnected-(U1-P0.05-Pad9)",
+      "TS_SNS"
+    ]
+  },
+  "unchanged_R5_footprints": 38,
+  "R5_outline_and_thickness_match": true,
+  "LED_centres_front_mm": {
+    "D1": [
+      2.4,
+      22.0
+    ],
+    "D2": [
+      6.25,
+      22.0
+    ]
+  },
+  "LED_pad_geometry_verified": true,
+  "R3_board_edges_identical": true,
+  "pcb_parts_verified": 49,
+  "U1_pad_deltas_and_sizes_verified": 48,
+  "J5_from_rear_pin_net_x_mm_y_mm": [
+    [
+      1,
+      "/V3",
+      13.96,
+      1.8
+    ],
+    [
+      2,
+      "/SWCLK",
+      15.23,
+      1.8
+    ],
+    [
+      3,
+      "/SWDIO",
+      16.5,
+      1.8
+    ],
+    [
+      4,
+      "/RESET_N",
+      17.77,
+      1.8
+    ],
+    [
+      5,
+      "/GND",
+      19.04,
+      1.8
+    ]
+  ],
+  "thickness_mm": 1.0,
+  "zones": [
+    [
+      "F.Cu",
+      "/GND",
+      true
+    ],
+    [
+      "B.Cu",
+      "/GND",
+      true
+    ],
+    [
+      "In1.Cu",
+      "/GND",
+      true
+    ],
+    [
+      "In2.Cu",
+      "/V3",
+      true
+    ]
+  ],
+  "min_copper_y_mm": 0.63,
+  "antenna_clearance_boundary_mm": 0.4,
+  "route_via_count": 75,
+  "EP_drills": [],
+  "total_outer_track_lengths_mm": {
+    "MON_HI": 10.41,
+    "MON_EN": 15.982,
+    "AC0": 8.32,
+    "AC1": 9.163,
+    "NFC_SCL": 12.087,
+    "NFC_SDA": 10.194,
+    "VB_SNS": 4.768,
+    "VBAT": 23.132,
+    "VSET": 1.607,
+    "ISET": 1.656,
+    "TS": 10.881,
+    "QI5": 8.193,
+    "STAT_N": 12.039,
+    "TS_SNS": 3.921,
+    "CHG_R_N": 17.129,
+    "CHG_G_N": 10.219,
+    "RGB_R_N": 7.287,
+    "RGB_G_N": 6.368,
+    "RGB_B_N": 9.107
+  },
+  "U3_package": "DDC0005A",
+  "U3_land_mm": [
+    1.1,
+    0.6
+  ],
+  "U3_pitch_mm": 0.95,
+  "U3_rows_mm": 2.7,
+  "U3_ground_vias_mm": {
+    "2": [
+      9.05,
+      6.85
+    ],
+    "4": [
+      5.35,
+      8.55
+    ]
+  },
+  "local_supply_width_mm": 0.3,
+  "bom_part_fields_verified": 49,
+  "R5_GND_vias_mm": [
+    [
+      8.05,
+      12.4
+    ],
+    [
+      8.5,
+      15.0
+    ]
+  ],
+  "R5_thermal_land_mm": [
+    0.9,
+    1.6
+  ],
+  "R5_unchanged_outside_indicator_scope": true,
+  "route_via_to_SMD_minimum_mm": 0.13,
+  "segments": 446,
+  "fitted_count": 44,
+  "nonplaced_land_sets": 5,
+  "channels": 5
+}

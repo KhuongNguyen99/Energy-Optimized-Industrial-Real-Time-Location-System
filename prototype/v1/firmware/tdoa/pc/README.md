@@ -1,8 +1,8 @@
 # UWB BLE PC receiver
 
-Python 3.11 on Windows. This listens to `UWB-A1` through `UWB-A4` and prints one JSON event per line. The active two-tag prototype uses **U2/M2 transmit-only tags**: tags send on their own clocks and never receive A1. A1 supplies a beacon every 100 ms to synchronize the anchors. Keep A1 powered for positions. For motion alone, monitor any one Bluetooth connection with `--anchors 4`; motion remains available without synchronization. The program reconnects after a BLE disconnect and also supports legacy U1/M1 firmware in a separate processing stream.
+Python 3.11 on Windows. This listens to `UWB-A1` through `UWB-A4` and prints one JSON event per line. The prototype uses **U2/M2 transmit-only tags**. Tags send on their own clocks and never receive A1. A1 supplies a beacon every 100 ms to synchronize the anchors. Keep A1 powered for positions. For motion alone, monitor any one Bluetooth connection with `--anchors 4`. Motion remains available without synchronization. The program reconnects after a BLE disconnect and also supports legacy U1/M1 firmware in a separate processing stream.
 
-The current **Start anchors.cmd** launcher selects **A1, A3 and A4** (`--anchors 1 3 4`); A2 is unassigned in this prototype. The receiver's standalone default still monitors all four anchor IDs. There are two tag identities, T1 and T2.
+The **Start anchors.cmd** launcher and standalone receiver both monitor **A1 through A4** (`--anchors 1 2 3 4`) by default. Both tags, T1 and T2, are assigned.
 
 Install dependencies when ready:
 
@@ -24,13 +24,13 @@ To monitor live packets and write optional logs, run one of the following comman
 3. Enter the measured `[X, Y, Z]` of each UWB antenna and the shared `tag_height_m` of the two worn tags. For example, an antenna at the origin in plan and 2.3 m above the floor would have `xyz_m: [0, 0, 2.3]`. Leave `bias_m` at zero until calibrated. Positive bias compensates for a late arrival at that anchor.
 4. Save. The monitor checks for changes once per second. A valid change starts new tracks. Missing or invalid coordinates disable positions and leave the timing and motion streams available. A status line explains the error.
 
-Keep A1 powered and use the updated anchor firmware. The standalone default configuration requires all four anchor coordinates; the current launcher requires only A1/A3/A4. For a three-anchor installation, select A1 and the other two by ID. The selected XY points must span an area. For better coverage place anchors around the tracking area. A valid sample from any three noncollinear configured receivers can give a position, even if the PC misses the A1 notification. A1 must still transmit the UWB synchronization beacons.
+Keep A1 powered and use the updated anchor firmware. The default configuration requires all four anchor coordinates. To use a subset, pass the selected IDs with `--anchors`. The selected XY points must span an area. For better coverage place anchors around the tracking area. A valid sample from any three noncollinear configured receivers can give a position, even if the PC misses the A1 notification. A1 must still transmit the UWB synchronization beacons.
 
 Run these examples from this folder. The receiver also accepts a legacy JSON geometry with an explicit `--config` path.
 
 ```powershell
 ..\..\..\..\..\tools\venv\Scripts\python.exe receiver.py --live --seconds 60 --log positions.csv
-..\..\..\..\..\tools\venv\Scripts\python.exe receiver.py --config geometry.yaml --anchors 1 3 4 --log positions.jsonl
+..\..\..\..\..\tools\venv\Scripts\python.exe receiver.py --config geometry.yaml --anchors 1 2 3 4 --log positions.jsonl
 ```
 
 ## Position estimates

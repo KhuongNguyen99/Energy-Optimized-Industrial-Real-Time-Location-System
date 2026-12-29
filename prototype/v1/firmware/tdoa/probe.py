@@ -6,9 +6,9 @@ import os
 root=Path(__file__).resolve().parent
 os.chdir(root/'build')
 JLINK=r'C:\Program Files\SEGGER\JLink_V818\JLink.exe'
-# The board formerly used for A2 is now T1. Leave A2 unassigned until
-# another board is designated. The original T1 (760228835) is offline.
-PROBES={1:760228979,3:760230830,4:760229110,5:760230828,6:760230792}
+# A800 (formerly T2) is A1. The original T1 is A2 and the former A4 is A3.
+# The original A1 is A4. The former A3 is T1 and the previous T1 is T2.
+PROBES={1:760230792,2:760228835,3:760229110,4:760228979,5:760230830,6:760230828}
 NAMES={1:'A1',2:'A2',3:'A3',4:'A4',5:'T1',6:'T2'}
 
 def run(role, mode, *, current_backup=None):

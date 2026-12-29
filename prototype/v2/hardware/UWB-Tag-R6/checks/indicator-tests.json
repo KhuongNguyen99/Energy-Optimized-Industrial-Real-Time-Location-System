@@ -1,0 +1,64 @@
+{
+  "firmware": "R6 indicator component",
+  "tests": "bash tests/check.sh",
+  "host": [
+    "Core state transitions, faults, re-dock, all eight D2 states, wrap and idle",
+    "GPIO adapter and ADC units with mock peripheral registers"
+  ],
+  "target_compile": "arm-none-eabi-gcc, nRF52833 Cortex-M4, SDK 17.1.0, two object files, no device flash",
+  "pin_audit": {
+    "D1_RED": {
+      "pad": 13,
+      "port": "P0.12",
+      "net": "CHG_R_N"
+    },
+    "D1_GREEN": {
+      "pad": 10,
+      "port": "P0.04",
+      "net": "CHG_G_N"
+    },
+    "D2_RED": {
+      "pad": 22,
+      "port": "P0.11",
+      "net": "RGB_R_N"
+    },
+    "D2_GREEN": {
+      "pad": 23,
+      "port": "P1.08",
+      "net": "RGB_G_N"
+    },
+    "D2_BLUE": {
+      "pad": 26,
+      "port": "P0.13",
+      "net": "RGB_B_N"
+    },
+    "PG_N": {
+      "pad": 24,
+      "port": "P0.06",
+      "net": "PG_N"
+    },
+    "STAT_N": {
+      "pad": 7,
+      "port": "P0.14",
+      "net": "STAT_N"
+    },
+    "TS_SENSE": {
+      "pad": 9,
+      "port": "P0.05",
+      "net": "TS_SNS"
+    }
+  },
+  "firmware_sha256": {
+    "indicator.c": "21e4313d12c001d64b54694b4d40a24345ce16073d1883e62b1912678081c62e",
+    "indicator.h": "1c9ec4e496d53e7e4cbb5e8c89575c72d8839eef9146b52ba699ee73ff03b211",
+    "indicator_nrf52833.c": "b73b32ffd556af6cd327a56ae82967e6550b934b1bd4aefb54ed82711788dd75",
+    "indicator_nrf52833.h": "c484754b397bb0a0cdb52c02398bdff08628166c8e70e1942eae1c770655ae7d",
+    "tests/check.sh": "0748e4eaab6bca7624296cf43895e4148bf48b6c79a0543ed3ede41a9c26f81b",
+    "tests/test_indicator.c": "c2e273e76fd2e859ea5b0b134fee3848339dfd9d25b92b38ca083750b6e8251d",
+    "tests/test_nrf52833.c": "a47c4d66fa19989432382262431f2fb069d31935a8f03b3c79461b8b8c492bb2",
+    "tests/mock/nrf.h": "51f14c93895e49556c9a636b878502c86b322451688dba51d2140b313ec5412f",
+    "tests/mock/nrf52833.h": "8057df553ae23ac00526ba58597e0cfe285b2e7c210f2fc9e310efead09f5401"
+  },
+  "status": "pass",
+  "bench": "pending"
+}

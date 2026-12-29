@@ -2,6 +2,10 @@
 
 [Prototype overview](../README.md) · [Hardware and BOMs](../hardware/README.md) · [Local Excel calculator](../hardware/PCBWay-RFQ/outputs/01a29542-561f-7b81-ae94-ada5aca92095/PCBWay-UWB-Quote.xlsx)
 
+**Anchor V2** uses two purchased boards and a harness. See the [bill of materials](../hardware/UWB-Anchor-V2/BOM.csv). Confirm the exact PoE module output before procurement for a fleet. The R4 carrier quotation and directional parts below remain historical.
+
+**Revision scope.** R6 has a different board, parts list and placement file. The R5 price below does not cover [R6](../hardware/UWB-Tag-R6/README.md).
+
 The [PCBWay record](../hardware/PCBWay-RFQ/PCBWay-quote-record.md) captures the December 20, 2026 estimate for fabrication and assembly labor. Prices below are historical. Use the workbook for updated components, separate hardware, freight, duties, taxes and discounts.
 
 | Item | Quantity | Recorded USD | Submitted files |

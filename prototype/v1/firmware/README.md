@@ -2,7 +2,7 @@
 
 [Prototype overview](../README.md) · [Assigned boards and update guide](tdoa/README.md) · [BLE receiver guide](tdoa/pc/README.md)
 
-The tag sends an uplink blink. A1 supplies timing. A1, A3 and A4 report over BLE to the PC. T1 and T2 are assigned. A2 is unassigned. Verify serial numbers with the board table before any installation.
+T1 and T2 send uplink blinks. A1 (A800) supplies timing. A1 through A4 report over BLE to the PC. Verify serial numbers with the board table before any installation.
 
 | Location | Purpose |
 |---|---|

@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "cube.step": "b841ee93660c3b8aae8dc427527662600a0f832cb5cdbf4a57b906b3247473bd",
+    "probe.step": "e8f23ad99d0ded245b64dc0f4590196479baaaff7b2820f388e47cf99e0e4ce3"
+  },
+  "summary": {
+    "status": "pass",
+    "minimum_mm": 2,
+    "measured_mm": 2.0,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "settings": {
+    "translate_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 2
+  },
+  "pairs": [
+    {
+      "fixed": "fixed",
+      "moving": "moving/COMPOUND[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.0,
+      "closest_mm": [
+        [
+          5.0,
+          -5.0,
+          -5.0
+        ],
+        [
+          7.0,
+          -5.0,
+          -5.0
+        ]
+      ],
+      "intersections": []
+    }
+  ]
+}

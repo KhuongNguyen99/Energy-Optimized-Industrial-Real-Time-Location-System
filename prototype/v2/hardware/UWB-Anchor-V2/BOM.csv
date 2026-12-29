@@ -1,0 +1,9 @@
+Item,One_anchor,Four_anchor_cell,Five_cells_example,Unit,Part,Notes
+A1,1,4,20,each,Qorvo DWM3001CDK,Complete development board with factory bridges
+A2,1,4,20,kit,Waveshare RP2350-POE-ETH-Kit 35199,Includes PoE daughterboard and W6300 host
+R1,1,4,20,each,470 ohm 1 percent axial 0.125 W,Insulate entire resistor near the CDK output
+W1-W3,3,12,60,leads,26 AWG stranded insulated copper,One each red black yellow per receiver. Maximum 100 mm each
+S1,1,4,20,set,Insulating sleeve and nonconductive strain relief,Keep clear of antenna and PoE module
+M1,1,4,20,set,Nonconductive mounting supports,Confirm retention and cable clearance on actual boards
+E1,1,4,20,run,Cat5e or better,Verify switch and kit PoE standards and power budget
+P1,1,4,20,port,Compatible active PoE switch port,Infrastructure. Shared switching equipment

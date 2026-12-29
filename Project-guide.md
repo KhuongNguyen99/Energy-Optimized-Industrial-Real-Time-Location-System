@@ -4,10 +4,10 @@ The [project overview](README.md) explains the system. Open [Start.html](Start.h
 
 | Prototype | Hardware | Start here |
 |---|---|---|
-| [v1 · development kits](prototype/v1/README.md) | DWM3001CDK tags and anchors, R11 enclosures | [Print and assemble](prototype/v1/docs/Build.md) · [Run the bench](prototype/v1/firmware/README.md) |
-| [v2 · custom boards](prototype/v2/README.md) | R5 tag, RT1 flex and R4 directional PoE carrier | [Inspect hardware](prototype/v2/hardware/README.md) · [Check readiness](prototype/v2/docs/Qualification.md) · [Quotes](prototype/v2/docs/Procurement.md) |
+| [v1 · development kits](prototype/v1/README.md) | DWM3001CDK tags and anchors, R11 enclosures with the [R12 Anchor-2200 base](prototype/v1/CAD/enclosures-M3-R12/README.md) | [Print and assemble](prototype/v1/docs/Build.md) · [Run the bench](prototype/v1/firmware/README.md) |
+| [v2 · custom boards](prototype/v2/README.md) | R6 tag, RT1 flex and [Anchor V2](prototype/v2/hardware/UWB-Anchor-V2/README.md) | [Inspect hardware](prototype/v2/hardware/README.md) · [Check readiness](prototype/v2/docs/Qualification.md) · [Quotes](prototype/v2/docs/Procurement.md) |
 
-The **v** number identifies a prototype family. An **R** number identifies a revision within that family. For example, the R4 tag is an earlier v2 board. The R4 anchor is the current v2 carrier.
+The **v** number identifies a prototype family. An **R** number identifies a revision within that family. For example, the R4 tag is an earlier v2 board. Anchor V2 is the wired DWM3001CDK design. R4 identifies the separate directional anchor carrier.
 
 ## Shared resources
 
@@ -15,7 +15,7 @@ The **v** number identifies a prototype family. An **R** number identifies a rev
 - [Local tools](tools/) contains the J-Link probe list script. The [bench setup guide](prototype/v1/firmware/README.md#prepare-a-new-copy) explains how to install the Python environment and get the shared driver.
 - [Path map](shared/organization/paths.csv) translates old paths in saved reports and bookmarks. Use the most specific matching row. The [relocation archive](shared/organization/before-move.zip) contains the original versions of the files with updated paths and the pre-move SHA-256 inventory. Use it to interpret recorded hashes. Original ZIPs, supplier submissions, logs and device backups remain unchanged.
 
-Product software is still TODO in [v1](prototype/v1/software/TODO.md) and [v2](prototype/v2/software/TODO.md). Existing receiver utilities, tests and embedded applications stay with their firmware.
+Double-click **UWB Map.cmd** to start the [v1 tracking map](prototype/v1/software/README.md). The [v2 software](prototype/v2/software/TODO.md) is still planned. Existing receiver utilities, tests and embedded applications stay with their firmware.
 
 ## Repository contents
 

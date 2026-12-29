@@ -1,0 +1,5 @@
+{
+  "status": "pass",
+  "controls": 3,
+  "interpretation": "Overtravel is a contact probe. Two board intersections are required on R12 at 0.32 mm. No intersections allowed at rest."
+}

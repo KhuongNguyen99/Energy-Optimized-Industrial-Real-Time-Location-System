@@ -1,0 +1,14 @@
+{
+  "R11": {
+    "sha256": "359f97d69e301d2516cf9f3ac10d7f3cbb90612d78f435324d1e442fa6e0ea1a",
+    "external_cable_direction": "-Y",
+    "travel_mm": 21.5,
+    "swept_box_overlap_mm3": {
+      "PCB": 0,
+      "USB-C": 0,
+      "IC": 0
+    },
+    "pcb_front_v": 64.7,
+    "axial_stop_pass": false
+  }
+}

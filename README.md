@@ -4,6 +4,8 @@
 
 This system uses ultra-wideband (UWB) radio to locate personnel and mobile equipment inside factories and warehouses. Tags send frequent signals during movement and use less battery power at rest.
 
+[Open the live monitor](https://khuongnguyen99.github.io/Energy-Optimized-Industrial-Real-Time-Location-System/) · [Set up the receiver and viewer access](prototype/v1/software/cloud/README.md)
+
 ![A worker and a forklift carry tags. Three fixed anchors receive the same radio signal from the forklift.](shared/figures/indoor-positioning.svg)
 
 ## Key features
@@ -54,11 +56,11 @@ Site tests must confirm these Version 2 targets.
 | Facility capacity | **5,000 tags** | Registered tags across all work areas |
 | Zone capacity | **1,000 tags** | Tags within range of the same group of anchors |
 
-The [capacity study](prototype/v2/firmware/UWB-Anchor-R4/analysis/Results.md) simulates a facility with 1,000 of its 5,000 tags in one zone. The field evaluation will measure location accuracy and the time between updates as activity increases.
+The [Anchor V2 study](prototype/v2/firmware/UWB-Anchor-V2/analysis/Results.md) compares a busy zone with 1,000 tags to a case where receivers can hear all 5,000 tags. The field evaluation will measure location accuracy and the time between updates as activity increases.
 
 ## Development roadmap
 
-- **[Version 1 · Bench prototype](prototype/v1/README.md)** — The test setup has two tags and three anchors.
+- **[Version 1 · Bench prototype](prototype/v1/README.md)** — The test setup has two tags and four anchors. [Open the tracker guide](prototype/v1/software/README.md).
 - **[Version 2 · Custom prototype](prototype/v2/README.md)** — The next steps are assembly, integration and calibration.
 - **Field evaluation** — The [qualification plan](prototype/v2/docs/Qualification.md) covers battery life, radio coverage and performance in busy work areas.
 

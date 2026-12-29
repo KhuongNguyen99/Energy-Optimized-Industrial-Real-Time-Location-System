@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "BOM.csv": "4d10b40484f0d49afc8cd7e26003296ebd1af203636ffb581b97d6cb24e94661",
+    "Harness.csv": "c55116f31e4817a1cb89a38d75aa0234d0168dbc0030cc95c335049aa20bc093",
+    "design/electrical.py": "0065d8e26054305eb730f57696f53b60d29586cc6fd1975a11af0a3dbd132f22",
+    "design/sheet.py": "07a43b785bea19c93a43930782da7ab2c7fa3111958371e9e2e85a599824e755"
+  },
+  "outputs": {
+    "Anchor-V2.pdf": "82141f0e7ee0caff24577164ddd14e9399574e33defc036e5d3e65bedc60429c",
+    "Anchor-V2.png": "6a6373fb6a351a9319059a3711507c1e23ed1eff429d561dd972759f9a198069",
+    "checks/electrical.json": "3c1613fd272f2f9c0856da2a178f9140c2fd35e159ca9823b4cb60e9dc552698"
+  },
+  "schema": 1,
+  "source": "Anchor V2 J10.19. Cross-check against Qorvo QSG B and Waveshare schematic. Conditional model only."
+}

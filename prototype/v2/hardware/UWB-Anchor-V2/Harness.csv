@@ -1,0 +1,4 @@
+Wire,Colour,From,To,Series_ohm,Limit_mm,Function
+W1,Red,RP.31,CDK.J10.2,0,100,VSYS to VRPI
+W2,Black,RP.3,CDK.J10.9,0,100,Shared GND
+W3,Yellow,CDK.J10.19,RP.2,470,100,P0.27 TX to GP1 RX

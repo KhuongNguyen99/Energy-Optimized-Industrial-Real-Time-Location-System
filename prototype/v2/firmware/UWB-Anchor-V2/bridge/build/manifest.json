@@ -1,0 +1,90 @@
+{
+  "generated_utc": "2026-12-22T01:16:59.550249+00:00",
+  "purpose": "Four bench images; compiled and host-tested, not flashed or hardware-tested",
+  "compiler": "Arm GNU 14.2.Rel1 (arm-none-eabi-gcc 14.2.1)",
+  "pico_sdk": {
+    "version": "2.2.0",
+    "commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779"
+  },
+  "waveshare_sdk": {
+    "repository": "https://github.com/waveshareteam/RP2350-POE-ETH",
+    "commit": "2d06df956236cf95ac1413b1afd291016f874be9"
+  },
+  "build_result": "Four successful RP2350 Cortex-M33 Release builds; picotool confirmed RP2350 ARM Secure family and anchor name",
+  "elf_size_each": {
+    "text": 15448,
+    "data": 0,
+    "bss": 39116
+  },
+  "verification": [
+    "UF2 block magics, indices, family and embedded anchor name/IP/MAC checked",
+    "Host parser/batcher: 60 seconds each at 411 and 2011 records/s, byte-exact ordered output, zero local losses",
+    "Host corruption, inserted/deleted bytes, UART errors, queue overflow and wrap tests passed",
+    "Mock network success, missing chip, link outage, stuck command, timeout and wrap tests passed"
+  ],
+  "source_sha256": {
+    "CMakeLists.txt": "55385ebb0dd38aaa3b17ca91c4b449203ba114d901a38d852cdb1e4f37122abe",
+    "config.h.in": "b1cbdec7f1985b44d157b7a680900b0d78a5c67d90534f43dd55cbf31a85246f",
+    "boards/av2_waveshare_rp2350_poe_eth.h": "832ac1b490bf70341e473f4d3b55778ffc3490ccab01aa9b3ea7c3126b7ae4e8",
+    "bridge_core.c": "a246be3a134d1ec47469fb4fc5da6ab245f3b06bdd2feb4b3b93787852dddbc5",
+    "bridge_core.h": "92ad6977b34ab4d09e864951e2400345bb644b0d86389a31d4a6cef76807df9d",
+    "main.c": "806b6cd59b88e0604e81183bf768a9168df471dcde362a39c18eebe74c345875",
+    "w6300_net.c": "aef34f2ba41618b185855cbb044b72b6c2d7cdb0c44bf7086188cf83abf9a88e",
+    "w6300_net.h": "878a80b7d6dd48add7c300ae5baee68783ac5381b34bbec88ba4b7e1317afb88",
+    "../common/wire.h": "ccccaead6cf81546f88d41ca6593693f904d339ac47e71b0003d8e0ea672939f"
+  },
+  "images": [
+    {
+      "file": "anchor-1.uf2",
+      "anchor_id": 1,
+      "ipv4": "192.168.42.11",
+      "netmask": "255.255.255.0",
+      "gateway": "0.0.0.0",
+      "collector": "192.168.42.2",
+      "udp_port": 47002,
+      "mac": "02:41:56:32:00:01",
+      "uf2_family": "rp2350-arm-s",
+      "bytes": 23040,
+      "sha256": "bd0a30664990c3cc9026761b5806ded69baccc8d0b398201d5ca064d25da1d40"
+    },
+    {
+      "file": "anchor-2.uf2",
+      "anchor_id": 2,
+      "ipv4": "192.168.42.12",
+      "netmask": "255.255.255.0",
+      "gateway": "0.0.0.0",
+      "collector": "192.168.42.2",
+      "udp_port": 47002,
+      "mac": "02:41:56:32:00:02",
+      "uf2_family": "rp2350-arm-s",
+      "bytes": 23040,
+      "sha256": "cd71c13607f90d548e693a697031a124ee180c2823d368928dfc9b4065baa657"
+    },
+    {
+      "file": "anchor-3.uf2",
+      "anchor_id": 3,
+      "ipv4": "192.168.42.13",
+      "netmask": "255.255.255.0",
+      "gateway": "0.0.0.0",
+      "collector": "192.168.42.2",
+      "udp_port": 47002,
+      "mac": "02:41:56:32:00:03",
+      "uf2_family": "rp2350-arm-s",
+      "bytes": 23040,
+      "sha256": "62091f50192c15f7b3321469c9be7f26c7242faacb9c6afac0dca965d38b4a0e"
+    },
+    {
+      "file": "anchor-4.uf2",
+      "anchor_id": 4,
+      "ipv4": "192.168.42.14",
+      "netmask": "255.255.255.0",
+      "gateway": "0.0.0.0",
+      "collector": "192.168.42.2",
+      "udp_port": 47002,
+      "mac": "02:41:56:32:00:04",
+      "uf2_family": "rp2350-arm-s",
+      "bytes": 23040,
+      "sha256": "ba5604c61f9b75ef938831be324d709bb141c511febd1ccf3bc525d758f63a96"
+    }
+  ]
+}

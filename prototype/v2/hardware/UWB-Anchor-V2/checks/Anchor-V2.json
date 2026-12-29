@@ -1,0 +1,119 @@
+{
+  "status": "pass",
+  "file": "Anchor-V2.step",
+  "sha256": "02e02480aeaa12c22b2e798785227ae01d1adcaa34bd67d1773496339b36d135",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 6,
+  "solid_count": 25,
+  "bounds_mm": [
+    [
+      -2.4881148,
+      -65.88,
+      -4.0
+    ],
+    [
+      77.0,
+      8.91,
+      25.6
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Anchor_V2/A1_CDK_community_model[1]",
+      "solid_count": 20,
+      "bounds_mm": [
+        [
+          -2.4881148,
+          -54.0,
+          -1.32
+        ],
+        [
+          43.13,
+          8.91,
+          10.34
+        ]
+      ]
+    },
+    {
+      "name": "Anchor_V2/A2_PoE_planning_envelope[1]/Main_board[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -63.0,
+          0.0
+        ],
+        [
+          77.0,
+          0.0,
+          1.6
+        ]
+      ]
+    },
+    {
+      "name": "Anchor_V2/A2_PoE_planning_envelope[1]/Ethernet_jack[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          58.45,
+          -65.88,
+          1.6
+        ],
+        [
+          74.45,
+          -43.88,
+          15.6
+        ]
+      ]
+    },
+    {
+      "name": "Anchor_V2/A2_PoE_planning_envelope[1]/PoE_module_and_components[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -43.88,
+          1.6
+        ],
+        [
+          77.0,
+          0.0,
+          25.6
+        ]
+      ]
+    },
+    {
+      "name": "Anchor_V2/A2_PoE_planning_envelope[1]/Underside_solder_allowance[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -63.0,
+          -4.0
+        ],
+        [
+          77.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Anchor_V2/A2_PoE_planning_envelope[1]/USB_C_tip[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          62.025,
+          0.0,
+          1.6
+        ],
+        [
+          70.975,
+          2.0,
+          5.2
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "collector": "192.168.42.2",
+  "cells": [
+    {
+      "domain": 183,
+      "reference": 1,
+      "channel": 5,
+      "anchors": [
+        {
+          "id": 1,
+          "ip": "192.168.42.11",
+          "xyz_m": null,
+          "bias_m": null
+        },
+        {
+          "id": 2,
+          "ip": "192.168.42.12",
+          "xyz_m": null,
+          "bias_m": null
+        },
+        {
+          "id": 3,
+          "ip": "192.168.42.13",
+          "xyz_m": null,
+          "bias_m": null
+        },
+        {
+          "id": 4,
+          "ip": "192.168.42.14",
+          "xyz_m": null,
+          "bias_m": null
+        }
+      ]
+    }
+  ]
+}

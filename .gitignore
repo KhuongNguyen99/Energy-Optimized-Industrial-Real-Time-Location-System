@@ -1,11 +1,13 @@
 # Installed packages and local application state
 /tools/venv/
+/tools/anchor-v2-work/
 /tools/*.log
 **/.venv/
 **/node_modules/
 **/__pycache__/
 **/.pytest_cache/
 *.py[cod]
+**/work/fontlist-v*.json
 /prototype/v1/CAD/enclosures-M3-R04/checks/plugin/work/runtime/
 *.kicad_prl
 *.kicad_sch.lck

@@ -1,4 +1,7 @@
 ﻿CAD file,Source relative to CAD,SHA-256
+tag-r6/Tag-envelope.step,../hardware/UWB-Tag-R6/review/Tag-envelope.step,f7a8ca5edbd3ff708e2b102b6f55b8b933b9c220687bfd1e0660f0a2cb549202
+tag-r6/Tag-short-stack.step,../hardware/UWB-Tag-R6/review/Tag-short-stack.step,979ee18fdb77b90b4aa56f0e197da1c0736ad5c532a5dab5588dd7d3d10fdb08
+tag-r6/Tag-slim-stack.step,../hardware/UWB-Tag-R6/review/Tag-slim-stack.step,f43f29a7bb7d91fe087c7d95cc1bba1b69cd5b3e3c2d64fa74c4ee41b8064380
 tag-r5/Tag-envelope.step,../hardware/UWB-Tag-R5/review/Tag-envelope.step,ae7d06e707a310734a7e435c604c26ab6d01969f28eea46ae463a0c7042c646b
 tag-r5/Tag-short-stack.step,../hardware/UWB-Tag-R5/review/Tag-short-stack.step,93372d6e744589e8afea1028700e07c4233d85fb16c650b54869e542735f029f
 tag-r5/Tag-slim-stack.step,../hardware/UWB-Tag-R5/review/Tag-slim-stack.step,cbb7d6c77ed618d02171a3e496b3e52f630733b0b07c2092e89701ae64ea653b

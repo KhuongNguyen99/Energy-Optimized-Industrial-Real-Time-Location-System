@@ -1,0 +1,103 @@
+{
+  "status": "pass",
+  "file": "Bridge.step",
+  "sha256": "6c4ddd6a67e9c79662534edb6f2a2ebc2349844cad531c54afaec33b23cde2d5",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 5,
+  "solid_count": 5,
+  "bounds_mm": [
+    [
+      56.0,
+      -65.88,
+      -4.0
+    ],
+    [
+      77.0,
+      2.0,
+      25.6
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "A2_PoE_planning_envelope/Main_board[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -63.0,
+          0.0
+        ],
+        [
+          77.0,
+          0.0,
+          1.6
+        ]
+      ]
+    },
+    {
+      "name": "A2_PoE_planning_envelope/Ethernet_jack[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          58.45,
+          -65.88,
+          1.6
+        ],
+        [
+          74.45,
+          -43.88,
+          15.6
+        ]
+      ]
+    },
+    {
+      "name": "A2_PoE_planning_envelope/PoE_module_and_components[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -43.88,
+          1.6
+        ],
+        [
+          77.0,
+          0.0,
+          25.6
+        ]
+      ]
+    },
+    {
+      "name": "A2_PoE_planning_envelope/Underside_solder_allowance[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          56.0,
+          -63.0,
+          -4.0
+        ],
+        [
+          77.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "A2_PoE_planning_envelope/USB_C_tip[1]",
+      "solid_count": 1,
+      "bounds_mm": [
+        [
+          62.025,
+          0.0,
+          1.6
+        ],
+        [
+          70.975,
+          2.0,
+          5.2
+        ]
+      ]
+    }
+  ]
+}

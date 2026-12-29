@@ -1,24 +1,22 @@
 # DWM3001CDK transmit-only uplink TDoA
 
-T1 and T2 wake on their own clocks, send one UWB packet and put the DW3110 into deep sleep. They operate with all anchors switched off. A1 supplies the common time reference for positioning. A1, A3 and A4 timestamp the same packets and forward one batch per second over Bluetooth LE. The PC matches those timestamps and computes the position.
+Tags wake on their own clocks, send one UWB packet and put the DW3110 into deep sleep. They operate with all anchors switched off. A1 supplies the common time reference for positioning. The assigned anchors timestamp the same packets and forward one batch per second over Bluetooth LE. The PC matches those timestamps and computes the position.
 
 ## Install and run
 
 1. Connect each assigned board using its J-Link USB data port. One at a time is fine. A power meter may interrupt USB data. Run **Update Uplink.cmd** from this folder whenever different boards are connected. The updater checks serial numbers, saves existing flash under `../backups`, skips matching firmware, and verifies the bytes and role after programming. Missing boards are skipped.
 2. Install version 2 on **both tags and every participating anchor**, including A1. Version 1 and version 2 UWB frames are incompatible. The PC can still decode legacy BLE reports separately.
-3. Power A1, A3 and A4. Run **Start anchors.cmd** to monitor those three receivers. Windows pairing is unnecessary. Close any other instance of the monitor first. A motion event on the PC confirms that an anchor received the tag's transmission.
-4. To enable XY positions, enter the measured A1, A3 and A4 antenna coordinates and worn tag height in meters in [pc/geometry.yaml](pc/geometry.yaml). Use a common origin and noncollinear XY locations. Saving valid coordinates activates the adaptive extended Kalman filter. With blank coordinates the PC still shows motion and radio data.
+3. Power A1 through A4. Run **Start anchors.cmd** to monitor all four receivers. Windows pairing is unnecessary. Close any other instance of the monitor first. A motion event on the PC confirms that an anchor received the tag's transmission.
+4. To enable XY positions, enter the measured antenna coordinates for the selected anchors and the worn tag height in meters in [pc/geometry.yaml](pc/geometry.yaml). Use a common origin and noncollinear XY locations. Saving valid coordinates activates the adaptive extended Kalman filter. With blank coordinates the PC still shows motion and radio data.
 
 | Board | Role | J-Link serial |
 | --- | --- | --- |
-| A1 | Time reference and receiver | 760228979 |
-| A2 | Unassigned | — |
-| A3 | Receiver | 760230830 |
-| A4 | Receiver | 760229110 |
-| T1 | Mobile tag 1, formerly A2 | 760230828 |
-| T2 | Mobile tag 2 | 760230792 |
-
-The original T1 (760228835) remains outside the updater. Keep it powered off. The A2 image is available for a future assignment. After assigning and measuring another A2, pass `--anchors 1 2 3 4` to the PC receiver to use all four.
+| A1 | Time reference and receiver, A800 (formerly T2) | 760230792 |
+| A2 | Receiver, originally T1 | 760228835 |
+| A3 | Receiver, formerly A4 | 760229110 |
+| A4 | Receiver, formerly A1 | 760228979 |
+| T1 | Mobile tag 1, formerly A3 | 760230830 |
+| T2 | Mobile tag 2, formerly T1 | 760230828 |
 
 ## Power and timing
 
@@ -47,7 +45,7 @@ wsl.exe --exec bash tdoa/build.sh
 ..\..\..\tools\venv\Scripts\python.exe tdoa/update_anchors.py --all
 ..\..\..\tools\venv\Scripts\python.exe tdoa/tests/check_uplink.py
 ..\..\..\tools\venv\Scripts\python.exe -m unittest discover -s tdoa/pc -v
-..\..\..\tools\venv\Scripts\python.exe tdoa/pc/receiver.py --live --anchors 1 3 4
+..\..\..\tools\venv\Scripts\python.exe tdoa/pc/receiver.py --live --anchors 1 2 3 4
 ```
 
 The command above for `update_anchors.py --all` checks files and lists boards. Add `--program` to install. Complete Intel HEX files in `images` include Nordic S140. Numbered HEX files in `build` contain only the application. The previous source and images are in [the pre-uplink backup](../backups/before-uplink-20261220-150326). Historic captures and the old RAM reference tests under `build` describe earlier slotted firmware.

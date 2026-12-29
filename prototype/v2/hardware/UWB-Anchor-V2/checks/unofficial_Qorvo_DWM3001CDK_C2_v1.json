@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "file": "unofficial_Qorvo_DWM3001CDK_C2_v1.step",
+  "sha256": "2ebfcc8b7f961b7cb71a74050d1ddc3d7ee7329843ee880566f395eb45fc5461",
+  "review": "Check model coverage against the fitted parts list before measuring fit.",
+  "occurrence_count": 1,
+  "solid_count": 20,
+  "bounds_mm": [
+    [
+      -19.0863383,
+      -22.3416106,
+      -1.32
+    ],
+    [
+      26.5317765,
+      40.5683894,
+      10.34
+    ]
+  ],
+  "issues": [],
+  "occurrences": [
+    {
+      "name": "Qorvo_DWM3001CDK_C2_v1",
+      "solid_count": 20,
+      "bounds_mm": [
+        [
+          -19.0863383,
+          -22.3416106,
+          -1.32
+        ],
+        [
+          26.5317765,
+          40.5683894,
+          10.34
+        ]
+      ]
+    }
+  ]
+}

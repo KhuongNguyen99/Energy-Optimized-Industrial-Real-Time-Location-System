@@ -1,0 +1,23 @@
+{
+  "nominal": {
+    "status": "pass",
+    "minimum_mm": 10,
+    "measured_mm": 12.869999999999997,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "assembly_tolerance": {
+    "status": "pass",
+    "minimum_mm": 10,
+    "measured_mm": 10.869999999999997,
+    "overlap_count": 0,
+    "pairwise_overlap_mm3": 0
+  },
+  "deliberate_overlap": {
+    "status": "fail",
+    "minimum_mm": 10,
+    "measured_mm": 0.0,
+    "overlap_count": 2,
+    "pairwise_overlap_mm3": 101.59875199999088
+  }
+}

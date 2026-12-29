@@ -1,0 +1,5 @@
+case,offered_records_s,uart_util_pct,uart_record_ceiling_s,udp_payload_bytes_full,udp_payload_Bps_min_full_batches,udp_payload_Bps_max_singletons,ethernet_bps_max_singletons
+1000_at_0.4Hz,411,13.152,3114.0,1312,13504,26304,427440
+5000_at_0.4Hz,2011,64.352,3114.0,1312,65984,128704,2091440
+1000_at_2Hz,2011,64.352,3114.0,1312,65984,128704,2091440
+5000_at_2Hz,10011,320.352,3114.0,1312,328384,640704,10411440

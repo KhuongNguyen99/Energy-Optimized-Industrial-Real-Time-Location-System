@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "checks/unofficial_Qorvo_DWM3001CDK_C2_v1.json": "2001cdc45d437c7c26c266c7c5913495f5baef625fd11e66b7da3dda255115a5",
+    "design/fit.py": "b1f68ee9922d5938b15555a38b5686dd150ebe9f7596edd05909c466026f2c57"
+  },
+  "outputs": {
+    "checks/Anchor-V2.json": "4e416dd9f31176604464dca183a48fc8df0682ac18f0b31c396a7e1cba347c57",
+    "checks/assembly_tolerance/fit.json": "9d39394e6806e33c1c1522276ffbf2a1262b38a27990287d1a7a28ef6d88f95e",
+    "checks/clearance.json": "46a3d2db6dc30fcecf5ad3860536a177d55dcda04080d15cb618f9347c0e7c3a",
+    "checks/deliberate_overlap/fit.json": "f0e64583156a8063b4b2a53bdffd65912e003ba8860ef7269603080edbaa6603",
+    "checks/nominal/fit.json": "f550828ed9cd4d98a70a4a47c01b2a48a633ecb18122c9aec2e2ce5d5d5f909a"
+  },
+  "schema": 1,
+  "source": "Physical Engineering assembly_fit. Imported STEP inventory and installed envelope checks, all dimensions in mm."
+}

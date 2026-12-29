@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "command": "export",
+  "status": "pass",
+  "project": "Tag.kicad_pro",
+  "source_sha256": {
+    "DWM3001C-envelope.step": "73dd7c23e19f26c3b0c85280ed4d58370da88e86bde42d0784a9323320dd7463",
+    "fp-lib-table": "9307540c72f4b14d16b305fc5224374b7cb05776091168f6fb3e1ea0738ff62d",
+    "sym-lib-table": "e6bb0624f089cd3ceb19615458886816c546ebd52944d30693e861e257a0e791",
+    "Tag.kicad_pcb": "7541163399f884be5d3043a28b8c41c2a60d6778888f93ebe593f4fd30b9a533",
+    "Tag.kicad_pro": "28c35a521e429ed3ea1c36c5d0439f69ad0d57bacb612f4b12e77549a3d59737",
+    "Tag.kicad_sch": "2a41da208aa3bdbeb4e6c9e4c3e196176240ededf3e9d9775a1d6dc51cd22999",
+    "VLMRGB1500-envelope.step": "1d81c35da66e629ae205d35af1a75cf1095649354c2009d223a7476477f6c303",
+    "Wearable.kicad_sym": "a5da270ad763f38c05f6340991ccb97b3acfd02965e1b71231edfc2be3edc1c7",
+    "Wearable.pretty/DWM3001C_Verified.kicad_mod": "111f924ebbc2b209bfbbdda5f7c00f13d0f0b03b8d5586579edc09b792054efd",
+    "Wearable.pretty/Pogo5.kicad_mod": "1e68bbed75a90c0c927f9638cd517f8368f34f54bd214acdb025d54cbe0bf08a",
+    "Wearable.pretty/Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_SolidPad.kicad_mod": "1faa84f7bcb0a3c6c446f29b834d2e4deb0878740fdfbe56ae9a82c664637f2a",
+    "Wearable.pretty/TI_DDC0005A_TSOT-23-5.kicad_mod": "b55c5b30385980814ab8839628100e734961bc8ac1bf3886ae2ee3825a5f3795",
+    "Wearable.pretty/Vishay_VLMRGB1500_0404.kicad_mod": "dccc6b1acd066bbd0982915f9e7b4a4b2afa4d24e4b59e1a25c3bc4e22993f51",
+    "Wearable.pretty/WirePair.kicad_mod": "10da68f250e99cd4eca5bdb85e65447ee04c836c9c2939c2918c01c00a03a043"
+  },
+  "checks": {
+    "erc": {
+      "violations": 0
+    },
+    "drc": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "sch",
+        "erc",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\erc.json",
+        "Tag.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "drc",
+        "--all-track-errors",
+        "--schematic-parity",
+        "--severity-all",
+        "--exit-code-violations",
+        "--format",
+        "json",
+        "-o",
+        ".\\reports\\drc.json",
+        "Tag.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "export",
+        "gerbers",
+        "--layers",
+        "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "--no-protel-ext",
+        "--use-drill-file-origin",
+        "-o",
+        ".\\exports\\gerbers\\",
+        ".\\project\\Tag.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "export",
+        "drill",
+        "--format",
+        "excellon",
+        "--drill-origin",
+        "plot",
+        "--excellon-units",
+        "mm",
+        "--excellon-separate-th",
+        "-o",
+        ".\\exports\\drill\\",
+        ".\\project\\Tag.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "sch",
+        "export",
+        "bom",
+        "--fields",
+        "Reference,Value,Footprint,Part,Datasheet",
+        "--labels",
+        "Reference,Value,Footprint,Part,Datasheet",
+        "--exclude-dnp",
+        "-o",
+        ".\\exports\\bom.csv",
+        ".\\project\\Tag.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "args": [
+        "pcb",
+        "export",
+        "pos",
+        "--format",
+        "csv",
+        "--units",
+        "mm",
+        "--side",
+        "both",
+        "--use-drill-file-origin",
+        "--exclude-dnp",
+        "-o",
+        ".\\exports\\placements.csv",
+        ".\\project\\Tag.kicad_pcb"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "scope": "Saved project rules and native exports only. Review zone fills, part data, model coverage and shop requirements.",
+  "kicad_version": "10.0.9",
+  "ignored_board_rules": [],
+  "ignored_schematic_rules": [],
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "bom_fields": [
+    "Reference",
+    "Value",
+    "Footprint",
+    "Part",
+    "Datasheet"
+  ],
+  "bom_rows": 49,
+  "placement": {
+    "units": "mm",
+    "origin": "KiCad drill/place",
+    "bottom_negate_x": false,
+    "exclude_dnp": true,
+    "mapping": "native, supplier mapping not verified",
+    "rows": 49
+  },
+  "sha256": {
+    "bom.csv": "9e1135bfaea0ec8a9d34e03a4fdcb359ed5e4a5969b381c1b5a4fafad86354c5",
+    "bom.log": "bd58c023156977bde69b54ba4cccf4397d8c81d3e7990eab2aa5a54dc2e046f3",
+    "drc.json": "a3908b014225c590bc424b0cf3423d17cc910e3e8308449da9fdb5eabd3af640",
+    "drc.log": "935913b166894d3213f26f5bb485f1ecb159f37c491879670e1932fec71599b2",
+    "drill/Tag-NPTH.drl": "76bf79ee85384d4f3f47a7887e6f96f9a7407c2efe732db48742bf4d9bcb5a40",
+    "drill/Tag-PTH.drl": "11ffadd7a52651c20012fa592e8be3261f3a45fe8f6dd04394e828f638ece011",
+    "drill.log": "0b8845675d325de1471d6fd2ed61f43780b421da8cbe923b438ff015ac76407d",
+    "erc.json": "f60a7c0990a5edc739ae34d690d87365a467e2f4f3bd64dab50ceb7a30bb77df",
+    "erc.log": "8db054fd08471ae16ae0b77f584d71f750a6640fd5f6daabb9b2aa9730e48666",
+    "fabrication.zip": "f795226b2b893c56f003e06030a1bd41cb306538ae969c750fcf35d452741472",
+    "gerbers/Tag-B_Cu.gbr": "216485224b516e2fc7b3a56847c87944d48249550841ae82c7bcedc51447523a",
+    "gerbers/Tag-B_Mask.gbr": "f2d598b572b83f026d554feecbae24be363c5cdb14f8732097fec36a681f1e1f",
+    "gerbers/Tag-B_Paste.gbr": "8cac506e7ba1cdf1b64685429b84342ec2e2c4c2b026132b28ce90163393a413",
+    "gerbers/Tag-B_Silkscreen.gbr": "ca59582e99aa2d23f2a13a1c0ce6316f90fb6220f276c62721e4c1cdec1b9302",
+    "gerbers/Tag-Edge_Cuts.gbr": "c0d0395bf7a4317b23b91ef18af930726738f5de3b843baec83cb0602c16a111",
+    "gerbers/Tag-F_Cu.gbr": "4b8206f81ce0c924135504b450124f5058f335fc386335215a4f7490ffa14fab",
+    "gerbers/Tag-F_Mask.gbr": "4cfbbe8f149656f50898290fdfd6ced45ae6aa75ae709b78f8dfdec9f011f378",
+    "gerbers/Tag-F_Paste.gbr": "a9b63050563f43b9917a21268aba2acfaa9f95fd50ac575c202d368364ccb9cc",
+    "gerbers/Tag-F_Silkscreen.gbr": "9596fc91ef087cfecfc397b10037292d196a47eaa5bc9542603ab110dbdd3060",
+    "gerbers/Tag-In1_Cu.gbr": "6159a928ae7a48f84cafb735eef4947b09266d8b837d3e72501516fc2ba3a79a",
+    "gerbers/Tag-In2_Cu.gbr": "028493c9a1bb4be3f0849435b2a5da0f0f97fa1bd8babc4cb2b32f150e1bf93d",
+    "gerbers/Tag-job.gbrjob": "1e3b11f6f29202ba712aad227f1ee75bfba07d392b9ddfc0dc4383e64f89390a",
+    "gerbers.log": "da341f17ddce6d529b9b25cfadb3f9d8dcc0133942846c8225c5b238880eb7aa",
+    "placements.csv": "46f8d29363db2d0e4a0b07ca7e2b2090f84faa9665cfff21ed7d4a2761b6cd30",
+    "pos.log": "c00647bdf999b90cb1f90bdb8a8967f55b07c8a7dde6f66f72c882c901650d3c",
+    "version.log": "e53bc64b36bfcc8ae5b96eda03b2fa14f53a95ef556b37698673beffff5ea689"
+  }
+}

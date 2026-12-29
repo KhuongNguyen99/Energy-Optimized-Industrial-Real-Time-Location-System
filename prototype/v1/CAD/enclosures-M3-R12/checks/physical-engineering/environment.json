@@ -1,0 +1,10 @@
+{
+  "system": "Windows",
+  "python": "3.11.9",
+  "mode": "Direct Windows geometry worker. Standard pinned runtime unavailable.",
+  "versions": {
+    "build123d": "0.10.0",
+    "cadquery-ocp": "7.8.1.1.post1"
+  },
+  "worker_sha256": "8bd5feeef2ea106aa6cf8b368216250fe2eef32ce34d8dcea476d1b4da37a650"
+}

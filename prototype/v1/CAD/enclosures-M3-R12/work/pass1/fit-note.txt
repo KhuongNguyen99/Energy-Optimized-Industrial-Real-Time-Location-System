@@ -1,0 +1,1 @@
+Early corner contact. PCB moved 0.35 mm left and 0.29 mm toward the port. Radius 0.25 inside return reached the 0.09 mm PCB edge blend. Revised locally by 0.30 mm to clear this transition.

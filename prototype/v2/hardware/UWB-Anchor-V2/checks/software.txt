@@ -1,0 +1,80 @@
+wsl: Failed to create the swap disk in 'C:\wsl-swap.vhdx': Access is denied. 
+
+   text	   data	    bss	    dec	    hex	filename
+  63446	   2176	   8992	  74614	  12376	build/reference.elf
+   text	   data	    bss	    dec	    hex	filename
+  62814	   2176	   8972	  73962	  120ea	build/listener.elf
+anchor-1.uf2 192.168.42.11 02:41:56:32:00:01 UF2 and source pass
+anchor-2.uf2 192.168.42.12 02:41:56:32:00:02 UF2 and source pass
+anchor-3.uf2 192.168.42.13 02:41:56:32:00:03 UF2 and source pass
+anchor-4.uf2 192.168.42.14 02:41:56:32:00:04 UF2 and source pass
+reference radio source and local hashes pass
+listener radio source and local hashes pass
+Final data pins P0.27 and GP1 pass
+reference: standalone vectors/ARM ELF/HEX checksum/BIN parity pass; flash image 65624 bytes; SHA256 fcb28fc56f65bf82f0f3844e02260debe653677e35bb15497b7b68ed458db46f
+listener: standalone vectors/ARM ELF/HEX checksum/BIN parity pass; flash image 64992 bytes; SHA256 ec0ef0c617ea698cb83835dd60198a6c1f244e736b2636b6e14ded460ef12f01
+UART model: 400 tag/s + 10 ref/s, 60s: attempted=24659 sent=24659 lost=0 high_water=3 control_lost=0
+UART model: 3000 tag/s + 10 ref/s, 10s: attempted=30109 sent=30109 lost=0 high_water=5 control_lost=0
+UART model: 5000 tag/s + 10 ref/s, 10s: attempted=50109 sent=31423 lost=18686 high_water=250 control_lost=0
+radio parser, queue, wrap and UART load tests passed
+PASS 411 records/s for 60s: 24660 records, 8220 datagrams, no local losses
+PASS 2011 records/s for 60s: 120660 records, 10970 datagrams, no local losses
+PASS framing recovery, FIFO overflow/order, counters, timer and index wrap
+PASS network success, missing controller, link outage, SEND timeout, recovery, timer wrap
+test_c_radio_to_bridge_to_local_udp (test_collector.Test) ... ok
+test_conflict_bad_crc_domain_source_and_length (test_collector.Test) ... ok
+test_five_cells_twenty_anchors (test_collector.Test) ... ok
+test_heartbeat_without_beacon_across_full_dw_wrap (test_collector.Test) ... ok
+test_identity_and_restarts (test_collector.Test) ... ok
+test_known_drift_wrap_and_limits (test_collector.Test) ... ok
+test_missing_ref_and_wider_bracket (test_collector.Test) ... ok
+test_silent_reference_and_bad_geometry (test_collector.Test) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.222s
+
+OK
+20,504 records through C and UDP. Replayed 5,000 unique synchronized groups.
+Five simulated clock domains, four receivers each, 1,000 unique IDs each.
+test_bracket_nearest_marks_and_no_extrapolation (test_capacity.CapacityTests) ... ok
+test_frame_known_answers_and_fcs_boundary (test_capacity.CapacityTests) ... ok
+test_invalid_inputs (test_capacity.CapacityTests) ... ok
+test_overlap_known_answers (test_capacity.CapacityTests) ... ok
+test_reference_tx_preblank_boundaries (test_capacity.CapacityTests) ... ok
+test_reproducible_bounds_and_faults (test_capacity.CapacityTests) ... ok
+test_transport_known_answer_and_overload (test_capacity.CapacityTests) ... ok
+test_wider_bracket_changes_only_eligibility (test_capacity.CapacityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
+# Reproducible model output
+
+The simulation uses seed 20261221 and 60 seconds per scenario. Field capacity remains unverified.
+
+| Scenario | Offered home/s | RF clean % | Reference reception % | Eligible 3/4 % | Zero eligible tags | Fairness p10/p50/p90 % | Decoded UART % |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| isolated_cell_1000_u3 | 400.0 | 85.3 | 84.2 | 51.9 | 0 | 38/50/67 | 10.4 |
+| isolated_cell_1000_u3_300ms_bracket | 400.0 | 85.3 | 84.2 | 79.2 | 0 | 67/79/92 | 10.4 |
+| isolated_cell_1000_u2 | 400.0 | 85.3 | 84.1 | 52.6 | 0 | 38/54/67 | 10.4 |
+| crowded_1000_u3 | 400.0 | 85.3 | 84.2 | 51.9 | 0 | 38/50/67 | 10.4 |
+| leaky_cells_1000_plus_1000 | 400.0 | 71.7 | 75.0 | 29.8 | 1 | 17/29/42 | 16.6 |
+| leaky_cells_1000_plus_1000_300ms_bracket | 400.0 | 71.7 | 75.0 | 59.1 | 0 | 46/58/71 | 16.6 |
+| all_5000_audible_u3 | 2000.1 | 44.5 | 54.4 | 5.8 | 1233 | 0/4/12 | 24.0 |
+| all_5000_audible_u3_300ms_bracket | 2000.1 | 44.5 | 54.4 | 20.7 | 29 | 8/21/33 | 24.0 |
+| all_5000_audible_u2 | 2000.1 | 44.5 | 54.2 | 5.7 | 1197 | 0/4/12 | 24.1 |
+| crowded_1000_2hz_u2 | 2000.1 | 44.9 | 53.8 | 4.9 | 4 | 2/5/8 | 24.5 |
+| crowded_1000_2hz_u3 | 2000.1 | 44.9 | 54.4 | 5.2 | 2 | 2/5/8 | 24.4 |
+| all_5000_2hz_u3 | 10000.0 | 1.8 | 25.6 | 0.0 | 5000 | 0/0/0 | 4.4 |
+| crowded_1000_10pct_moving | 55.0 | 97.4 | 94.3 | 84.6 | 140 | 0/100/100 | 1.9 |
+| all_5000_idle | 83.3 | 96.8 | 93.9 | 83.2 | 840 | 0/100/100 | 2.8 |
+| crowded_1000_rearm_25us | 400.0 | 85.3 | 86.1 | 57.5 | 0 | 46/58/71 | 10.6 |
+| crowded_1000_rearm_250us | 400.0 | 85.3 | 82.2 | 44.9 | 0 | 29/46/58 | 9.8 |
+| crowded_1000_ref_receiver_out | 400.0 | 85.3 | 64.5 | 38.8 | 0 | 25/38/54 | 10.3 |
+| crowded_1000_coincident | 408.5 | 1.1 | 93.6 | 0.0 | 1000 | 0/0/0 | 0.4 |
+
+Fairness measures the eligible fraction for each tag that transmitted. The zero column includes idle tags with no attempt during the observation window. The UART figure uses decoded records and can look low when radio losses are high. See transport.csv for the offered load.
+
+Independent Poisson collision estimate 85.68%, simulated 85.30%
+Published model claims match regenerated rows

@@ -1,0 +1,130 @@
+{
+  "inputs": {
+    "Anchor-2200-Base.step": "455eec8230c536d9005d5f98a1e638fd6f0d91981131355050dd489578ed1ede",
+    "R12-board.step": "a17df122d1f9eaa37e51aae3839cbae5d688a13a3b039ef02f8c6751d91ba315"
+  },
+  "summary": {
+    "status": "fail",
+    "minimum_mm": 0,
+    "measured_mm": 0.0,
+    "overlap_count": 2,
+    "pairwise_overlap_mm3": 0.07627059124610236
+  },
+  "settings": {
+    "translate_mm": [
+      0,
+      -0.32,
+      0
+    ],
+    "rotate_deg": [
+      0,
+      0,
+      0
+    ],
+    "sweep_radius_mm": null,
+    "radial_play_mm": 0,
+    "axial_play_mm": 0,
+    "min_mm": 0
+  },
+  "pairs": [
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Charger[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.0,
+      "closest_mm": [
+        [
+          36.79,
+          -63.82,
+          5.17
+        ],
+        [
+          36.79,
+          -63.82,
+          5.17
+        ]
+      ],
+      "intersections": [
+        {
+          "name": "interference-1",
+          "volume_mm3": 0.038135295623488885,
+          "bounds_mm": [
+            [
+              36.7334315,
+              -63.82,
+              3.6
+            ],
+            [
+              37.9979796,
+              -63.8,
+              5.17
+            ]
+          ]
+        },
+        {
+          "name": "interference-2",
+          "volume_mm3": 0.038135295622613474,
+          "bounds_mm": [
+            [
+              48.9020204,
+              -63.82,
+              3.6
+            ],
+            [
+              50.1665685,
+              -63.8,
+              5.17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Ports[1]/SOLID[1]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 0.8299999999999983,
+      "closest_mm": [
+        [
+          38.15,
+          -64.05,
+          6.12
+        ],
+        [
+          38.98,
+          -64.05,
+          6.12
+        ]
+      ],
+      "intersections": []
+    },
+    {
+      "fixed": "fixed/Base[1]",
+      "moving": "moving/Ports[1]/SOLID[2]",
+      "solid_indices": [
+        1,
+        1
+      ],
+      "distance_mm": 2.37,
+      "closest_mm": [
+        [
+          40.9,
+          -55.52,
+          2.8
+        ],
+        [
+          40.9,
+          -55.52,
+          5.17
+        ]
+      ],
+      "intersections": []
+    }
+  ]
+}

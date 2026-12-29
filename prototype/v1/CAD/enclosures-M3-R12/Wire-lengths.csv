@@ -1,0 +1,8 @@
+﻿Enclosure,Wire,Segment,Color,AWG,Qty for two units,From,To,Routed mm,From allowance mm,To allowance mm,Nominal blank mm,From back of existing plug to cut tip mm,Fit note
+Anchor-2200,W1,Factory,red,26,2,Pack +,Factory plug rear,23.243,,,,,Keep intact. Route from taped exit to plug rear. Verify plug and polarity.
+Anchor-2200,W1,Adapter,red,26,2,Inline socket rear,V1008 B+,9.579,3.5,2.5,15.6,12.1,Dry-fit long then trim to actual terminals
+Anchor-2200,W2,Factory,black,26,2,Pack -,Factory plug rear,27.233,,,,,Keep intact. Route from taped exit to plug rear. Verify plug and polarity.
+Anchor-2200,W2,Adapter,black,26,2,Inline socket rear,V1008 B-,10.155,3.5,2.5,16.2,12.7,Dry-fit long then trim to actual terminals
+Anchor-2200,W3,Harness,red,26,2,V1008 OUT+,SW1 ON,35.890,2.5,2.0,40.4,,Dry-fit long then trim to actual terminals
+Anchor-2200,W4,Harness,red,26,2,SW1 COM,J1 +,71.525,2.0,2.5,76.0,,Dry-fit long then trim to actual terminals
+Anchor-2200,W5,Harness,black,26,2,V1008 OUT-,J1 -,51.059,2.5,2.5,56.1,,Dry-fit long then trim to actual terminals

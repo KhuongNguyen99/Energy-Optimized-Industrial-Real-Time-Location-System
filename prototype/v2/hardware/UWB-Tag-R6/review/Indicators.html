@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R6 · Tag indicators</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f3;color:#162d36;font:16px/1.48 'Segoe UI',system-ui,sans-serif}
+main{max-width:1000px;margin:4vh auto;padding:24px}header,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header{border-bottom:2px solid #163c49;padding:0 0 18px}small,.eyebrow{font-weight:700;letter-spacing:1.8px;font-size:12px;color:#17625f;text-transform:uppercase}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,39px);letter-spacing:-1.2px;line-height:1.25}h2{font-size:21px;letter-spacing:-.45px}
+.grid{display:grid;grid-template-columns: minmax(0, 43%) 1fr;gap:clamp(18px,4vw,48px);margin:28px 0}
+figure{margin:0}figcaption{margin-top:10px;color:#476370;font-size:14px}
+.board{position:relative;isolation:isolate;overflow:hidden;border-radius:10px;background:#c5c8de}
+.board img{width:100%;display:block}.light{position:absolute;width:3.54%;aspect-ratio:1;transform:translate(-50%,-50%);top:86.26%;background:var(--lit,transparent);box-shadow:0 0 9px 3px var(--lit,transparent);border-radius:2px}
+#d1{left:17.16%}#d2{left:31.25%}.callout{position:absolute;bottom:2.9%;background:#133642;color:white;font-weight:700;transform:translateX(-50%);font-size:13px;padding:1px 8px;border-radius:3px}
+.callout:before{content:'';position:absolute;left:50%;width:1px;height:clamp(12px,3vw,33px);bottom:100%;background:white}
+.controls{display:flex;flex-direction:column;justify-content:center;gap:26px}
+section{border-top:1px solid #b1c4ca;padding-top:16px}section:first-child{border:0;padding-top:0}
+.group{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}button{background:#fff;font:inherit;font-weight:600;border:1px solid #b3c5ca;border-radius:6px;cursor:pointer;text-align:left;padding:10px 13px;line-height:1.2;color:inherit}
+button[aria-pressed=true]{background:#123c4a;border-color:#123c4a;color:white}button:hover{border-color:#06685b}button:focus-visible{outline:3px solid #c88417;outline-offset:1px}
+.swatch{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px;vertical-align:-1px;border:1px solid #88989f}
+#colors{grid-template-columns:repeat(4,1fr)}#colors button{padding:10px 4px;text-align:center;font-size:14px}
+#colors .swatch{display:block;margin:0 auto 6px;width:17px;height:17px}
+.note{font-size:14px;color:#476370}#hint{min-height:3em;font-size:15px}footer{border-top:1px solid #b1c4ca;padding-top:15px;font-size:14px;color:#476370}
+a{color:#005e5c;font-weight:600}nav{display:flex;gap:12px}@media(max-width:725px){main{padding:16px;margin:10px auto}.grid{grid-template-columns:1fr;margin:18px 0}.board{max-width:340px;margin:auto}figcaption{text-align:center}.callout:before{height:22px}}
+</style>
+<main>
+<header><div><div class="eyebrow">Personal UWB tag &nbsp; / &nbsp; R6</div><h1>Tag indicators</h1></div><small>Design preview</small></header>
+<div class="grid">
+<figure><div class="board"><img src="Tag-top.png" alt="Front of the R6 tag. D1 is on the far left below the radio. D2 is between D1 and the button."><div id="d1" class="light"></div><div id="d2" class="light"></div><span class="callout" style="left:17.16%">D1</span><span class="callout" style="left:31.25%">D2</span></div>
+<figcaption>Front view · The LED centers are 3.85 mm apart.</figcaption></figure>
+<div class="controls">
+<section><h2>D1 &nbsp; Battery and charging</h2><div id="modes" class="group" role="group" aria-label="Battery state"></div>
+<p id="hint" aria-live="polite"></p></section>
+<section><h2>D2 &nbsp; User indicator</h2><div id="colors" class="group" role="group" aria-label="User LED color"></div>
+<p class="note">The application can switch each color channel independently. D2 stays off until the application requests a color.</p></section>
+</div></div>
+<footer><span>The colors show the intended states. Brightness requires a hardware test.</span><nav><a href="Tag-schematic.pdf">Schematic</a><a href="Tag-bottom.png">Rear view</a></nav></footer>
+</main>
+<script>
+const battery=[
+ ['Normal','transparent','D1 stays off when the tag operates on battery power above the warning threshold.'],
+ ['Low battery','#ff2921','Red flashes for 20 ms every 10 seconds below 3.50 V. A rested reading of 3.60 V clears the warning.'],
+ ['Charging','#ff2921','D1 stays red while the battery charges.'],
+ ['Full','#0ce364','Steady green indicates a confirmed full charge while the tag is on the dock.'],
+ ['Unconfirmed','transparent','D1 stays off during a fault or while the tag checks the charger signals.']
+];
+const rgb=[['Off','transparent'],['Red','#ff2921'],['Green','#0ce364'],['Blue','#3280ff'],['Cyan','#0be8ff'],['Magenta','#ef30ed'],['Yellow','#ffda0a'],['White','#fff']];
+const byId=id=>document.getElementById(id);
+let timer,stop;
+function render(parent,choices,select,init){
+ const host=byId(parent);
+ choices.forEach(([name,lit],index)=>{
+  const button=document.createElement('button'), dot=document.createElement('span');
+  dot.className='swatch'; dot.style.background=lit;button.append(dot,name);
+  button.onclick=()=>{for(const b of host.children)b.setAttribute('aria-pressed',String(b===button));select(index)};
+  host.append(button)
+ });
+ host.children[init].click();
+}
+render('modes',battery,i=>{
+ clearInterval(timer);clearTimeout(stop);
+ const lamp=byId('d1'),[name,lit,desc]=battery[i];
+ byId('hint').textContent=desc;
+ const pulse=()=>{lamp.style.setProperty('--lit',lit);stop=setTimeout(()=>lamp.style.removeProperty('--lit'),20)};
+ if(i===1){pulse();timer=setInterval(pulse,10000)}else{lamp.style.setProperty('--lit',lit)}
+},2);
+render('colors',rgb,i=>byId('d2').style.setProperty('--lit',rgb[i][1]),3);
+</script></html>
+

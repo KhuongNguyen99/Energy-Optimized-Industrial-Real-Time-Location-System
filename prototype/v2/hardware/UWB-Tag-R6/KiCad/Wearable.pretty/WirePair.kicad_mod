@@ -1,0 +1,1 @@
+(footprint "WirePair" (version 20240108) (generator "wearable")(layer "F.Cu") (attr smd)(pad "1" smd rect (at 0 -0.925) (size 1.75 1.32)(layers "F.Cu" "F.Mask"))(pad "2" smd rect (at 0 0.925) (size 1.75 1.32)(layers "F.Cu" "F.Mask"))(fp_rect (start -1.095 -1.805)(end 1.095 1.805)(stroke(width 0.05)(type solid))(fill none)(layer "F.CrtYd")))

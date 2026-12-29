@@ -1,3 +1,3 @@
 # v1 software
 
-- [ ] TODO
+See the [UWB Tracker guide](README.md) for setup, live tracking and demo mode.
